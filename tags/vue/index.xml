@@ -1,19 +1,24 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>Vue on Tian Jiale&#39;s Blog</title>
-    <link>/tags/vue/</link>
-    <description>Recent content in Vue on Tian Jiale&#39;s Blog</description>
-    <generator>Hugo</generator>
-    <language>zh-cn</language>
-    <lastBuildDate>Sat, 06 Feb 2021 12:09:14 +0000</lastBuildDate>
-    <atom:link href="/tags/vue/index.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>vue 基础入门</title>
-      <link>/article/introduction-to-vue-basics/</link>
-      <pubDate>Sat, 06 Feb 2021 12:09:14 +0000</pubDate>
-      <guid>/article/introduction-to-vue-basics/</guid>
-      <description>官网 前置知识 完整的学习 vue：html + css、JavaScript、css3、HTML5、第三方库、网络通信、ES6+、webpack、模</description>
-    </item>
-  </channel>
+	<channel>
+		<title>Vue on Tian Jiale&#39;s Blog</title>
+		<link>/tags/vue/</link>
+		<description>Recent content in Vue on Tian Jiale&#39;s Blog</description>
+		<generator>Hugo</generator>
+		<language>zh-cn</language>
+		
+		
+		
+		
+			<lastBuildDate>Sat, 06 Feb 2021 12:09:14 +0000</lastBuildDate>
+		
+			<atom:link href="/tags/vue/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>vue 基础入门</title>
+				<link>/article/introduction-to-vue-basics/</link>
+				<pubDate>Sat, 06 Feb 2021 12:09:14 +0000</pubDate>
+				<guid>/article/introduction-to-vue-basics/</guid>
+				<description>&lt;blockquote&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://cn.vuejs.org/&#34;&gt;官网&lt;/a&gt;&lt;/p&gt;&#xA;&lt;/blockquote&gt;&#xA;&lt;h2 id=&#34;前置知识&#34;&gt;前置知识&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;完整的学习 vue：html + css、JavaScript、css3、HTML5、第三方库、网络通信、ES6+、webpack、模块化、包管理、css 预编译器&lt;/li&gt;&#xA;&lt;li&gt;体验 vue 功能：html + css、JavaScript&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;vue &lt;strong&gt;是前端的一种开发框架，它主要解决前端开发中的核心痛点——复杂的 DOM 操作&lt;/strong&gt;&lt;/p&gt;</description>
+			</item>
+	</channel>
 </rss>

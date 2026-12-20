@@ -1,19 +1,24 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>Dev on Tian Jiale&#39;s Blog</title>
-    <link>/en/tags/dev/</link>
-    <description>Recent content in Dev on Tian Jiale&#39;s Blog</description>
-    <generator>Hugo</generator>
-    <language>en</language>
-    <lastBuildDate>Sat, 22 Jan 2022 15:25:34 +0000</lastBuildDate>
-    <atom:link href="/en/tags/dev/index.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>How to mount host folder in VMware 20.04 on Windows.</title>
-      <link>/en/article/how-to-mount-host-folder-in-vmware-20.04-on-windows/</link>
-      <pubDate>Sat, 22 Jan 2022 15:25:34 +0000</pubDate>
-      <guid>/en/article/how-to-mount-host-folder-in-vmware-20.04-on-windows/</guid>
-      <description>This time I want to use ubuntu20.04 on VMware as my workspace. But I don’t want to move and backup my files frequently. So I need to find a way to mount my host files to virtual machine.&#xA;First I need to install VMware-tools to my virtual machine. With some reasons, I can’t install it autoly( The button is grey). So use the next bash command to install it.&#xA;sudo apt install open-vm-tools-desktop Then close the virtual machine.</description>
-    </item>
-  </channel>
+	<channel>
+		<title>Dev on Tian Jiale&#39;s Blog</title>
+		<link>/en/tags/dev/</link>
+		<description>Recent content in Dev on Tian Jiale&#39;s Blog</description>
+		<generator>Hugo</generator>
+		<language>en</language>
+		
+		
+		
+		
+			<lastBuildDate>Sat, 22 Jan 2022 15:25:34 +0000</lastBuildDate>
+		
+			<atom:link href="/en/tags/dev/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>How to mount host folder in VMware 20.04 on Windows.</title>
+				<link>/en/article/how-to-mount-host-folder-in-vmware-20.04-on-windows/</link>
+				<pubDate>Sat, 22 Jan 2022 15:25:34 +0000</pubDate>
+				<guid>/en/article/how-to-mount-host-folder-in-vmware-20.04-on-windows/</guid>
+				<description>&lt;p&gt;This time I want to use ubuntu20.04 on VMware as my workspace. But I don’t want to move and backup my files frequently. So I need to find a way to mount my host files to virtual machine.&lt;/p&gt;&#xA;&lt;p&gt;First I need to install &lt;code&gt;VMware-tools&lt;/code&gt; to my virtual machine. With some reasons, I can’t install it autoly( The button is grey). So use the next bash command to install it.&lt;/p&gt;&#xA;&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-bash&#34; data-lang=&#34;bash&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;sudo apt install open-vm-tools-desktop&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;Then close the virtual machine. Select &lt;strong&gt;VM&amp;gt;Settings.&lt;/strong&gt; On the &lt;strong&gt;Options&lt;/strong&gt; tab, select &lt;strong&gt;Shared Folders&lt;/strong&gt;. Select a folder sharing option. Click &lt;strong&gt;Add&lt;/strong&gt; to add a shared folder. I add a folder named workspace.&lt;/p&gt;</description>
+			</item>
+	</channel>
 </rss>

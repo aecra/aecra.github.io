@@ -6,42 +6,12 @@
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 <html
   class="not-ready lg:text-base"
-  style="--bg: #faf8f1"
+  style="--bg:#faf8f1"
   lang="en"
->
-  <head>
+  dir="ltr"
+><head>
   <meta charset="utf-8" />
   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
   <meta
@@ -55,59 +25,36 @@
   
   <meta name="theme-color" />
 
-  
-  
-  
-  
-  <meta name="description" content="What is GDB？ GDB is the GNU Project debugger that allows you to see what&rsquo;s going on &ldquo;inside&rdquo; another program while it&rsquo;s executing &ndash; or what another program was doing when it crashed.
+  <meta name="description" content="What is GDB？
+GDB is the GNU Project debugger that allows you to see what&rsquo;s going on &ldquo;inside&rdquo; another program while it&rsquo;s executing &ndash; or what another program was doing when it crashed.
 There are four main things GDB can do (plus other things to support them) to help you catch errors on the fly:
-Start the program, specifying anything that might affect its behavior. Causes your program to stop on specified conditions." />
-  <meta name="author" content="Tian Jiale" />
-  
 
-  
-  
-  
-  
-  
-  
-  <link rel="preload stylesheet" as="style" href="/main.min.css" />
+Start the program, specifying anything that might affect its behavior.
+Causes your program to stop on specified conditions.
+Check what happens when the program stops.
+Change things in a program so you can try to correct the effects of one bug and move on to another bug.
 
-  
-  
-  
-  
+These programs may be executed on the same machine as GDB (native), on another machine (remote), or on an emulator. GDB runs on most popular UNIX and Microsoft Windows variants, as well as Mac OS X." />
+  <meta name="author" content="Tian Jiale&#39;s Blog" /><link
+    rel="preload stylesheet"
+    as="style"
+    href="/main.min.71a71e4bb7905b20072dde1c67299e252e8781f59045167d43a7102d5da4e040.css"
+    integrity="sha256-caceS7eQWyAHLd4cZymeJS6HgfWQRRZ9Q6cQLV2k4EA="
+    crossorigin="anonymous"
+  />
+
   
   <link rel="preload" as="image" href="/theme.png" />
 
-  
-  
-  
-  
   <link rel="preload" as="image" href="https://static.aecra.cn/avatar.png" />
-  
-  
 
-  
-  
   <link rel="preload" as="image" href="/github.svg" />
-  
-  
 
-  
-  
   <script
     defer
     src="/highlight.min.js"
-    onload="hljs.initHighlightingOnLoad();"
-  ></script>
-  
-
-  
-  
-  
-  
-<link
+    onload="hljs.initHighlightingOnLoad()"
+  ></script><link
   rel="stylesheet"
   href="https://cdn.jsdelivr.net/npm/katex@0.16.7/dist/katex.min.css"
   integrity="sha384-3UiQGuEI4TTMaFmGIZumfRPtfKQ3trwQE2JgosJxCnGmQpL/lJdjpcHkaaFwHlcI"
@@ -124,10 +71,7 @@ Start the program, specifying anything that might affect its behavior. Causes yo
   src="https://cdn.jsdelivr.net/npm/katex@0.16.7/dist/contrib/auto-render.min.js"
   integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
   crossorigin="anonymous"
-></script>
-
-
-<script>
+></script><script>
   document.addEventListener('DOMContentLoaded', () =>
     renderMathInElement(document.body, {
       
@@ -142,27 +86,22 @@ Start the program, specifying anything that might affect its behavior. Causes yo
   );
 </script>
 
-  
-  
-  
 
   
-  <link rel="icon" href="/favicon.ico" />
-  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <link
+    rel="icon"
+    href="/favicon.ico"
+  />
+  <link
+    rel="apple-touch-icon"
+    href="/apple-touch-icon.png"
+  />
 
-  
-  <meta name="generator" content="Hugo 0.127.0">
-
-  
-  
-  
-  
-  
-    
+  <meta name="generator" content="Hugo 0.172.4">
       <script async src="https://www.googletagmanager.com/gtag/js?id=G-V4ML7JFB21"></script>
       <script>
         var doNotTrack = false;
-        if ( false ) {
+        if ( true ) {
           var dnt = (navigator.doNotTrack || window.doNotTrack || navigator.msDoNotTrack);
           var doNotTrack = (dnt == "1" || dnt == "yes");
         }
@@ -173,66 +112,51 @@ Start the program, specifying anything that might affect its behavior. Causes yo
           gtag('config', 'G-V4ML7JFB21');
         }
       </script>
-    
-  
+	<meta itemprop="name" content="Brief Instructions for Using GDB">
+	<meta itemprop="description" content="I have been learning programming for five or six years, but I still don’t know how to use a powerful debugging tool such as GDB. After I learned it, I wrote this simple article. It is more about providing a reference on how to use it, and more detailed The content still needs to check the official documentation of GDB.">
+	<meta itemprop="datePublished" content="2022-10-31T20:27:48+00:00">
+	<meta itemprop="dateModified" content="2023-02-03T16:52:08+00:00">
+	<meta itemprop="wordCount" content="1435">
+	<meta itemprop="keywords" content="GDB"><meta property="og:url" content="/en/article/brief-instructions-for-using-gdb/">
+	<meta property="og:site_name" content="Tian Jiale&#39;s Blog">
+	<meta property="og:title" content="Brief Instructions for Using GDB">
+	<meta property="og:description" content="I have been learning programming for five or six years, but I still don’t know how to use a powerful debugging tool such as GDB. After I learned it, I wrote this simple article. It is more about providing a reference on how to use it, and more detailed The content still needs to check the official documentation of GDB.">
+	<meta property="og:locale" content="en">
+	<meta property="og:type" content="article">
+		<meta property="article:section" content="post">
+		<meta property="article:published_time" content="2022-10-31T20:27:48+00:00">
+		<meta property="article:modified_time" content="2023-02-03T16:52:08+00:00">
+		<meta property="article:tag" content="GDB">
 
+	<meta name="twitter:card" content="summary">
+	<meta name="twitter:title" content="Brief Instructions for Using GDB">
+	<meta name="twitter:description" content="I have been learning programming for five or six years, but I still don’t know how to use a powerful debugging tool such as GDB. After I learned it, I wrote this simple article. It is more about providing a reference on how to use it, and more detailed The content still needs to check the official documentation of GDB.">
 
-  
-  
-  <meta itemprop="name" content="Brief Instructions for Using GDB">
-  <meta itemprop="description" content="I have been learning programming for five or six years, but I still don’t know how to use a powerful debugging tool such as GDB. After I learned it, I wrote this simple article. It is more about providing a reference on how to use it, and more detailed The content still needs to check the official documentation of GDB.">
-  <meta itemprop="datePublished" content="2022-10-31T20:27:48+00:00">
-  <meta itemprop="dateModified" content="2023-02-03T16:52:08+00:00">
-  <meta itemprop="wordCount" content="1435">
-  <meta itemprop="keywords" content="GDB">
-  
-  <meta property="og:url" content="/en/article/brief-instructions-for-using-gdb/">
-  <meta property="og:site_name" content="Tian Jiale&#39;s Blog">
-  <meta property="og:title" content="Brief Instructions for Using GDB">
-  <meta property="og:description" content="I have been learning programming for five or six years, but I still don’t know how to use a powerful debugging tool such as GDB. After I learned it, I wrote this simple article. It is more about providing a reference on how to use it, and more detailed The content still needs to check the official documentation of GDB.">
-  <meta property="og:locale" content="en">
-  <meta property="og:type" content="article">
-    <meta property="article:section" content="post">
-    <meta property="article:published_time" content="2022-10-31T20:27:48+00:00">
-    <meta property="article:modified_time" content="2023-02-03T16:52:08+00:00">
-    <meta property="article:tag" content="GDB">
-
-  
-  
-  <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="Brief Instructions for Using GDB">
-  <meta name="twitter:description" content="I have been learning programming for five or six years, but I still don’t know how to use a powerful debugging tool such as GDB. After I learned it, I wrote this simple article. It is more about providing a reference on how to use it, and more detailed The content still needs to check the official documentation of GDB.">
-
-  
-  
-  
   <link rel="canonical" href="/en/article/brief-instructions-for-using-gdb/" />
-  
-  
 </head>
-
-  <body class="text-black duration-200 ease-out dark:text-white">
-    <header class="mx-auto flex h-[4.5rem] max-w-3xl px-8 lg:justify-center">
-  <div class="relative z-50 mr-auto flex items-center">
+<body
+    class="bg-(--bg) text-black antialiased duration-200 ease-out [-webkit-tap-highlight-color:transparent] dark:text-white"
+  ><header
+  class="mx-auto flex h-[4.5rem] max-w-(--w) px-8 whitespace-nowrap lg:justify-center"
+>
+  <div class="relative z-50 flex items-center ltr:mr-auto rtl:ml-auto">
     <a
-      class="-translate-x-[1px] -translate-y-[1px] text-2xl font-semibold"
+      class="-translate-y-[1px] text-2xl font-medium"
       href="/"
       >Tian Jiale&#39;s Blog</a
     >
     <div
-      class="btn-dark text-[0] ml-4 h-6 w-6 shrink-0 cursor-pointer [background:url(./theme.png)_left_center/_auto_theme('spacing.6')_no-repeat] [transition:_background-position_0.4s_steps(5)] dark:[background-position:right]"
+      class="btn-dark text-[0px] ltr:ml-4 rtl:mr-4 h-6 w-6 shrink-0 cursor-pointer [background:url(./theme.png)_left_center/_auto_theme('spacing.6')_no-repeat] [transition:_background-position_0.4s_steps(5)] dark:[background-position:right]"
       role="button"
       aria-label="Dark"
     ></div>
   </div>
 
   <div
-    class="btn-menu relative z-50 -mr-8 flex h-[4.5rem] w-[5rem] shrink-0 cursor-pointer flex-col items-center justify-center gap-2.5 lg:hidden"
+    class="btn-menu relative z-50 flex h-[4.5rem] w-[5rem] shrink-0 cursor-pointer flex-col items-center justify-center gap-2.5 lg:hidden ltr:-mr-8 rtl:-ml-8"
     role="button"
     aria-label="Menu"
   ></div>
-
-  
 
   <script>
     
@@ -251,7 +175,7 @@ Start the program, specifying anything that might affect its behavior. Causes yo
     const metaTheme = document.querySelector('meta[name="theme-color"]');
     const lightBg = '#faf8f1'.replace(/"/g, '');
     const setDark = (isDark) => {
-      metaTheme.setAttribute('content', isDark ? '#000' : lightBg);
+      metaTheme.setAttribute('content', isDark ? "rgb(0 0 0 / 85%)" : lightBg);
       htmlClass[isDark ? 'add' : 'remove']('dark');
       localStorage.setItem('dark', isDark);
     };
@@ -278,52 +202,25 @@ Start the program, specifying anything that might affect its behavior. Causes yo
   </script>
 
   <div
-    class="nav-wrapper fixed inset-x-0 top-full z-40 flex h-full select-none flex-col justify-center pb-16 duration-200 dark:bg-black lg:static lg:h-auto lg:flex-row lg:!bg-transparent lg:pb-0 lg:transition-none"
-  >
-    
-    
-
-    
-    <nav
-      class="mt-12 flex justify-center space-x-10 dark:invert lg:ml-12 lg:mt-0 lg:items-center lg:space-x-6"
+    class="nav-wrapper fixed inset-x-0 top-full z-40 flex h-full flex-col justify-center bg-(--bg) pb-16 duration-200 select-none lg:static lg:h-auto lg:flex-row lg:bg-transparent! lg:pb-0 lg:transition-none"
+  ><nav
+      class="mt-12 flex justify-center space-x-10 lg:mt-0 lg:items-center ltr:lg:ml-14 rtl:space-x-reverse rtl:lg:mr-14 dark:invert"
     >
-      
       <a
-        class="h-8 w-8 text-[0] [background:var(--url)_center_center/cover_no-repeat] lg:h-6 lg:w-6"
+        class="h-7 w-7 text-[0px] [background:var(--url)_center_center/cover_no-repeat] lg:h-6 lg:w-6"
         style="--url: url(./github.svg)"
         href="https://github.com/aecra"
         target="_blank"
         rel="me"
-      >
-        github
-      </a>
-      
+      >github</a>
     </nav>
-    
   </div>
 </header>
-
-
-    <main
-      class="prose prose-neutral relative mx-auto min-h-[calc(100%-9rem)] max-w-3xl px-8 pb-16 pt-12 dark:prose-invert"
-    >
-      
-
-<article>
-  <header class="mb-16">
-    <h1 class="!my-0 pb-2.5">Brief Instructions for Using GDB</h1>
-
-    
-    <div class="text-sm antialiased opacity-60">
-      
-      <time>Oct 31, 2022</time>
-      
-      
-      
-      
-    </div>
-    
-  </header>
+<main
+      class="prose prose-neutral dark:prose-invert relative mx-auto min-h-[calc(100vh-9rem)] max-w-(--w) px-8 pt-14 pb-16"
+    ><article>
+  <header class="mb-14">
+    <h1 class="my-0! pb-2.5">Brief Instructions for Using GDB</h1><div class="text-xs antialiased opacity-60"><time>Oct 31, 2022</time></div></header>
 
   <section><h2 id="what-is-gdb">What is GDB？</h2>
 <p><a href="https://www.sourceware.org/gdb/">GDB</a> is the GNU Project debugger that allows you to see what&rsquo;s going on &ldquo;inside&rdquo; another program while it&rsquo;s executing &ndash; or what another program was doing when it crashed.</p>
@@ -352,7 +249,7 @@ Start the program, specifying anything that might affect its behavior. Causes yo
 </ul>
 <h2 id="how-to-run-a-gdb">How to run a GDB？</h2>
 <p>If we use [tldr](<a href="https://tldr.sh/">tldr pages</a>) to see how to use gdb, we can get the following prompt:</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>$ tldr gdb
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>$ tldr gdb
 </span></span><span style="display:flex;"><span>gdb
 </span></span><span style="display:flex;"><span>The GNU Debugger.More information: https://www.gnu.org/software/gdb.
 </span></span><span style="display:flex;"><span>
@@ -378,8 +275,8 @@ Start the program, specifying anything that might affect its behavior. Causes yo
 <li>Execute a program and pass in parameters and debug.</li>
 </ul>
 <p>We write a simple C language program as our debugger.</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-c" data-lang="c"><span style="display:flex;"><span><span style="color:#75715e">#include</span> <span style="color:#75715e">&lt;stdio.h&gt;</span><span style="color:#75715e">
-</span></span></span><span style="display:flex;"><span><span style="color:#75715e"></span>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-c" data-lang="c"><span style="display:flex;"><span><span style="color:#75715e">#include</span> <span style="color:#75715e">&lt;stdio.h&gt;</span><span style="color:#75715e">
+</span></span></span><span style="display:flex;"><span>
 </span></span><span style="display:flex;"><span><span style="color:#66d9ef">int</span> <span style="color:#a6e22e">main</span>()
 </span></span><span style="display:flex;"><span>{
 </span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">int</span> a <span style="color:#f92672">=</span> <span style="color:#ae81ff">1</span>, b <span style="color:#f92672">=</span> <span style="color:#ae81ff">2</span>, c <span style="color:#f92672">=</span> <span style="color:#ae81ff">0</span>;
@@ -389,11 +286,11 @@ Start the program, specifying anything that might affect its behavior. Causes yo
 </span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">return</span> <span style="color:#ae81ff">0</span>;
 </span></span><span style="display:flex;"><span>}
 </span></span></code></pre></div><p>Compile and link to an executable file with debugging information:</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>gcc -g a.c -o a
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>gcc -g a.c -o a
 </span></span></code></pre></div><p>Start GDB debugging with the following command:</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>gdb a
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>gdb a
 </span></span></code></pre></div><p>After entering GDB, information similar to the following will be displayed:</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-text" data-lang="text"><span style="display:flex;"><span>GNU gdb (Debian 10.1-1.7) 10.1.90.20210103-git
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-text" data-lang="text"><span style="display:flex;"><span>GNU gdb (Debian 10.1-1.7) 10.1.90.20210103-git
 </span></span><span style="display:flex;"><span>Copyright (C) 2021 Free Software Foundation, Inc.
 </span></span><span style="display:flex;"><span>License GPLv3+: GNU GPL version 3 or later &lt;http://gnu.org/licenses/gpl.html&gt;
 </span></span><span style="display:flex;"><span>This is free software: you are free to change and redistribute it.
@@ -471,7 +368,7 @@ Start the program, specifying anything that might affect its behavior. Causes yo
 <p>Display the currently running source code:</p>
 <pre tabindex="0"><code class="language-gdb" data-lang="gdb">(gdb) layout src
 </code></pre><p>We can get the following page:</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-text" data-lang="text"><span style="display:flex;"><span>┌─a.c────────────────────────────────────────────────────────────────────────────┐
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-text" data-lang="text"><span style="display:flex;"><span>┌─a.c────────────────────────────────────────────────────────────────────────────┐
 </span></span><span style="display:flex;"><span>│   1           #include &lt;stdio.h&gt;                                               │
 </span></span><span style="display:flex;"><span>│   2                                                                            │
 </span></span><span style="display:flex;"><span>│   3           int main()                                                       │
@@ -498,7 +395,7 @@ Start the program, specifying anything that might affect its behavior. Causes yo
 </span></span></code></pre></div><p>Show assembly code:</p>
 <pre tabindex="0"><code class="language-gdb" data-lang="gdb">(gdb) layout src
 </code></pre><p>Get the following page:</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-text" data-lang="text"><span style="display:flex;"><span>┌────────────────────────────────────────────────────────────────────────────────┐
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-text" data-lang="text"><span style="display:flex;"><span>┌────────────────────────────────────────────────────────────────────────────────┐
 </span></span><span style="display:flex;"><span>│   0x555555555135 &lt;main&gt;           push   %rbp                                  │
 </span></span><span style="display:flex;"><span>│   0x555555555136 &lt;main+1&gt;         mov    %rsp,%rbp                             │
 </span></span><span style="display:flex;"><span>│   0x555555555139 &lt;main+4&gt;         sub    $0x10,%rsp                            │
@@ -524,69 +421,31 @@ Start the program, specifying anything that might affect its behavior. Causes yo
 </span></span><span style="display:flex;"><span>(gdb)
 </span></span></code></pre></div></section>
 
-  
-  
-  <footer class="mt-12 flex flex-wrap">
-     
-    <a
-      class="mb-1.5 mr-1.5 rounded-lg bg-black/[3%] px-5 py-1.5 no-underline dark:bg-white/[8%]"
+  <footer class="mt-12 flex flex-wrap"><a
+      class="mb-1.5 rounded-lg bg-black/[3%] px-5 py-1 no-underline hover:bg-black/[6%] ltr:mr-1.5 rtl:ml-1.5 dark:bg-white/[8%] dark:hover:bg-white/[12%]"
       href="/tags/gdb"
       >GDB</a
-    >
-    
-  </footer>
-  
-
-  
-  
-  
-  
-  <nav class="mt-24 flex rounded-lg bg-black/[3%] text-lg dark:bg-white/[8%]">
-    
-    
-    <a
-      class="ml-auto flex w-1/2 items-center justify-end rounded-r-md p-6 pl-3 font-semibold no-underline hover:bg-black/[2%] dark:hover:bg-white/[3%]"
+    ></footer><nav
+    class="mt-24 flex overflow-hidden rounded-xl bg-black/[3%] text-lg leading-[1.2]! *:flex *:w-1/2 *:items-center *:p-5 *:font-medium *:no-underline dark:bg-white/[8%] [&>*:hover]:bg-black/[2%] dark:[&>*:hover]:bg-white/[3%]"
+  ><a
+      class="justify-end pl-3 ltr:ml-auto rtl:mr-auto"
       href="/en/article/podman-build-container-residual-problem-when-the-build-process-is-forced-to-terminate/"
-      ><span>Podman build container residual problem when the build process is forced to terminate</span><span class="ml-1.5">→</span></a
-    >
-    
-  </nav>
-  
-  
-
-  
-  
-
-  
-  
-
-  
-
-
-  
-</article>
-
-
-    </main>
-
-    <footer
-  class="opaco mx-auto flex h-[4.5rem] max-w-3xl items-center px-8 text-[0.9em] opacity-60"
+      ><span>Podman build container residual problem when the build process is forced to terminate</span><span class="ltr:ml-1.5 rtl:mr-1.5">→</span></a
+    ></nav></article></main><footer
+  class="mx-auto flex h-[4.5rem] max-w-(--w) items-center px-8 text-xs tracking-wider uppercase opacity-60"
 >
-  <div class="mr-auto">
-    &copy; 2024
-    <a class="link" href="/">Tian Jiale&#39;s Blog</a>
-  </div>
+  <div class="mr-auto">&copy;2026
+    <a class="link" href="/">Tian Jiale&#39;s Blog</a></div>
   <a class="link mx-6" href="https://gohugo.io/" rel="noopener" target="_blank"
-    >Powered by Hugo️️</a
+    >powered by hugo️️</a
   >️
   <a
     class="link"
     href="https://github.com/nanxiaobei/hugo-paper"
     rel="noopener"
     target="_blank"
-    >✎ Paper</a
+    >hugo-paper</a
   >
 </footer>
-
-  </body>
+</body>
 </html>

@@ -6,42 +6,12 @@
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 <html
   class="not-ready lg:text-base"
-  style="--bg: #faf8f1"
+  style="--bg:#faf8f1"
   lang="zh-cn"
->
-  <head>
+  dir="ltr"
+><head>
   <meta charset="utf-8" />
   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
   <meta
@@ -55,57 +25,30 @@
   
   <meta name="theme-color" />
 
-  
-  
-  
-  
-  <meta name="description" content="异步编程 该部分可以参考 JavaScript 中的异步编程，其中较为详细地介绍了各种异步编程的实现方案的优缺点，为了方便开发我使用了 async/await 方式去解决异步编程的问题。 错" />
-  <meta name="author" content="Tian Jiale" />
-  
+  <meta name="description" content="异步编程
+该部分可以参考 JavaScript 中的异步编程，其中较为详细地介绍了各种异步编程的实现方案的优缺点，为了方便开发我使用了 async/await 方式去解决异步编程的问题。
+错误处理
+在上面文章中 async/await 的方案中无法实现 Promise 的错误处理，该问题是在处理项目 网络书签 时遇到的，原始代码如下：" />
+  <meta name="author" content="Tian Jiale&#39;s Blog" /><link
+    rel="preload stylesheet"
+    as="style"
+    href="/main.min.71a71e4bb7905b20072dde1c67299e252e8781f59045167d43a7102d5da4e040.css"
+    integrity="sha256-caceS7eQWyAHLd4cZymeJS6HgfWQRRZ9Q6cQLV2k4EA="
+    crossorigin="anonymous"
+  />
 
-  
-  
-  
-  
-  
-  
-  <link rel="preload stylesheet" as="style" href="/main.min.css" />
-
-  
-  
-  
-  
   
   <link rel="preload" as="image" href="/theme.png" />
 
-  
-  
-  
-  
   <link rel="preload" as="image" href="https://static.aecra.cn/avatar.png" />
-  
-  
 
-  
-  
   <link rel="preload" as="image" href="/github.svg" />
-  
-  
 
-  
-  
   <script
     defer
     src="/highlight.min.js"
-    onload="hljs.initHighlightingOnLoad();"
-  ></script>
-  
-
-  
-  
-  
-  
-<link
+    onload="hljs.initHighlightingOnLoad()"
+  ></script><link
   rel="stylesheet"
   href="https://cdn.jsdelivr.net/npm/katex@0.16.7/dist/katex.min.css"
   integrity="sha384-3UiQGuEI4TTMaFmGIZumfRPtfKQ3trwQE2JgosJxCnGmQpL/lJdjpcHkaaFwHlcI"
@@ -122,10 +65,7 @@
   src="https://cdn.jsdelivr.net/npm/katex@0.16.7/dist/contrib/auto-render.min.js"
   integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
   crossorigin="anonymous"
-></script>
-
-
-<script>
+></script><script>
   document.addEventListener('DOMContentLoaded', () =>
     renderMathInElement(document.body, {
       
@@ -140,27 +80,22 @@
   );
 </script>
 
-  
-  
-  
 
   
-  <link rel="icon" href="/favicon.ico" />
-  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <link
+    rel="icon"
+    href="/favicon.ico"
+  />
+  <link
+    rel="apple-touch-icon"
+    href="/apple-touch-icon.png"
+  />
 
-  
-  <meta name="generator" content="Hugo 0.127.0">
-
-  
-  
-  
-  
-  
-    
+  <meta name="generator" content="Hugo 0.172.4">
       <script async src="https://www.googletagmanager.com/gtag/js?id=G-V4ML7JFB21"></script>
       <script>
         var doNotTrack = false;
-        if ( false ) {
+        if ( true ) {
           var dnt = (navigator.doNotTrack || window.doNotTrack || navigator.msDoNotTrack);
           var doNotTrack = (dnt == "1" || dnt == "yes");
         }
@@ -171,66 +106,51 @@
           gtag('config', 'G-V4ML7JFB21');
         }
       </script>
-    
-  
+	<meta itemprop="name" content="如何优雅地实现 async/await 的错误处理">
+	<meta itemprop="description" content="Promise 解决了回调地狱问题，但 then 的链式调用并不那么美观而且不能有效地定位错误，async / await 不能有效地处理错误，所以本文中引入了一个包装函数来处理我们每次使用 await / Promise 的错误信息">
+	<meta itemprop="datePublished" content="2021-10-18T16:53:59+00:00">
+	<meta itemprop="dateModified" content="2021-10-18T16:53:59+00:00">
+	<meta itemprop="wordCount" content="783">
+	<meta itemprop="keywords" content="Javascript"><meta property="og:url" content="/article/how-to-gracefully-implement-async-await-error-handing/">
+	<meta property="og:site_name" content="Tian Jiale&#39;s Blog">
+	<meta property="og:title" content="如何优雅地实现 async/await 的错误处理">
+	<meta property="og:description" content="Promise 解决了回调地狱问题，但 then 的链式调用并不那么美观而且不能有效地定位错误，async / await 不能有效地处理错误，所以本文中引入了一个包装函数来处理我们每次使用 await / Promise 的错误信息">
+	<meta property="og:locale" content="zh_cn">
+	<meta property="og:type" content="article">
+		<meta property="article:section" content="post">
+		<meta property="article:published_time" content="2021-10-18T16:53:59+00:00">
+		<meta property="article:modified_time" content="2021-10-18T16:53:59+00:00">
+		<meta property="article:tag" content="Javascript">
 
+	<meta name="twitter:card" content="summary">
+	<meta name="twitter:title" content="如何优雅地实现 async/await 的错误处理">
+	<meta name="twitter:description" content="Promise 解决了回调地狱问题，但 then 的链式调用并不那么美观而且不能有效地定位错误，async / await 不能有效地处理错误，所以本文中引入了一个包装函数来处理我们每次使用 await / Promise 的错误信息">
 
-  
-  
-  <meta itemprop="name" content="如何优雅地实现 async/await 的错误处理">
-  <meta itemprop="description" content="Promise 解决了回调地狱问题，但 then 的链式调用并不那么美观而且不能有效地定位错误，async / await 不能有效地处理错误，所以本文中引入了一个包装函数来处理我们每次使用 await / Promise 的错误信息">
-  <meta itemprop="datePublished" content="2021-10-18T16:53:59+00:00">
-  <meta itemprop="dateModified" content="2021-10-18T16:53:59+00:00">
-  <meta itemprop="wordCount" content="783">
-  <meta itemprop="keywords" content="JavaScript">
-  
-  <meta property="og:url" content="/article/how-to-gracefully-implement-async-await-error-handing/">
-  <meta property="og:site_name" content="Tian Jiale&#39;s Blog">
-  <meta property="og:title" content="如何优雅地实现 async/await 的错误处理">
-  <meta property="og:description" content="Promise 解决了回调地狱问题，但 then 的链式调用并不那么美观而且不能有效地定位错误，async / await 不能有效地处理错误，所以本文中引入了一个包装函数来处理我们每次使用 await / Promise 的错误信息">
-  <meta property="og:locale" content="zh_cn">
-  <meta property="og:type" content="article">
-    <meta property="article:section" content="post">
-    <meta property="article:published_time" content="2021-10-18T16:53:59+00:00">
-    <meta property="article:modified_time" content="2021-10-18T16:53:59+00:00">
-    <meta property="article:tag" content="JavaScript">
-
-  
-  
-  <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="如何优雅地实现 async/await 的错误处理">
-  <meta name="twitter:description" content="Promise 解决了回调地狱问题，但 then 的链式调用并不那么美观而且不能有效地定位错误，async / await 不能有效地处理错误，所以本文中引入了一个包装函数来处理我们每次使用 await / Promise 的错误信息">
-
-  
-  
-  
   <link rel="canonical" href="/article/how-to-gracefully-implement-async-await-error-handing/" />
-  
-  
 </head>
-
-  <body class="text-black duration-200 ease-out dark:text-white">
-    <header class="mx-auto flex h-[4.5rem] max-w-3xl px-8 lg:justify-center">
-  <div class="relative z-50 mr-auto flex items-center">
+<body
+    class="bg-(--bg) text-black antialiased duration-200 ease-out [-webkit-tap-highlight-color:transparent] dark:text-white"
+  ><header
+  class="mx-auto flex h-[4.5rem] max-w-(--w) px-8 whitespace-nowrap lg:justify-center"
+>
+  <div class="relative z-50 flex items-center ltr:mr-auto rtl:ml-auto">
     <a
-      class="-translate-x-[1px] -translate-y-[1px] text-2xl font-semibold"
+      class="-translate-y-[1px] text-2xl font-medium"
       href="/"
       >Tian Jiale&#39;s Blog</a
     >
     <div
-      class="btn-dark text-[0] ml-4 h-6 w-6 shrink-0 cursor-pointer [background:url(./theme.png)_left_center/_auto_theme('spacing.6')_no-repeat] [transition:_background-position_0.4s_steps(5)] dark:[background-position:right]"
+      class="btn-dark text-[0px] ltr:ml-4 rtl:mr-4 h-6 w-6 shrink-0 cursor-pointer [background:url(./theme.png)_left_center/_auto_theme('spacing.6')_no-repeat] [transition:_background-position_0.4s_steps(5)] dark:[background-position:right]"
       role="button"
       aria-label="Dark"
     ></div>
   </div>
 
   <div
-    class="btn-menu relative z-50 -mr-8 flex h-[4.5rem] w-[5rem] shrink-0 cursor-pointer flex-col items-center justify-center gap-2.5 lg:hidden"
+    class="btn-menu relative z-50 flex h-[4.5rem] w-[5rem] shrink-0 cursor-pointer flex-col items-center justify-center gap-2.5 lg:hidden ltr:-mr-8 rtl:-ml-8"
     role="button"
     aria-label="Menu"
   ></div>
-
-  
 
   <script>
     
@@ -249,7 +169,7 @@
     const metaTheme = document.querySelector('meta[name="theme-color"]');
     const lightBg = '#faf8f1'.replace(/"/g, '');
     const setDark = (isDark) => {
-      metaTheme.setAttribute('content', isDark ? '#000' : lightBg);
+      metaTheme.setAttribute('content', isDark ? "rgb(0 0 0 / 85%)" : lightBg);
       htmlClass[isDark ? 'add' : 'remove']('dark');
       localStorage.setItem('dark', isDark);
     };
@@ -276,90 +196,57 @@
   </script>
 
   <div
-    class="nav-wrapper fixed inset-x-0 top-full z-40 flex h-full select-none flex-col justify-center pb-16 duration-200 dark:bg-black lg:static lg:h-auto lg:flex-row lg:!bg-transparent lg:pb-0 lg:transition-none"
-  >
-    
-    
-    <nav class="lg:ml-12 lg:flex lg:flex-row lg:items-center lg:space-x-6">
-      
-      <a
-        class="block text-center text-2xl leading-[5rem] lg:text-base lg:font-normal"
+    class="nav-wrapper fixed inset-x-0 top-full z-40 flex h-full flex-col justify-center bg-(--bg) pb-16 duration-200 select-none lg:static lg:h-auto lg:flex-row lg:bg-transparent! lg:pb-0 lg:transition-none"
+  ><nav
+      class="lg:ml-12 lg:flex lg:flex-row lg:items-center lg:space-x-10 rtl:space-x-reverse"
+    ><a
+        class="block text-center text-xl leading-[5rem] lg:text-base lg:font-normal"
         href="/about/"
         >关 于</a
-      >
-      
-      <a
-        class="block text-center text-2xl leading-[5rem] lg:text-base lg:font-normal"
+      ><a
+        class="block text-center text-xl leading-[5rem] lg:text-base lg:font-normal"
         href="/link/"
         >友 链</a
-      >
-      
-    </nav>
-    
-
-    
-    <nav
-      class="mt-12 flex justify-center space-x-10 dark:invert lg:ml-12 lg:mt-0 lg:items-center lg:space-x-6"
+      ></nav><nav
+      class="mt-12 flex justify-center space-x-10 lg:mt-0 lg:items-center ltr:lg:ml-14 rtl:space-x-reverse rtl:lg:mr-14 dark:invert"
     >
-      
       <a
-        class="h-8 w-8 text-[0] [background:var(--url)_center_center/cover_no-repeat] lg:h-6 lg:w-6"
+        class="h-7 w-7 text-[0px] [background:var(--url)_center_center/cover_no-repeat] lg:h-6 lg:w-6"
         style="--url: url(./github.svg)"
         href="https://github.com/aecra"
         target="_blank"
         rel="me"
-      >
-        github
-      </a>
-      
+      >github</a>
     </nav>
-    
   </div>
 </header>
-
-
-    <main
-      class="prose prose-neutral relative mx-auto min-h-[calc(100%-9rem)] max-w-3xl px-8 pb-16 pt-12 dark:prose-invert"
-    >
-      
-
-<article>
-  <header class="mb-16">
-    <h1 class="!my-0 pb-2.5">如何优雅地实现 async/await 的错误处理</h1>
-
-    
-    <div class="text-sm antialiased opacity-60">
-      
-      <time>Oct 18, 2021</time>
-      
-      
-      
-      
-    </div>
-    
-  </header>
+<main
+      class="prose prose-neutral dark:prose-invert relative mx-auto min-h-[calc(100vh-9rem)] max-w-(--w) px-8 pt-14 pb-16"
+    ><article>
+  <header class="mb-14">
+    <h1 class="my-0! pb-2.5">如何优雅地实现 async/await 的错误处理</h1><div class="text-xs antialiased opacity-60"><time>Oct 18, 2021</time></div></header>
 
   <section><h2 id="异步编程">异步编程</h2>
 <p>该部分可以参考 <a href="/article/asynchronous-programming-in-javascript/">JavaScript 中的异步编程</a>，其中较为详细地介绍了各种异步编程的实现方案的优缺点，为了方便开发我使用了 async/await 方式去解决异步编程的问题。</p>
 <h2 id="错误处理">错误处理</h2>
 <p>在上面文章中 async/await 的方案中无法实现 Promise 的错误处理，该问题是在处理项目 <a href="https://github.com/aecra/bookmark">网络书签</a> 时遇到的，原始代码如下：</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-js" data-lang="js"><span style="display:flex;"><span><span style="color:#a6e22e">exports</span>.<span style="color:#a6e22e">main</span> <span style="color:#f92672">=</span> <span style="color:#66d9ef">async</span> (<span style="color:#a6e22e">event</span>) =&gt; {
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-js" data-lang="js"><span style="display:flex;"><span><span style="color:#a6e22e">exports</span>.<span style="color:#a6e22e">main</span> <span style="color:#f92672">=</span> <span style="color:#66d9ef">async</span> (<span style="color:#a6e22e">event</span>) =&gt; {
 </span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">const</span> <span style="color:#a6e22e">client</span> <span style="color:#f92672">=</span> <span style="color:#a6e22e">createClient</span>(<span style="color:#a6e22e">event</span>.<span style="color:#a6e22e">webdavurl</span>, {
 </span></span><span style="display:flex;"><span>    <span style="color:#a6e22e">username</span><span style="color:#f92672">:</span> <span style="color:#a6e22e">event</span>.<span style="color:#a6e22e">username</span>,
 </span></span><span style="display:flex;"><span>    <span style="color:#a6e22e">password</span><span style="color:#f92672">:</span> <span style="color:#a6e22e">event</span>.<span style="color:#a6e22e">password</span>,
 </span></span><span style="display:flex;"><span>  });
 </span></span><span style="display:flex;"><span>  <span style="color:#75715e">// 获取文件内容
-</span></span></span><span style="display:flex;"><span><span style="color:#75715e"></span>  <span style="color:#66d9ef">const</span> <span style="color:#a6e22e">buff</span> <span style="color:#f92672">=</span> <span style="color:#66d9ef">await</span> <span style="color:#a6e22e">client</span>.<span style="color:#a6e22e">getFileContents</span>(<span style="color:#a6e22e">event</span>.<span style="color:#a6e22e">path</span>);
+</span></span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">const</span> <span style="color:#a6e22e">buff</span> <span style="color:#f92672">=</span> <span style="color:#66d9ef">await</span> <span style="color:#a6e22e">client</span>.<span style="color:#a6e22e">getFileContents</span>(<span style="color:#a6e22e">event</span>.<span style="color:#a6e22e">path</span>);
 </span></span><span style="display:flex;"><span>  <span style="color:#75715e">// 将文件内容从二进制转换成字符串
-</span></span></span><span style="display:flex;"><span><span style="color:#75715e"></span>  <span style="color:#66d9ef">const</span> <span style="color:#a6e22e">decoder</span> <span style="color:#f92672">=</span> <span style="color:#66d9ef">new</span> <span style="color:#a6e22e">util</span>.<span style="color:#a6e22e">TextDecoder</span>();
+</span></span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">const</span> <span style="color:#a6e22e">decoder</span> <span style="color:#f92672">=</span> <span style="color:#66d9ef">new</span> <span style="color:#a6e22e">util</span>.<span style="color:#a6e22e">TextDecoder</span>();
 </span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">const</span> <span style="color:#a6e22e">xmldata</span> <span style="color:#f92672">=</span> <span style="color:#a6e22e">decoder</span>.<span style="color:#a6e22e">decode</span>(<span style="color:#a6e22e">buff</span>);
 </span></span><span style="display:flex;"><span>  <span style="color:#75715e">// 解析文件内容
-</span></span></span><span style="display:flex;"><span><span style="color:#75715e"></span>  <span style="color:#66d9ef">const</span> <span style="color:#a6e22e">parser</span> <span style="color:#f92672">=</span> <span style="color:#66d9ef">new</span> <span style="color:#a6e22e">xml2js</span>.<span style="color:#a6e22e">Parser</span>();
+</span></span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">const</span> <span style="color:#a6e22e">parser</span> <span style="color:#f92672">=</span> <span style="color:#66d9ef">new</span> <span style="color:#a6e22e">xml2js</span>.<span style="color:#a6e22e">Parser</span>();
 </span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">const</span> <span style="color:#a6e22e">bookmark</span> <span style="color:#f92672">=</span> <span style="color:#66d9ef">await</span> <span style="color:#a6e22e">parser</span>.<span style="color:#a6e22e">parseStringPromise</span>(<span style="color:#a6e22e">xmldata</span>);
 </span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">return</span> { <span style="color:#a6e22e">xbel</span><span style="color:#f92672">:</span> <span style="color:#a6e22e">bookmark</span>.<span style="color:#a6e22e">xbel</span> };
 </span></span><span style="display:flex;"><span>};
 </span></span></code></pre></div><p>如上可见，async/await 方式中我并没有添加任何错误处理程序，在这两天开始完善代码的时候，尝试过用 Promise.then().catch() 的方法去实现，但不能完美地定位某个错误(增加的那个 if 多丑啊)，而且代码量明显增加，代码如下：</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-js" data-lang="js"><span style="display:flex;"><span><span style="color:#a6e22e">exports</span>.<span style="color:#a6e22e">main</span> <span style="color:#f92672">=</span> <span style="color:#66d9ef">async</span> (<span style="color:#a6e22e">event</span>) =&gt; {
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-js" data-lang="js"><span style="display:flex;"><span><span style="color:#a6e22e">exports</span>.<span style="color:#a6e22e">main</span> <span style="color:#f92672">=</span> <span style="color:#66d9ef">async</span> (<span style="color:#a6e22e">event</span>) =&gt; {
 </span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">const</span> <span style="color:#a6e22e">client</span> <span style="color:#f92672">=</span> <span style="color:#a6e22e">createClient</span>(<span style="color:#a6e22e">event</span>.<span style="color:#a6e22e">webdavurl</span>, {
 </span></span><span style="display:flex;"><span>    <span style="color:#a6e22e">username</span><span style="color:#f92672">:</span> <span style="color:#a6e22e">event</span>.<span style="color:#a6e22e">username</span>,
 </span></span><span style="display:flex;"><span>    <span style="color:#a6e22e">password</span><span style="color:#f92672">:</span> <span style="color:#a6e22e">event</span>.<span style="color:#a6e22e">password</span>,
@@ -368,10 +255,10 @@
 </span></span><span style="display:flex;"><span>    .<span style="color:#a6e22e">getFileContents</span>(<span style="color:#a6e22e">event</span>.<span style="color:#a6e22e">path</span>)
 </span></span><span style="display:flex;"><span>    .<span style="color:#a6e22e">then</span>((<span style="color:#a6e22e">buff</span>) =&gt; {
 </span></span><span style="display:flex;"><span>      <span style="color:#75715e">// 将文件内容从二进制转换成字符串
-</span></span></span><span style="display:flex;"><span><span style="color:#75715e"></span>      <span style="color:#66d9ef">const</span> <span style="color:#a6e22e">decoder</span> <span style="color:#f92672">=</span> <span style="color:#66d9ef">new</span> <span style="color:#a6e22e">util</span>.<span style="color:#a6e22e">TextDecoder</span>();
+</span></span></span><span style="display:flex;"><span>      <span style="color:#66d9ef">const</span> <span style="color:#a6e22e">decoder</span> <span style="color:#f92672">=</span> <span style="color:#66d9ef">new</span> <span style="color:#a6e22e">util</span>.<span style="color:#a6e22e">TextDecoder</span>();
 </span></span><span style="display:flex;"><span>      <span style="color:#66d9ef">const</span> <span style="color:#a6e22e">xmldata</span> <span style="color:#f92672">=</span> <span style="color:#a6e22e">decoder</span>.<span style="color:#a6e22e">decode</span>(<span style="color:#a6e22e">buff</span>);
 </span></span><span style="display:flex;"><span>      <span style="color:#75715e">// 解析文件内容
-</span></span></span><span style="display:flex;"><span><span style="color:#75715e"></span>      <span style="color:#66d9ef">const</span> <span style="color:#a6e22e">parser</span> <span style="color:#f92672">=</span> <span style="color:#66d9ef">new</span> <span style="color:#a6e22e">xml2js</span>.<span style="color:#a6e22e">Parser</span>();
+</span></span></span><span style="display:flex;"><span>      <span style="color:#66d9ef">const</span> <span style="color:#a6e22e">parser</span> <span style="color:#f92672">=</span> <span style="color:#66d9ef">new</span> <span style="color:#a6e22e">xml2js</span>.<span style="color:#a6e22e">Parser</span>();
 </span></span><span style="display:flex;"><span>      <span style="color:#66d9ef">return</span> <span style="color:#a6e22e">parser</span>.<span style="color:#a6e22e">parseStringPromise</span>(<span style="color:#a6e22e">xmldata</span>);
 </span></span><span style="display:flex;"><span>    })
 </span></span><span style="display:flex;"><span>    .<span style="color:#a6e22e">then</span>((<span style="color:#a6e22e">bookmark</span>) =&gt; ({
@@ -394,11 +281,11 @@
 <h2 id="await-to">await-to</h2>
 <p>await-to 的思想很简单，其中借鉴了 Go 的错误处理方法，对 Promise 进行包装。</p>
 <p>Go 的错误处理方法如下：</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-go" data-lang="go"><span style="display:flex;"><span><span style="color:#a6e22e">data</span>, <span style="color:#a6e22e">err</span> <span style="color:#f92672">:=</span> <span style="color:#a6e22e">db</span>.<span style="color:#a6e22e">Query</span>(<span style="color:#e6db74">&#34;SELECT ...&#34;</span>)
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-go" data-lang="go"><span style="display:flex;"><span><span style="color:#a6e22e">data</span>, <span style="color:#a6e22e">err</span> <span style="color:#f92672">:=</span> <span style="color:#a6e22e">db</span>.<span style="color:#a6e22e">Query</span>(<span style="color:#e6db74">&#34;SELECT ...&#34;</span>)
 </span></span><span style="display:flex;"><span><span style="color:#66d9ef">if</span> <span style="color:#a6e22e">err</span> <span style="color:#f92672">!=</span> <span style="color:#66d9ef">nil</span> { <span style="color:#66d9ef">return</span> <span style="color:#a6e22e">err</span> }
 </span></span></code></pre></div><p>很容易地就想到我们可以采用类似的方式去解决 async/await 的错误。</p>
 <p>创建一个包装函数如下：</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-js" data-lang="js"><span style="display:flex;"><span><span style="color:#66d9ef">function</span> <span style="color:#a6e22e">to</span>(<span style="color:#a6e22e">promise</span>) {
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-js" data-lang="js"><span style="display:flex;"><span><span style="color:#66d9ef">function</span> <span style="color:#a6e22e">to</span>(<span style="color:#a6e22e">promise</span>) {
 </span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">return</span> <span style="color:#a6e22e">promise</span>
 </span></span><span style="display:flex;"><span>    .<span style="color:#a6e22e">then</span>((<span style="color:#a6e22e">data</span>) =&gt; {
 </span></span><span style="display:flex;"><span>      <span style="color:#66d9ef">return</span> [<span style="color:#66d9ef">null</span>, <span style="color:#a6e22e">data</span>];
@@ -406,7 +293,7 @@
 </span></span><span style="display:flex;"><span>    .<span style="color:#66d9ef">catch</span>((<span style="color:#a6e22e">err</span>) =&gt; [<span style="color:#a6e22e">err</span>]);
 </span></span><span style="display:flex;"><span>}
 </span></span></code></pre></div><p>上面的代码可以改成：</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-js" data-lang="js"><span style="display:flex;"><span><span style="color:#a6e22e">exports</span>.<span style="color:#a6e22e">main</span> <span style="color:#f92672">=</span> <span style="color:#66d9ef">async</span> (<span style="color:#a6e22e">event</span>) =&gt; {
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-js" data-lang="js"><span style="display:flex;"><span><span style="color:#a6e22e">exports</span>.<span style="color:#a6e22e">main</span> <span style="color:#f92672">=</span> <span style="color:#66d9ef">async</span> (<span style="color:#a6e22e">event</span>) =&gt; {
 </span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">const</span> <span style="color:#a6e22e">client</span> <span style="color:#f92672">=</span> <span style="color:#a6e22e">createClient</span>(
 </span></span><span style="display:flex;"><span>    <span style="color:#a6e22e">event</span>.<span style="color:#a6e22e">webdavurl</span>,
 </span></span><span style="display:flex;"><span>    {
@@ -415,88 +302,46 @@
 </span></span><span style="display:flex;"><span>    },
 </span></span><span style="display:flex;"><span>  );
 </span></span><span style="display:flex;"><span>  <span style="color:#75715e">// 获取文件内容
-</span></span></span><span style="display:flex;"><span><span style="color:#75715e"></span>  <span style="color:#66d9ef">const</span> [<span style="color:#a6e22e">err1</span>, <span style="color:#a6e22e">buff</span>] <span style="color:#f92672">=</span> <span style="color:#66d9ef">await</span> <span style="color:#a6e22e">to</span>(<span style="color:#a6e22e">client</span>.<span style="color:#a6e22e">getFileContents</span>(<span style="color:#a6e22e">event</span>.<span style="color:#a6e22e">path</span>));
+</span></span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">const</span> [<span style="color:#a6e22e">err1</span>, <span style="color:#a6e22e">buff</span>] <span style="color:#f92672">=</span> <span style="color:#66d9ef">await</span> <span style="color:#a6e22e">to</span>(<span style="color:#a6e22e">client</span>.<span style="color:#a6e22e">getFileContents</span>(<span style="color:#a6e22e">event</span>.<span style="color:#a6e22e">path</span>));
 </span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">if</span> (<span style="color:#a6e22e">err1</span>) <span style="color:#66d9ef">return</span> { <span style="color:#a6e22e">error</span><span style="color:#f92672">:</span> <span style="color:#e6db74">&#39;配置信息错误！&#39;</span> };
 </span></span><span style="display:flex;"><span>  <span style="color:#75715e">// 将文件内容从二进制转换成字符串
-</span></span></span><span style="display:flex;"><span><span style="color:#75715e"></span>  <span style="color:#66d9ef">const</span> <span style="color:#a6e22e">decoder</span> <span style="color:#f92672">=</span> <span style="color:#66d9ef">new</span> <span style="color:#a6e22e">util</span>.<span style="color:#a6e22e">TextDecoder</span>();
+</span></span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">const</span> <span style="color:#a6e22e">decoder</span> <span style="color:#f92672">=</span> <span style="color:#66d9ef">new</span> <span style="color:#a6e22e">util</span>.<span style="color:#a6e22e">TextDecoder</span>();
 </span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">const</span> <span style="color:#a6e22e">xmldata</span> <span style="color:#f92672">=</span> <span style="color:#a6e22e">decoder</span>.<span style="color:#a6e22e">decode</span>(<span style="color:#a6e22e">buff</span>);
 </span></span><span style="display:flex;"><span>  <span style="color:#75715e">// 解析文件内容
-</span></span></span><span style="display:flex;"><span><span style="color:#75715e"></span>  <span style="color:#66d9ef">const</span> <span style="color:#a6e22e">parser</span> <span style="color:#f92672">=</span> <span style="color:#66d9ef">new</span> <span style="color:#a6e22e">xml2js</span>.<span style="color:#a6e22e">Parser</span>();
+</span></span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">const</span> <span style="color:#a6e22e">parser</span> <span style="color:#f92672">=</span> <span style="color:#66d9ef">new</span> <span style="color:#a6e22e">xml2js</span>.<span style="color:#a6e22e">Parser</span>();
 </span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">const</span> [<span style="color:#a6e22e">err2</span>, <span style="color:#a6e22e">bookmark</span>] <span style="color:#f92672">=</span> <span style="color:#66d9ef">await</span> <span style="color:#a6e22e">to</span>(<span style="color:#a6e22e">parser</span>.<span style="color:#a6e22e">parseStringPromise</span>(<span style="color:#a6e22e">xmldata</span>));
 </span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">if</span> (<span style="color:#a6e22e">err2</span>) <span style="color:#66d9ef">return</span> { <span style="color:#a6e22e">error</span><span style="color:#f92672">:</span> <span style="color:#e6db74">&#39;文件解析错误！&#39;</span> };
 </span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">return</span> { <span style="color:#a6e22e">xbel</span><span style="color:#f92672">:</span> <span style="color:#a6e22e">bookmark</span>.<span style="color:#a6e22e">xbel</span> };
 </span></span></code></pre></div><p>通过这种方式我们的错误处理更加简洁和易读，想要了解更多可以参考 <a href="https://blog.grossman.io/how-to-write-async-await-without-try-catch-blocks-in-javascript/">How to write async await without try-catch blocks in Javascript</a> 和 <a href="https://github.com/scopsy/await-to-js">await-to-js</a>。</p>
 </section>
 
-  
-  
-  <footer class="mt-12 flex flex-wrap">
-     
-    <a
-      class="mb-1.5 mr-1.5 rounded-lg bg-black/[3%] px-5 py-1.5 no-underline dark:bg-white/[8%]"
+  <footer class="mt-12 flex flex-wrap"><a
+      class="mb-1.5 rounded-lg bg-black/[3%] px-5 py-1 no-underline hover:bg-black/[6%] ltr:mr-1.5 rtl:ml-1.5 dark:bg-white/[8%] dark:hover:bg-white/[12%]"
       href="/tags/javascript"
       >JavaScript</a
-    >
-    
-  </footer>
-  
-
-  
-  
-  
-  
-  <nav class="mt-24 flex rounded-lg bg-black/[3%] text-lg dark:bg-white/[8%]">
-    
-    <a
-      class="flex w-1/2 items-center rounded-l-md p-6 pr-3 font-semibold no-underline hover:bg-black/[2%] dark:hover:bg-white/[3%]"
-      href="/article/windows-linux-dual-system-boot-problem/"
-      ><span class="mr-1.5">←</span><span>Windows &amp; Linux 双系统启动引导问题</span></a
-    >
-    
-    
-    <a
-      class="ml-auto flex w-1/2 items-center justify-end rounded-r-md p-6 pl-3 font-semibold no-underline hover:bg-black/[2%] dark:hover:bg-white/[3%]"
+    ></footer><nav
+    class="mt-24 flex overflow-hidden rounded-xl bg-black/[3%] text-lg leading-[1.2]! *:flex *:w-1/2 *:items-center *:p-5 *:font-medium *:no-underline dark:bg-white/[8%] [&>*:hover]:bg-black/[2%] dark:[&>*:hover]:bg-white/[3%]"
+  ><a class="ltr:pr-3 rtl:pl-3" href="/article/windows-linux-dual-system-boot-problem/"
+      ><span class="ltr:mr-1.5 rtl:ml-1.5">←</span><span>Windows &amp; Linux 双系统启动引导问题</span></a
+    ><a
+      class="justify-end pl-3 ltr:ml-auto rtl:mr-auto"
       href="/article/go-exception-handling/"
-      ><span>Go 的异常处理</span><span class="ml-1.5">→</span></a
-    >
-    
-  </nav>
-  
-  
-
-  
-  
-
-  
-  
-
-  
-
-
-  
-</article>
-
-
-    </main>
-
-    <footer
-  class="opaco mx-auto flex h-[4.5rem] max-w-3xl items-center px-8 text-[0.9em] opacity-60"
+      ><span>Go 的异常处理</span><span class="ltr:ml-1.5 rtl:mr-1.5">→</span></a
+    ></nav></article></main><footer
+  class="mx-auto flex h-[4.5rem] max-w-(--w) items-center px-8 text-xs tracking-wider uppercase opacity-60"
 >
-  <div class="mr-auto">
-    &copy; 2024
-    <a class="link" href="/">Tian Jiale&#39;s Blog</a>
-  </div>
+  <div class="mr-auto">&copy;2026
+    <a class="link" href="/">Tian Jiale&#39;s Blog</a></div>
   <a class="link mx-6" href="https://gohugo.io/" rel="noopener" target="_blank"
-    >Powered by Hugo️️</a
+    >powered by hugo️️</a
   >️
   <a
     class="link"
     href="https://github.com/nanxiaobei/hugo-paper"
     rel="noopener"
     target="_blank"
-    >✎ Paper</a
+    >hugo-paper</a
   >
 </footer>
-
-  </body>
+</body>
 </html>

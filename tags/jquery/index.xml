@@ -1,19 +1,24 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>JQuery on Tian Jiale&#39;s Blog</title>
-    <link>/tags/jquery/</link>
-    <description>Recent content in JQuery on Tian Jiale&#39;s Blog</description>
-    <generator>Hugo</generator>
-    <language>zh-cn</language>
-    <lastBuildDate>Wed, 10 Feb 2021 10:44:52 +0000</lastBuildDate>
-    <atom:link href="/tags/jquery/index.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>jQuery 笔记</title>
-      <link>/article/jquery-notes/</link>
-      <pubDate>Wed, 10 Feb 2021 10:44:52 +0000</pubDate>
-      <guid>/article/jquery-notes/</guid>
-      <description>jQuery 简介 JavaScript 库的概念 JavaScript 开发的过程中，处理浏览器的兼容很复杂而且很耗时，于是一些封装了这些操作的库应运而生。这些库还会把一些常用的代码进行封装。 把</description>
-    </item>
-  </channel>
+	<channel>
+		<title>JQuery on Tian Jiale&#39;s Blog</title>
+		<link>/tags/jquery/</link>
+		<description>Recent content in JQuery on Tian Jiale&#39;s Blog</description>
+		<generator>Hugo</generator>
+		<language>zh-cn</language>
+		
+		
+		
+		
+			<lastBuildDate>Wed, 10 Feb 2021 10:44:52 +0000</lastBuildDate>
+		
+			<atom:link href="/tags/jquery/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>jQuery 笔记</title>
+				<link>/article/jquery-notes/</link>
+				<pubDate>Wed, 10 Feb 2021 10:44:52 +0000</pubDate>
+				<guid>/article/jquery-notes/</guid>
+				<description>&lt;h2 id=&#34;jquery-简介&#34;&gt;jQuery 简介&lt;/h2&gt;&#xA;&lt;h3 id=&#34;javascript-库的概念&#34;&gt;JavaScript 库的概念&lt;/h3&gt;&#xA;&lt;p&gt;JavaScript 开发的过程中，处理浏览器的兼容很复杂而且很耗时，于是一些封装了这些操作的库应运而生。这些库还会把一些常用的代码进行封装。&lt;/p&gt;&#xA;&lt;p&gt;把一些常用到的方法写到一个单独的 js 文件，使用的时候直接去引用这 js 文件就可以了。（animate.js、common.js）&lt;/p&gt;</description>
+			</item>
+	</channel>
 </rss>

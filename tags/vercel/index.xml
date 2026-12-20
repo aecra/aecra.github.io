@@ -1,19 +1,24 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>Vercel on Tian Jiale&#39;s Blog</title>
-    <link>/tags/vercel/</link>
-    <description>Recent content in Vercel on Tian Jiale&#39;s Blog</description>
-    <generator>Hugo</generator>
-    <language>zh-cn</language>
-    <lastBuildDate>Mon, 22 Feb 2021 00:08:23 +0000</lastBuildDate>
-    <atom:link href="/tags/vercel/index.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>Vercel 使用之部署博客</title>
-      <link>/article/deployment-blog-used-by-vercel/</link>
-      <pubDate>Mon, 22 Feb 2021 00:08:23 +0000</pubDate>
-      <guid>/article/deployment-blog-used-by-vercel/</guid>
-      <description>Vercel 是什么 如果你曾听说过 ZEIT Now，是的，它是 Vercel 的前身。在去年早些时候，ZEIT Now 进行了「品牌升级」，成为了现在的 Vercel。 注册与安装 首先，</description>
-    </item>
-  </channel>
+	<channel>
+		<title>Vercel on Tian Jiale&#39;s Blog</title>
+		<link>/tags/vercel/</link>
+		<description>Recent content in Vercel on Tian Jiale&#39;s Blog</description>
+		<generator>Hugo</generator>
+		<language>zh-cn</language>
+		
+		
+		
+		
+			<lastBuildDate>Mon, 22 Feb 2021 00:08:23 +0000</lastBuildDate>
+		
+			<atom:link href="/tags/vercel/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Vercel 使用之部署博客</title>
+				<link>/article/deployment-blog-used-by-vercel/</link>
+				<pubDate>Mon, 22 Feb 2021 00:08:23 +0000</pubDate>
+				<guid>/article/deployment-blog-used-by-vercel/</guid>
+				<description>&lt;h2 id=&#34;vercel-是什么&#34;&gt;Vercel 是什么&lt;/h2&gt;&#xA;&lt;p&gt;如果你曾听说过 ZEIT Now，是的，它是 Vercel 的前身。在去年早些时候，ZEIT Now 进行了「品牌升级」，成为了现在的 Vercel。&lt;/p&gt;&#xA;&lt;h2 id=&#34;注册与安装&#34;&gt;注册与安装&lt;/h2&gt;&#xA;&lt;p&gt;首先，在 &lt;a href=&#34;https://vercel.com&#34;&gt;Vercel 官网&lt;/a&gt;注册一个新账户。现在，注册新用户必须使用 Github、Gitlab 或者 Bitbucket 的账户进行授权，并绑定手机号。注册完成后，可以在配置页面修改自己的邮箱地址。&lt;/p&gt;</description>
+			</item>
+	</channel>
 </rss>

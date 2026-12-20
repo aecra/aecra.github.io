@@ -6,42 +6,12 @@
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 <html
   class="not-ready lg:text-base"
-  style="--bg: #faf8f1"
+  style="--bg:#faf8f1"
   lang="zh-cn"
->
-  <head>
+  dir="ltr"
+><head>
   <meta charset="utf-8" />
   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
   <meta
@@ -55,57 +25,48 @@
   
   <meta name="theme-color" />
 
-  
-  
-  
-  
-  <meta name="description" content="SSL 是什么？ SSL(Secure Sockets Layer 安全套接字协议),及其继任者传输层安全（Transport Layer Security，TLS）是为网络通信提供安全及数据完整性的一种" />
-  <meta name="author" content="Tian Jiale" />
-  
+  <meta name="description" content="SSL 是什么？
+SSL(Secure Sockets Layer 安全套接字协议),及其继任者传输层安全（Transport Layer Security，TLS）是为网络通信提供安全及数据完整性的一种安全协议。TLS 与 SSL 在传输层与应用层之间对网络连接进行加密。
+SSL 证书
+SSL 证书是一种遵守 SSL 协议的服务器数字证书，由受信任的根证书颁发机构颁发。
+证书格式
 
-  
-  
-  
-  
-  
-  
-  <link rel="preload stylesheet" as="style" href="/main.min.css" />
 
-  
-  
-  
-  
+.DER .CER，文件是二进制格式，只保存证书，不保存私钥。
+
+
+.PEM，一般是文本格式，可保存证书，可保存私钥。
+
+
+.CRT，可以是二进制格式，可以是文本格式，与 .DER 格式相同，不保存私钥。
+
+
+.PFX .P12，二进制格式，同时包含证书和私钥，一般有密码保护。
+
+
+.JKS，二进制格式，同时包含证书和私钥，一般有密码保护。
+
+" />
+  <meta name="author" content="Tian Jiale&#39;s Blog" /><link
+    rel="preload stylesheet"
+    as="style"
+    href="/main.min.71a71e4bb7905b20072dde1c67299e252e8781f59045167d43a7102d5da4e040.css"
+    integrity="sha256-caceS7eQWyAHLd4cZymeJS6HgfWQRRZ9Q6cQLV2k4EA="
+    crossorigin="anonymous"
+  />
+
   
   <link rel="preload" as="image" href="/theme.png" />
 
-  
-  
-  
-  
   <link rel="preload" as="image" href="https://static.aecra.cn/avatar.png" />
-  
-  
 
-  
-  
   <link rel="preload" as="image" href="/github.svg" />
-  
-  
 
-  
-  
   <script
     defer
     src="/highlight.min.js"
-    onload="hljs.initHighlightingOnLoad();"
-  ></script>
-  
-
-  
-  
-  
-  
-<link
+    onload="hljs.initHighlightingOnLoad()"
+  ></script><link
   rel="stylesheet"
   href="https://cdn.jsdelivr.net/npm/katex@0.16.7/dist/katex.min.css"
   integrity="sha384-3UiQGuEI4TTMaFmGIZumfRPtfKQ3trwQE2JgosJxCnGmQpL/lJdjpcHkaaFwHlcI"
@@ -122,10 +83,7 @@
   src="https://cdn.jsdelivr.net/npm/katex@0.16.7/dist/contrib/auto-render.min.js"
   integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
   crossorigin="anonymous"
-></script>
-
-
-<script>
+></script><script>
   document.addEventListener('DOMContentLoaded', () =>
     renderMathInElement(document.body, {
       
@@ -140,27 +98,22 @@
   );
 </script>
 
-  
-  
-  
 
   
-  <link rel="icon" href="/favicon.ico" />
-  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <link
+    rel="icon"
+    href="/favicon.ico"
+  />
+  <link
+    rel="apple-touch-icon"
+    href="/apple-touch-icon.png"
+  />
 
-  
-  <meta name="generator" content="Hugo 0.127.0">
-
-  
-  
-  
-  
-  
-    
+  <meta name="generator" content="Hugo 0.172.4">
       <script async src="https://www.googletagmanager.com/gtag/js?id=G-V4ML7JFB21"></script>
       <script>
         var doNotTrack = false;
-        if ( false ) {
+        if ( true ) {
           var dnt = (navigator.doNotTrack || window.doNotTrack || navigator.msDoNotTrack);
           var doNotTrack = (dnt == "1" || dnt == "yes");
         }
@@ -171,66 +124,51 @@
           gtag('config', 'G-V4ML7JFB21');
         }
       </script>
-    
-  
+	<meta itemprop="name" content="记 SSL 证书使用一大坑">
+	<meta itemprop="description" content="在使用 SSL 证书过程中遇到了一个大坑，两个单词的差异让我白白浪费了三个多小时，这里总结一下 SSL 证书的相关知识。">
+	<meta itemprop="datePublished" content="2021-09-17T15:37:09+00:00">
+	<meta itemprop="dateModified" content="2021-09-17T15:37:09+00:00">
+	<meta itemprop="wordCount" content="1432">
+	<meta itemprop="keywords" content="SSL"><meta property="og:url" content="/article/remember-a-bug-in-use-ssl-certificates/">
+	<meta property="og:site_name" content="Tian Jiale&#39;s Blog">
+	<meta property="og:title" content="记 SSL 证书使用一大坑">
+	<meta property="og:description" content="在使用 SSL 证书过程中遇到了一个大坑，两个单词的差异让我白白浪费了三个多小时，这里总结一下 SSL 证书的相关知识。">
+	<meta property="og:locale" content="zh_cn">
+	<meta property="og:type" content="article">
+		<meta property="article:section" content="post">
+		<meta property="article:published_time" content="2021-09-17T15:37:09+00:00">
+		<meta property="article:modified_time" content="2021-09-17T15:37:09+00:00">
+		<meta property="article:tag" content="SSL">
 
+	<meta name="twitter:card" content="summary">
+	<meta name="twitter:title" content="记 SSL 证书使用一大坑">
+	<meta name="twitter:description" content="在使用 SSL 证书过程中遇到了一个大坑，两个单词的差异让我白白浪费了三个多小时，这里总结一下 SSL 证书的相关知识。">
 
-  
-  
-  <meta itemprop="name" content="记 SSL 证书使用一大坑">
-  <meta itemprop="description" content="在使用 SSL 证书过程中遇到了一个大坑，两个单词的差异让我白白浪费了三个多小时，这里总结一下 SSL 证书的相关知识。">
-  <meta itemprop="datePublished" content="2021-09-17T15:37:09+00:00">
-  <meta itemprop="dateModified" content="2021-09-17T15:37:09+00:00">
-  <meta itemprop="wordCount" content="1432">
-  <meta itemprop="keywords" content="SSL">
-  
-  <meta property="og:url" content="/article/remember-a-bug-in-use-ssl-certificates/">
-  <meta property="og:site_name" content="Tian Jiale&#39;s Blog">
-  <meta property="og:title" content="记 SSL 证书使用一大坑">
-  <meta property="og:description" content="在使用 SSL 证书过程中遇到了一个大坑，两个单词的差异让我白白浪费了三个多小时，这里总结一下 SSL 证书的相关知识。">
-  <meta property="og:locale" content="zh_cn">
-  <meta property="og:type" content="article">
-    <meta property="article:section" content="post">
-    <meta property="article:published_time" content="2021-09-17T15:37:09+00:00">
-    <meta property="article:modified_time" content="2021-09-17T15:37:09+00:00">
-    <meta property="article:tag" content="SSL">
-
-  
-  
-  <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="记 SSL 证书使用一大坑">
-  <meta name="twitter:description" content="在使用 SSL 证书过程中遇到了一个大坑，两个单词的差异让我白白浪费了三个多小时，这里总结一下 SSL 证书的相关知识。">
-
-  
-  
-  
   <link rel="canonical" href="/article/remember-a-bug-in-use-ssl-certificates/" />
-  
-  
 </head>
-
-  <body class="text-black duration-200 ease-out dark:text-white">
-    <header class="mx-auto flex h-[4.5rem] max-w-3xl px-8 lg:justify-center">
-  <div class="relative z-50 mr-auto flex items-center">
+<body
+    class="bg-(--bg) text-black antialiased duration-200 ease-out [-webkit-tap-highlight-color:transparent] dark:text-white"
+  ><header
+  class="mx-auto flex h-[4.5rem] max-w-(--w) px-8 whitespace-nowrap lg:justify-center"
+>
+  <div class="relative z-50 flex items-center ltr:mr-auto rtl:ml-auto">
     <a
-      class="-translate-x-[1px] -translate-y-[1px] text-2xl font-semibold"
+      class="-translate-y-[1px] text-2xl font-medium"
       href="/"
       >Tian Jiale&#39;s Blog</a
     >
     <div
-      class="btn-dark text-[0] ml-4 h-6 w-6 shrink-0 cursor-pointer [background:url(./theme.png)_left_center/_auto_theme('spacing.6')_no-repeat] [transition:_background-position_0.4s_steps(5)] dark:[background-position:right]"
+      class="btn-dark text-[0px] ltr:ml-4 rtl:mr-4 h-6 w-6 shrink-0 cursor-pointer [background:url(./theme.png)_left_center/_auto_theme('spacing.6')_no-repeat] [transition:_background-position_0.4s_steps(5)] dark:[background-position:right]"
       role="button"
       aria-label="Dark"
     ></div>
   </div>
 
   <div
-    class="btn-menu relative z-50 -mr-8 flex h-[4.5rem] w-[5rem] shrink-0 cursor-pointer flex-col items-center justify-center gap-2.5 lg:hidden"
+    class="btn-menu relative z-50 flex h-[4.5rem] w-[5rem] shrink-0 cursor-pointer flex-col items-center justify-center gap-2.5 lg:hidden ltr:-mr-8 rtl:-ml-8"
     role="button"
     aria-label="Menu"
   ></div>
-
-  
 
   <script>
     
@@ -249,7 +187,7 @@
     const metaTheme = document.querySelector('meta[name="theme-color"]');
     const lightBg = '#faf8f1'.replace(/"/g, '');
     const setDark = (isDark) => {
-      metaTheme.setAttribute('content', isDark ? '#000' : lightBg);
+      metaTheme.setAttribute('content', isDark ? "rgb(0 0 0 / 85%)" : lightBg);
       htmlClass[isDark ? 'add' : 'remove']('dark');
       localStorage.setItem('dark', isDark);
     };
@@ -276,68 +214,35 @@
   </script>
 
   <div
-    class="nav-wrapper fixed inset-x-0 top-full z-40 flex h-full select-none flex-col justify-center pb-16 duration-200 dark:bg-black lg:static lg:h-auto lg:flex-row lg:!bg-transparent lg:pb-0 lg:transition-none"
-  >
-    
-    
-    <nav class="lg:ml-12 lg:flex lg:flex-row lg:items-center lg:space-x-6">
-      
-      <a
-        class="block text-center text-2xl leading-[5rem] lg:text-base lg:font-normal"
+    class="nav-wrapper fixed inset-x-0 top-full z-40 flex h-full flex-col justify-center bg-(--bg) pb-16 duration-200 select-none lg:static lg:h-auto lg:flex-row lg:bg-transparent! lg:pb-0 lg:transition-none"
+  ><nav
+      class="lg:ml-12 lg:flex lg:flex-row lg:items-center lg:space-x-10 rtl:space-x-reverse"
+    ><a
+        class="block text-center text-xl leading-[5rem] lg:text-base lg:font-normal"
         href="/about/"
         >关 于</a
-      >
-      
-      <a
-        class="block text-center text-2xl leading-[5rem] lg:text-base lg:font-normal"
+      ><a
+        class="block text-center text-xl leading-[5rem] lg:text-base lg:font-normal"
         href="/link/"
         >友 链</a
-      >
-      
-    </nav>
-    
-
-    
-    <nav
-      class="mt-12 flex justify-center space-x-10 dark:invert lg:ml-12 lg:mt-0 lg:items-center lg:space-x-6"
+      ></nav><nav
+      class="mt-12 flex justify-center space-x-10 lg:mt-0 lg:items-center ltr:lg:ml-14 rtl:space-x-reverse rtl:lg:mr-14 dark:invert"
     >
-      
       <a
-        class="h-8 w-8 text-[0] [background:var(--url)_center_center/cover_no-repeat] lg:h-6 lg:w-6"
+        class="h-7 w-7 text-[0px] [background:var(--url)_center_center/cover_no-repeat] lg:h-6 lg:w-6"
         style="--url: url(./github.svg)"
         href="https://github.com/aecra"
         target="_blank"
         rel="me"
-      >
-        github
-      </a>
-      
+      >github</a>
     </nav>
-    
   </div>
 </header>
-
-
-    <main
-      class="prose prose-neutral relative mx-auto min-h-[calc(100%-9rem)] max-w-3xl px-8 pb-16 pt-12 dark:prose-invert"
-    >
-      
-
-<article>
-  <header class="mb-16">
-    <h1 class="!my-0 pb-2.5">记 SSL 证书使用一大坑</h1>
-
-    
-    <div class="text-sm antialiased opacity-60">
-      
-      <time>Sep 17, 2021</time>
-      
-      
-      
-      
-    </div>
-    
-  </header>
+<main
+      class="prose prose-neutral dark:prose-invert relative mx-auto min-h-[calc(100vh-9rem)] max-w-(--w) px-8 pt-14 pb-16"
+    ><article>
+  <header class="mb-14">
+    <h1 class="my-0! pb-2.5">记 SSL 证书使用一大坑</h1><div class="text-xs antialiased opacity-60"><time>Sep 17, 2021</time></div></header>
 
   <section><h2 id="ssl-是什么">SSL 是什么？</h2>
 <p>SSL(Secure Sockets Layer <a href="https://baike.baidu.com/item/%E5%AE%89%E5%85%A8%E5%A5%97%E6%8E%A5%E5%AD%97%E5%8D%8F%E8%AE%AE">安全套接字协议</a>),及其继任者<a href="https://baike.baidu.com/item/%E4%BC%A0%E8%BE%93%E5%B1%82%E5%AE%89%E5%85%A8">传输层安全</a>（Transport Layer Security，TLS）是为<a href="https://baike.baidu.com/item/%E7%BD%91%E7%BB%9C%E9%80%9A%E4%BF%A1/9636548">网络通信</a>提供安全及<a href="https://baike.baidu.com/item/%E6%95%B0%E6%8D%AE%E5%AE%8C%E6%95%B4%E6%80%A7/110071">数据完整性</a>的一种安全协议。TLS 与 SSL 在<a href="https://baike.baidu.com/item/%E4%BC%A0%E8%BE%93%E5%B1%82/4329536">传输层</a>与<a href="https://baike.baidu.com/item/%E5%BA%94%E7%94%A8%E5%B1%82/16412033">应用层</a>之间对网络连接进行加密。</p>
@@ -439,75 +344,33 @@ openssl x509 -inform der -in cert.cer -out cert.pem</li>
 <p>所以加上这个 <code>TRUSTED</code> 就等同于通知使用这个证书的程序这个证书是可信的。在 openssl 程序中有这样一个参数 <code>-clrtrust</code> , 它就是证书中有无 <code>TRUSTED</code> 的说明。可以通过 <code>openssl x509 -in trusted.pem -clrtrust -out normal.pem</code> 来将未取信的证书转换成取信的证书。</p>
 </section>
 
-  
-  
-  <footer class="mt-12 flex flex-wrap">
-     
-    <a
-      class="mb-1.5 mr-1.5 rounded-lg bg-black/[3%] px-5 py-1.5 no-underline dark:bg-white/[8%]"
+  <footer class="mt-12 flex flex-wrap"><a
+      class="mb-1.5 rounded-lg bg-black/[3%] px-5 py-1 no-underline hover:bg-black/[6%] ltr:mr-1.5 rtl:ml-1.5 dark:bg-white/[8%] dark:hover:bg-white/[12%]"
       href="/tags/ssl"
       >SSL</a
-    >
-    
-  </footer>
-  
-
-  
-  
-  
-  
-  <nav class="mt-24 flex rounded-lg bg-black/[3%] text-lg dark:bg-white/[8%]">
-    
-    <a
-      class="flex w-1/2 items-center rounded-l-md p-6 pr-3 font-semibold no-underline hover:bg-black/[2%] dark:hover:bg-white/[3%]"
-      href="/article/go-exception-handling/"
-      ><span class="mr-1.5">←</span><span>Go 的异常处理</span></a
-    >
-    
-    
-    <a
-      class="ml-auto flex w-1/2 items-center justify-end rounded-r-md p-6 pl-3 font-semibold no-underline hover:bg-black/[2%] dark:hover:bg-white/[3%]"
+    ></footer><nav
+    class="mt-24 flex overflow-hidden rounded-xl bg-black/[3%] text-lg leading-[1.2]! *:flex *:w-1/2 *:items-center *:p-5 *:font-medium *:no-underline dark:bg-white/[8%] [&>*:hover]:bg-black/[2%] dark:[&>*:hover]:bg-white/[3%]"
+  ><a class="ltr:pr-3 rtl:pl-3" href="/article/go-exception-handling/"
+      ><span class="ltr:mr-1.5 rtl:ml-1.5">←</span><span>Go 的异常处理</span></a
+    ><a
+      class="justify-end pl-3 ltr:ml-auto rtl:mr-auto"
       href="/article/create-docker-image/"
-      ><span>docker 镜像的创建</span><span class="ml-1.5">→</span></a
-    >
-    
-  </nav>
-  
-  
-
-  
-  
-
-  
-  
-
-  
-
-
-  
-</article>
-
-
-    </main>
-
-    <footer
-  class="opaco mx-auto flex h-[4.5rem] max-w-3xl items-center px-8 text-[0.9em] opacity-60"
+      ><span>docker 镜像的创建</span><span class="ltr:ml-1.5 rtl:mr-1.5">→</span></a
+    ></nav></article></main><footer
+  class="mx-auto flex h-[4.5rem] max-w-(--w) items-center px-8 text-xs tracking-wider uppercase opacity-60"
 >
-  <div class="mr-auto">
-    &copy; 2024
-    <a class="link" href="/">Tian Jiale&#39;s Blog</a>
-  </div>
+  <div class="mr-auto">&copy;2026
+    <a class="link" href="/">Tian Jiale&#39;s Blog</a></div>
   <a class="link mx-6" href="https://gohugo.io/" rel="noopener" target="_blank"
-    >Powered by Hugo️️</a
+    >powered by hugo️️</a
   >️
   <a
     class="link"
     href="https://github.com/nanxiaobei/hugo-paper"
     rel="noopener"
     target="_blank"
-    >✎ Paper</a
+    >hugo-paper</a
   >
 </footer>
-
-  </body>
+</body>
 </html>

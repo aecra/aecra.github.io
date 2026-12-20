@@ -1,19 +1,24 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>Git on Tian Jiale&#39;s Blog</title>
-    <link>/tags/git/</link>
-    <description>Recent content in Git on Tian Jiale&#39;s Blog</description>
-    <generator>Hugo</generator>
-    <language>zh-cn</language>
-    <lastBuildDate>Thu, 09 Dec 2021 21:01:46 +0000</lastBuildDate>
-    <atom:link href="/tags/git/index.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>修改 Git 记录中的作者信息</title>
-      <link>/article/change-author-in-git-commit/</link>
-      <pubDate>Thu, 09 Dec 2021 21:01:46 +0000</pubDate>
-      <guid>/article/change-author-in-git-commit/</guid>
-      <description>Git 设置用户名和邮箱 既然要做多人开发，那么必然要设置不同的用户名和邮箱，下面是设置的命令。 # 全局设置 git config --global user.name &amp;lt;username&amp;gt; git config --global user.email &amp;lt;email&amp;gt; # 分支设置 git config user.name &amp;lt;username&amp;gt; git config</description>
-    </item>
-  </channel>
+	<channel>
+		<title>Git on Tian Jiale&#39;s Blog</title>
+		<link>/tags/git/</link>
+		<description>Recent content in Git on Tian Jiale&#39;s Blog</description>
+		<generator>Hugo</generator>
+		<language>zh-cn</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 09 Dec 2021 21:01:46 +0000</lastBuildDate>
+		
+			<atom:link href="/tags/git/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>修改 Git 记录中的作者信息</title>
+				<link>/article/change-author-in-git-commit/</link>
+				<pubDate>Thu, 09 Dec 2021 21:01:46 +0000</pubDate>
+				<guid>/article/change-author-in-git-commit/</guid>
+				<description>&lt;h2 id=&#34;git-设置用户名和邮箱&#34;&gt;Git 设置用户名和邮箱&lt;/h2&gt;&#xA;&lt;p&gt;既然要做多人开发，那么必然要设置不同的用户名和邮箱，下面是设置的命令。&lt;/p&gt;&#xA;&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-bash&#34; data-lang=&#34;bash&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#75715e&#34;&gt;# 全局设置&lt;/span&gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;git config --global user.name &amp;lt;username&amp;gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;git config --global user.email &amp;lt;email&amp;gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#75715e&#34;&gt;# 分支设置&lt;/span&gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;git config user.name &amp;lt;username&amp;gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;git config user.email &amp;lt;email&amp;gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;如上，我们可以对每个人设置一个分支，在不同分支中使用不同的用户名和邮箱。&lt;/p&gt;</description>
+			</item>
+	</channel>
 </rss>

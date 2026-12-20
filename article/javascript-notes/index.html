@@ -6,42 +6,12 @@
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 <html
   class="not-ready lg:text-base"
-  style="--bg: #faf8f1"
+  style="--bg:#faf8f1"
   lang="zh-cn"
->
-  <head>
+  dir="ltr"
+><head>
   <meta charset="utf-8" />
   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
   <meta
@@ -55,57 +25,37 @@
   
   <meta name="theme-color" />
 
-  
-  
-  
-  
-  <meta name="description" content="JavaScript 负责页面中的的行为。 它是一门运行在浏览器端的脚本语言。 基础内容 JS 的编写的位置 1.可以编写到标签的指定属性中 &lt;button onclick=&#34;al" />
-  <meta name="author" content="Tian Jiale" />
-  
+  <meta name="description" content="JavaScript 负责页面中的的行为。
+它是一门运行在浏览器端的脚本语言。
+基础内容
+JS 的编写的位置
+1.可以编写到标签的指定属性中
+&lt;button onclick=&#34;alert(&#39;hello&#39;);&#34;&gt;我是按钮&lt;/button&gt; &lt;a href=&#34;javascript:alert(&#39;aaa&#39;);&#34;&gt;超链接&lt;/a&gt;
+2.可以编写到 script 标签中
+&lt;script type=&#34;text/javascript&#34;&gt;
+  //编写js代码
+&lt;/script&gt;
+3.可以将代码编写到外部的 js 文件中，然后通过标签将其引入" />
+  <meta name="author" content="Tian Jiale&#39;s Blog" /><link
+    rel="preload stylesheet"
+    as="style"
+    href="/main.min.71a71e4bb7905b20072dde1c67299e252e8781f59045167d43a7102d5da4e040.css"
+    integrity="sha256-caceS7eQWyAHLd4cZymeJS6HgfWQRRZ9Q6cQLV2k4EA="
+    crossorigin="anonymous"
+  />
 
-  
-  
-  
-  
-  
-  
-  <link rel="preload stylesheet" as="style" href="/main.min.css" />
-
-  
-  
-  
-  
   
   <link rel="preload" as="image" href="/theme.png" />
 
-  
-  
-  
-  
   <link rel="preload" as="image" href="https://static.aecra.cn/avatar.png" />
-  
-  
 
-  
-  
   <link rel="preload" as="image" href="/github.svg" />
-  
-  
 
-  
-  
   <script
     defer
     src="/highlight.min.js"
-    onload="hljs.initHighlightingOnLoad();"
-  ></script>
-  
-
-  
-  
-  
-  
-<link
+    onload="hljs.initHighlightingOnLoad()"
+  ></script><link
   rel="stylesheet"
   href="https://cdn.jsdelivr.net/npm/katex@0.16.7/dist/katex.min.css"
   integrity="sha384-3UiQGuEI4TTMaFmGIZumfRPtfKQ3trwQE2JgosJxCnGmQpL/lJdjpcHkaaFwHlcI"
@@ -122,10 +72,7 @@
   src="https://cdn.jsdelivr.net/npm/katex@0.16.7/dist/contrib/auto-render.min.js"
   integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
   crossorigin="anonymous"
-></script>
-
-
-<script>
+></script><script>
   document.addEventListener('DOMContentLoaded', () =>
     renderMathInElement(document.body, {
       
@@ -140,27 +87,22 @@
   );
 </script>
 
-  
-  
-  
 
   
-  <link rel="icon" href="/favicon.ico" />
-  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <link
+    rel="icon"
+    href="/favicon.ico"
+  />
+  <link
+    rel="apple-touch-icon"
+    href="/apple-touch-icon.png"
+  />
 
-  
-  <meta name="generator" content="Hugo 0.127.0">
-
-  
-  
-  
-  
-  
-    
+  <meta name="generator" content="Hugo 0.172.4">
       <script async src="https://www.googletagmanager.com/gtag/js?id=G-V4ML7JFB21"></script>
       <script>
         var doNotTrack = false;
-        if ( false ) {
+        if ( true ) {
           var dnt = (navigator.doNotTrack || window.doNotTrack || navigator.msDoNotTrack);
           var doNotTrack = (dnt == "1" || dnt == "yes");
         }
@@ -171,66 +113,51 @@
           gtag('config', 'G-V4ML7JFB21');
         }
       </script>
-    
-  
+	<meta itemprop="name" content="JavaScript 笔记">
+	<meta itemprop="description" content="从无到有学习 JavaScript 的学习笔记，内容主要为 ES5，对于散乱的 JavaScript 知识算作一个整理吧，具体学习和查看还是 MDN 靠谱。“我记录了，所以我学了”又增一篇。">
+	<meta itemprop="datePublished" content="2021-02-21T15:27:32+00:00">
+	<meta itemprop="dateModified" content="2021-02-21T15:27:32+00:00">
+	<meta itemprop="wordCount" content="19266">
+	<meta itemprop="keywords" content="Javascript"><meta property="og:url" content="/article/javascript-notes/">
+	<meta property="og:site_name" content="Tian Jiale&#39;s Blog">
+	<meta property="og:title" content="JavaScript 笔记">
+	<meta property="og:description" content="从无到有学习 JavaScript 的学习笔记，内容主要为 ES5，对于散乱的 JavaScript 知识算作一个整理吧，具体学习和查看还是 MDN 靠谱。“我记录了，所以我学了”又增一篇。">
+	<meta property="og:locale" content="zh_cn">
+	<meta property="og:type" content="article">
+		<meta property="article:section" content="post">
+		<meta property="article:published_time" content="2021-02-21T15:27:32+00:00">
+		<meta property="article:modified_time" content="2021-02-21T15:27:32+00:00">
+		<meta property="article:tag" content="Javascript">
 
+	<meta name="twitter:card" content="summary">
+	<meta name="twitter:title" content="JavaScript 笔记">
+	<meta name="twitter:description" content="从无到有学习 JavaScript 的学习笔记，内容主要为 ES5，对于散乱的 JavaScript 知识算作一个整理吧，具体学习和查看还是 MDN 靠谱。“我记录了，所以我学了”又增一篇。">
 
-  
-  
-  <meta itemprop="name" content="JavaScript 笔记">
-  <meta itemprop="description" content="从无到有学习 JavaScript 的学习笔记，内容主要为 ES5，对于散乱的 JavaScript 知识算作一个整理吧，具体学习和查看还是 MDN 靠谱。“我记录了，所以我学了”又增一篇。">
-  <meta itemprop="datePublished" content="2021-02-21T15:27:32+00:00">
-  <meta itemprop="dateModified" content="2021-02-21T15:27:32+00:00">
-  <meta itemprop="wordCount" content="19266">
-  <meta itemprop="keywords" content="JavaScript">
-  
-  <meta property="og:url" content="/article/javascript-notes/">
-  <meta property="og:site_name" content="Tian Jiale&#39;s Blog">
-  <meta property="og:title" content="JavaScript 笔记">
-  <meta property="og:description" content="从无到有学习 JavaScript 的学习笔记，内容主要为 ES5，对于散乱的 JavaScript 知识算作一个整理吧，具体学习和查看还是 MDN 靠谱。“我记录了，所以我学了”又增一篇。">
-  <meta property="og:locale" content="zh_cn">
-  <meta property="og:type" content="article">
-    <meta property="article:section" content="post">
-    <meta property="article:published_time" content="2021-02-21T15:27:32+00:00">
-    <meta property="article:modified_time" content="2021-02-21T15:27:32+00:00">
-    <meta property="article:tag" content="JavaScript">
-
-  
-  
-  <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="JavaScript 笔记">
-  <meta name="twitter:description" content="从无到有学习 JavaScript 的学习笔记，内容主要为 ES5，对于散乱的 JavaScript 知识算作一个整理吧，具体学习和查看还是 MDN 靠谱。“我记录了，所以我学了”又增一篇。">
-
-  
-  
-  
   <link rel="canonical" href="/article/javascript-notes/" />
-  
-  
 </head>
-
-  <body class="text-black duration-200 ease-out dark:text-white">
-    <header class="mx-auto flex h-[4.5rem] max-w-3xl px-8 lg:justify-center">
-  <div class="relative z-50 mr-auto flex items-center">
+<body
+    class="bg-(--bg) text-black antialiased duration-200 ease-out [-webkit-tap-highlight-color:transparent] dark:text-white"
+  ><header
+  class="mx-auto flex h-[4.5rem] max-w-(--w) px-8 whitespace-nowrap lg:justify-center"
+>
+  <div class="relative z-50 flex items-center ltr:mr-auto rtl:ml-auto">
     <a
-      class="-translate-x-[1px] -translate-y-[1px] text-2xl font-semibold"
+      class="-translate-y-[1px] text-2xl font-medium"
       href="/"
       >Tian Jiale&#39;s Blog</a
     >
     <div
-      class="btn-dark text-[0] ml-4 h-6 w-6 shrink-0 cursor-pointer [background:url(./theme.png)_left_center/_auto_theme('spacing.6')_no-repeat] [transition:_background-position_0.4s_steps(5)] dark:[background-position:right]"
+      class="btn-dark text-[0px] ltr:ml-4 rtl:mr-4 h-6 w-6 shrink-0 cursor-pointer [background:url(./theme.png)_left_center/_auto_theme('spacing.6')_no-repeat] [transition:_background-position_0.4s_steps(5)] dark:[background-position:right]"
       role="button"
       aria-label="Dark"
     ></div>
   </div>
 
   <div
-    class="btn-menu relative z-50 -mr-8 flex h-[4.5rem] w-[5rem] shrink-0 cursor-pointer flex-col items-center justify-center gap-2.5 lg:hidden"
+    class="btn-menu relative z-50 flex h-[4.5rem] w-[5rem] shrink-0 cursor-pointer flex-col items-center justify-center gap-2.5 lg:hidden ltr:-mr-8 rtl:-ml-8"
     role="button"
     aria-label="Menu"
   ></div>
-
-  
 
   <script>
     
@@ -249,7 +176,7 @@
     const metaTheme = document.querySelector('meta[name="theme-color"]');
     const lightBg = '#faf8f1'.replace(/"/g, '');
     const setDark = (isDark) => {
-      metaTheme.setAttribute('content', isDark ? '#000' : lightBg);
+      metaTheme.setAttribute('content', isDark ? "rgb(0 0 0 / 85%)" : lightBg);
       htmlClass[isDark ? 'add' : 'remove']('dark');
       localStorage.setItem('dark', isDark);
     };
@@ -276,103 +203,70 @@
   </script>
 
   <div
-    class="nav-wrapper fixed inset-x-0 top-full z-40 flex h-full select-none flex-col justify-center pb-16 duration-200 dark:bg-black lg:static lg:h-auto lg:flex-row lg:!bg-transparent lg:pb-0 lg:transition-none"
-  >
-    
-    
-    <nav class="lg:ml-12 lg:flex lg:flex-row lg:items-center lg:space-x-6">
-      
-      <a
-        class="block text-center text-2xl leading-[5rem] lg:text-base lg:font-normal"
+    class="nav-wrapper fixed inset-x-0 top-full z-40 flex h-full flex-col justify-center bg-(--bg) pb-16 duration-200 select-none lg:static lg:h-auto lg:flex-row lg:bg-transparent! lg:pb-0 lg:transition-none"
+  ><nav
+      class="lg:ml-12 lg:flex lg:flex-row lg:items-center lg:space-x-10 rtl:space-x-reverse"
+    ><a
+        class="block text-center text-xl leading-[5rem] lg:text-base lg:font-normal"
         href="/about/"
         >关 于</a
-      >
-      
-      <a
-        class="block text-center text-2xl leading-[5rem] lg:text-base lg:font-normal"
+      ><a
+        class="block text-center text-xl leading-[5rem] lg:text-base lg:font-normal"
         href="/link/"
         >友 链</a
-      >
-      
-    </nav>
-    
-
-    
-    <nav
-      class="mt-12 flex justify-center space-x-10 dark:invert lg:ml-12 lg:mt-0 lg:items-center lg:space-x-6"
+      ></nav><nav
+      class="mt-12 flex justify-center space-x-10 lg:mt-0 lg:items-center ltr:lg:ml-14 rtl:space-x-reverse rtl:lg:mr-14 dark:invert"
     >
-      
       <a
-        class="h-8 w-8 text-[0] [background:var(--url)_center_center/cover_no-repeat] lg:h-6 lg:w-6"
+        class="h-7 w-7 text-[0px] [background:var(--url)_center_center/cover_no-repeat] lg:h-6 lg:w-6"
         style="--url: url(./github.svg)"
         href="https://github.com/aecra"
         target="_blank"
         rel="me"
-      >
-        github
-      </a>
-      
+      >github</a>
     </nav>
-    
   </div>
 </header>
-
-
-    <main
-      class="prose prose-neutral relative mx-auto min-h-[calc(100%-9rem)] max-w-3xl px-8 pb-16 pt-12 dark:prose-invert"
-    >
-      
-
-<article>
-  <header class="mb-16">
-    <h1 class="!my-0 pb-2.5">JavaScript 笔记</h1>
-
-    
-    <div class="text-sm antialiased opacity-60">
-      
-      <time>Feb 21, 2021</time>
-      
-      
-      
-      
-    </div>
-    
-  </header>
+<main
+      class="prose prose-neutral dark:prose-invert relative mx-auto min-h-[calc(100vh-9rem)] max-w-(--w) px-8 pt-14 pb-16"
+    ><article>
+  <header class="mb-14">
+    <h1 class="my-0! pb-2.5">JavaScript 笔记</h1><div class="text-xs antialiased opacity-60"><time>Feb 21, 2021</time></div></header>
 
   <section><p>JavaScript 负责页面中的的行为。</p>
 <p>它是一门运行在浏览器端的脚本语言。</p>
 <h2 id="基础内容">基础内容</h2>
 <h3 id="js-的编写的位置">JS 的编写的位置</h3>
 <p>1.可以编写到标签的指定属性中</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-html" data-lang="html"><span style="display:flex;"><span>&lt;<span style="color:#f92672">button</span> <span style="color:#a6e22e">onclick</span><span style="color:#f92672">=</span><span style="color:#e6db74">&#34;alert(&#39;hello&#39;);&#34;</span>&gt;我是按钮&lt;/<span style="color:#f92672">button</span>&gt; &lt;<span style="color:#f92672">a</span> <span style="color:#a6e22e">href</span><span style="color:#f92672">=</span><span style="color:#e6db74">&#34;javascript:alert(&#39;aaa&#39;);&#34;</span>&gt;超链接&lt;/<span style="color:#f92672">a</span>&gt;
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-html" data-lang="html"><span style="display:flex;"><span>&lt;<span style="color:#f92672">button</span> <span style="color:#a6e22e">onclick</span><span style="color:#f92672">=</span><span style="color:#e6db74">&#34;alert(&#39;hello&#39;);&#34;</span>&gt;我是按钮&lt;/<span style="color:#f92672">button</span>&gt; &lt;<span style="color:#f92672">a</span> <span style="color:#a6e22e">href</span><span style="color:#f92672">=</span><span style="color:#e6db74">&#34;javascript:alert(&#39;aaa&#39;);&#34;</span>&gt;超链接&lt;/<span style="color:#f92672">a</span>&gt;
 </span></span></code></pre></div><p>2.可以编写到 script 标签中</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-html" data-lang="html"><span style="display:flex;"><span>&lt;<span style="color:#f92672">script</span> <span style="color:#a6e22e">type</span><span style="color:#f92672">=</span><span style="color:#e6db74">&#34;text/javascript&#34;</span>&gt;
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-html" data-lang="html"><span style="display:flex;"><span>&lt;<span style="color:#f92672">script</span> <span style="color:#a6e22e">type</span><span style="color:#f92672">=</span><span style="color:#e6db74">&#34;text/javascript&#34;</span>&gt;
 </span></span><span style="display:flex;"><span>  <span style="color:#75715e">//编写js代码
-</span></span></span><span style="display:flex;"><span><span style="color:#75715e"></span>&lt;/<span style="color:#f92672">script</span>&gt;
+</span></span></span><span style="display:flex;"><span>&lt;/<span style="color:#f92672">script</span>&gt;
 </span></span></code></pre></div><p>3.可以将代码编写到外部的 js 文件中，然后通过标签将其引入</p>
 <p>script 标签一旦用于引入外部文件了，就不能在编写代码了，即使编写了浏览器也会忽略 ,如果需要则可以在创建一个新的 script 标签用于编写内部代码</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-html" data-lang="html"><span style="display:flex;"><span>&lt;<span style="color:#f92672">script</span> <span style="color:#a6e22e">type</span><span style="color:#f92672">=</span><span style="color:#e6db74">&#34;text/javascript&#34;</span> <span style="color:#a6e22e">src</span><span style="color:#f92672">=</span><span style="color:#e6db74">&#34;文件路径&#34;</span>&gt;&lt;/<span style="color:#f92672">script</span>&gt;
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-html" data-lang="html"><span style="display:flex;"><span>&lt;<span style="color:#f92672">script</span> <span style="color:#a6e22e">type</span><span style="color:#f92672">=</span><span style="color:#e6db74">&#34;text/javascript&#34;</span> <span style="color:#a6e22e">src</span><span style="color:#f92672">=</span><span style="color:#e6db74">&#34;文件路径&#34;</span>&gt;&lt;/<span style="color:#f92672">script</span>&gt;
 </span></span></code></pre></div><h3 id="输出语句">输出语句</h3>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#a6e22e">alert</span>(<span style="color:#e6db74">&#39;要输出的内容&#39;</span>);
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#a6e22e">alert</span>(<span style="color:#e6db74">&#39;要输出的内容&#39;</span>);
 </span></span></code></pre></div><p>该语句会在浏览器窗口中弹出一个警告框</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span>document.<span style="color:#a6e22e">write</span>(<span style="color:#e6db74">&#39;要输出的内容&#39;</span>);
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span>document.<span style="color:#a6e22e">write</span>(<span style="color:#e6db74">&#39;要输出的内容&#39;</span>);
 </span></span></code></pre></div><p>该内容将会被写到 body 标签中，并在页面中显示</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#a6e22e">console</span>.<span style="color:#a6e22e">log</span>(<span style="color:#e6db74">&#39;要输出的内容&#39;</span>);
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#a6e22e">console</span>.<span style="color:#a6e22e">log</span>(<span style="color:#e6db74">&#39;要输出的内容&#39;</span>);
 </span></span></code></pre></div><p>该内容会被写到开发者工具的控制台中</p>
 <h3 id="基本的语法">基本的语法</h3>
 <p>js 函数声明不需要；分号，但是赋值语句要加；分号</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#66d9ef">function</span> <span style="color:#a6e22e">functionName</span>(<span style="color:#a6e22e">arg0</span>, <span style="color:#a6e22e">arg1</span>, <span style="color:#a6e22e">arg2</span>) {
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#66d9ef">function</span> <span style="color:#a6e22e">functionName</span>(<span style="color:#a6e22e">arg0</span>, <span style="color:#a6e22e">arg1</span>, <span style="color:#a6e22e">arg2</span>) {
 </span></span><span style="display:flex;"><span>  <span style="color:#75715e">//函数声明
-</span></span></span><span style="display:flex;"><span><span style="color:#75715e"></span>}
+</span></span></span><span style="display:flex;"><span>}
 </span></span><span style="display:flex;"><span><span style="color:#66d9ef">var</span> <span style="color:#a6e22e">functionName</span> <span style="color:#f92672">=</span> <span style="color:#66d9ef">function</span> (<span style="color:#a6e22e">arg0</span>, <span style="color:#a6e22e">arg1</span>, <span style="color:#a6e22e">arg2</span>) {
 </span></span><span style="display:flex;"><span>  <span style="color:#75715e">//函数表达式
-</span></span></span><span style="display:flex;"><span><span style="color:#75715e"></span>};
+</span></span></span><span style="display:flex;"><span>};
 </span></span><span style="display:flex;"><span><span style="color:#a6e22e">注意分号</span>;
 </span></span></code></pre></div><p>注释</p>
 <p>单行注释</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#75715e">//注释内容
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#75715e">//注释内容
 </span></span></span></code></pre></div><p>多行注释</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#75715e">/*
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#75715e">/*
 </span></span></span><span style="display:flex;"><span><span style="color:#75715e">注释内容
 </span></span></span><span style="display:flex;"><span><span style="color:#75715e">*/</span>
 </span></span></code></pre></div><p>JS 严格区分大小写</p>
@@ -387,11 +281,11 @@
 <p>一般都是通过变量来使用字面量，而不直接使用字面量，而且也可以通过变量来对字面量进行一个描述</p>
 <p>声明变量</p>
 <p>使用 var 关键字来声明一个变量</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#66d9ef">var</span> <span style="color:#a6e22e">a</span>;
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#66d9ef">var</span> <span style="color:#a6e22e">a</span>;
 </span></span></code></pre></div><p>为变量赋值</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#a6e22e">a</span> <span style="color:#f92672">=</span> <span style="color:#ae81ff">1</span>;
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#a6e22e">a</span> <span style="color:#f92672">=</span> <span style="color:#ae81ff">1</span>;
 </span></span></code></pre></div><p>声明和赋值同时进行</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#66d9ef">var</span> <span style="color:#a6e22e">a</span> <span style="color:#f92672">=</span> <span style="color:#ae81ff">456</span>;
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#66d9ef">var</span> <span style="color:#a6e22e">a</span> <span style="color:#f92672">=</span> <span style="color:#ae81ff">456</span>;
 </span></span></code></pre></div><h3 id="标识符">标识符</h3>
 <p>在 JS 中所有的可以自主命名的内容，都可以认为是一个标识符，是标识符就应该遵守标识符的规范。</p>
 <p>比如：变量名、函数名、属性名</p>
@@ -406,7 +300,7 @@
 <h3 id="string-字符串">String 字符串</h3>
 <p>JS 中的字符串需要使用引号引起来双引号或单引号都行</p>
 <p>在字符串中使用\作为转义字符</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#960050;background-color:#1e0010">\</span><span style="color:#e6db74">&#39;  ==&gt; &#39;</span>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#960050;background-color:#1e0010">\</span><span style="color:#e6db74">&#39;  ==&gt; &#39;</span>
 </span></span><span style="display:flex;"><span><span style="color:#960050;background-color:#1e0010">\</span><span style="color:#e6db74">&#34;  ==&gt; &#34;</span>
 </span></span><span style="display:flex;"><span><span style="color:#960050;background-color:#1e0010">\</span><span style="color:#a6e22e">n</span>  <span style="color:#f92672">==&gt;</span> <span style="color:#a6e22e">换行</span>
 </span></span><span style="display:flex;"><span><span style="color:#960050;background-color:#1e0010">\</span><span style="color:#a6e22e">t</span>  <span style="color:#f92672">==&gt;</span> <span style="color:#a6e22e">制表符</span>
@@ -469,24 +363,24 @@
 <h3 id="转换为-string">转换为 String</h3>
 <h4 id="tostring方法">toString()方法</h4>
 <p>强制类型转换</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#66d9ef">var</span> <span style="color:#a6e22e">a</span> <span style="color:#f92672">=</span> <span style="color:#ae81ff">123</span>;
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#66d9ef">var</span> <span style="color:#a6e22e">a</span> <span style="color:#f92672">=</span> <span style="color:#ae81ff">123</span>;
 </span></span><span style="display:flex;"><span><span style="color:#a6e22e">a</span> <span style="color:#f92672">=</span> <span style="color:#a6e22e">a</span>.<span style="color:#a6e22e">toString</span>();
 </span></span><span style="display:flex;"><span><span style="color:#75715e">// 注意：这个方法不适用于null和undefined
 </span></span></span><span style="display:flex;"><span><span style="color:#75715e">// 由于这两个类型的数据中没有方法，所以调用toString()时会报错
 </span></span></span></code></pre></div><h4 id="string函数">String()函数</h4>
 <p>强制类型转换</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#66d9ef">var</span> <span style="color:#a6e22e">a</span> <span style="color:#f92672">=</span> <span style="color:#ae81ff">123</span>;
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#66d9ef">var</span> <span style="color:#a6e22e">a</span> <span style="color:#f92672">=</span> <span style="color:#ae81ff">123</span>;
 </span></span><span style="display:flex;"><span><span style="color:#a6e22e">a</span> <span style="color:#f92672">=</span> String(<span style="color:#a6e22e">a</span>);
 </span></span><span style="display:flex;"><span><span style="color:#75715e">// 对于Number Boolean String都会调用他们的toString()方法来将其转换为字符串，对于null值，直接转换为字符串&#34;null&#34;。对于undefined直接转换为字符串&#34;undefined&#34;
 </span></span></span></code></pre></div><h4 id="为任意的数据类型--">为任意的数据类型 + &quot;&quot;</h4>
 <p>隐式类型转换</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#66d9ef">var</span> <span style="color:#a6e22e">a</span> <span style="color:#f92672">=</span> <span style="color:#66d9ef">true</span>;
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#66d9ef">var</span> <span style="color:#a6e22e">a</span> <span style="color:#f92672">=</span> <span style="color:#66d9ef">true</span>;
 </span></span><span style="display:flex;"><span><span style="color:#a6e22e">a</span> <span style="color:#f92672">=</span> <span style="color:#a6e22e">a</span> <span style="color:#f92672">+</span> <span style="color:#e6db74">&#39;&#39;</span>;
 </span></span></code></pre></div><p>原理：和 String()函数一样</p>
 <h3 id="转换为-number">转换为 Number</h3>
 <h4 id="number函数">Number()函数</h4>
 <p>强制类型转换</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#66d9ef">var</span> <span style="color:#a6e22e">s</span> <span style="color:#f92672">=</span> <span style="color:#e6db74">&#39;123&#39;</span>;
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#66d9ef">var</span> <span style="color:#a6e22e">s</span> <span style="color:#f92672">=</span> <span style="color:#e6db74">&#39;123&#39;</span>;
 </span></span><span style="display:flex;"><span><span style="color:#a6e22e">s</span> <span style="color:#f92672">=</span> Number(<span style="color:#a6e22e">s</span>);
 </span></span></code></pre></div><p>转换的情况</p>
 <ol>
@@ -513,14 +407,14 @@
 <h4 id="parseint或-parsefloat">parseInt()或 parseFloat()</h4>
 <p>强制类型转换</p>
 <p>如果对非 String 使用 parseInt()或 parseFloat()，它会<strong>先将其转换为 String</strong>然后在操作</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#66d9ef">var</span> <span style="color:#a6e22e">a</span> <span style="color:#f92672">=</span> <span style="color:#e6db74">&#39;123.456px&#39;</span>;
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#66d9ef">var</span> <span style="color:#a6e22e">a</span> <span style="color:#f92672">=</span> <span style="color:#e6db74">&#39;123.456px&#39;</span>;
 </span></span><span style="display:flex;"><span><span style="color:#a6e22e">a</span> <span style="color:#f92672">=</span> parseInt(<span style="color:#a6e22e">a</span>); <span style="color:#75715e">//123
-</span></span></span><span style="display:flex;"><span><span style="color:#75715e"></span>
+</span></span></span><span style="display:flex;"><span>
 </span></span><span style="display:flex;"><span><span style="color:#66d9ef">var</span> <span style="color:#a6e22e">b</span> <span style="color:#f92672">=</span> <span style="color:#e6db74">&#39;123.456px&#39;</span>;
 </span></span><span style="display:flex;"><span><span style="color:#a6e22e">b</span> <span style="color:#f92672">=</span> parseFloat(<span style="color:#a6e22e">b</span>); <span style="color:#75715e">//123.456
 </span></span></span></code></pre></div><h4 id="使用一元的">使用一元的+</h4>
 <p>隐式类型转换</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#66d9ef">var</span> <span style="color:#a6e22e">a</span> <span style="color:#f92672">=</span> <span style="color:#e6db74">&#39;123&#39;</span>;
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#66d9ef">var</span> <span style="color:#a6e22e">a</span> <span style="color:#f92672">=</span> <span style="color:#e6db74">&#39;123&#39;</span>;
 </span></span><span style="display:flex;"><span><span style="color:#a6e22e">a</span> <span style="color:#f92672">=</span> <span style="color:#f92672">+</span><span style="color:#a6e22e">a</span>;
 </span></span></code></pre></div><blockquote>
 <p>原理：和 Number()函数一样</p>
@@ -528,7 +422,7 @@
 <h3 id="转换为布尔值">转换为布尔值</h3>
 <h4 id="boolean函数">Boolean()函数</h4>
 <p>强制类型转换</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#66d9ef">var</span> <span style="color:#a6e22e">s</span> <span style="color:#f92672">=</span> <span style="color:#e6db74">&#39;false&#39;</span>;
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#66d9ef">var</span> <span style="color:#a6e22e">s</span> <span style="color:#f92672">=</span> <span style="color:#e6db74">&#39;false&#39;</span>;
 </span></span><span style="display:flex;"><span><span style="color:#a6e22e">s</span> <span style="color:#f92672">=</span> Boolean(<span style="color:#a6e22e">s</span>); <span style="color:#75715e">//true
 </span></span></span></code></pre></div><p>转换情况</p>
 <ol>
@@ -551,7 +445,7 @@
 </ol>
 <h4 id="两次非运算">两次非运算</h4>
 <p>隐式类型转换</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#66d9ef">var</span> <span style="color:#a6e22e">a</span> <span style="color:#f92672">=</span> <span style="color:#e6db74">&#39;hello&#39;</span>;
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#66d9ef">var</span> <span style="color:#a6e22e">a</span> <span style="color:#f92672">=</span> <span style="color:#e6db74">&#39;hello&#39;</span>;
 </span></span><span style="display:flex;"><span><span style="color:#a6e22e">a</span> <span style="color:#f92672">=</span> <span style="color:#f92672">!!</span><span style="color:#a6e22e">a</span>; <span style="color:#75715e">//true
 </span></span></span></code></pre></div><h2 id="基础语法">基础语法</h2>
 <h3 id="运算符">运算符</h3>
@@ -573,14 +467,14 @@
 <h4 id="一元运算符">一元运算符</h4>
 <p>一元的+</p>
 <p>就是正号，不会对值产生任何影响，但是可以将一个非数字转换为数字</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#66d9ef">var</span> <span style="color:#a6e22e">a</span> <span style="color:#f92672">=</span> <span style="color:#66d9ef">true</span>;
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#66d9ef">var</span> <span style="color:#a6e22e">a</span> <span style="color:#f92672">=</span> <span style="color:#66d9ef">true</span>;
 </span></span><span style="display:flex;"><span><span style="color:#a6e22e">a</span> <span style="color:#f92672">=</span> <span style="color:#f92672">+</span><span style="color:#a6e22e">a</span>;
 </span></span></code></pre></div><p>一元的-</p>
 <p>就是负号，可以对一个数字进行符号位取反</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#66d9ef">var</span> <span style="color:#a6e22e">a</span> <span style="color:#f92672">=</span> <span style="color:#ae81ff">10</span>;
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#66d9ef">var</span> <span style="color:#a6e22e">a</span> <span style="color:#f92672">=</span> <span style="color:#ae81ff">10</span>;
 </span></span><span style="display:flex;"><span><span style="color:#a6e22e">a</span> <span style="color:#f92672">=</span> <span style="color:#f92672">-</span><span style="color:#a6e22e">a</span>;
 </span></span></code></pre></div><p>自增</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-text" data-lang="text"><span style="display:flex;"><span>自增可以使变量在原值的基础上自增1
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-text" data-lang="text"><span style="display:flex;"><span>自增可以使变量在原值的基础上自增1
 </span></span><span style="display:flex;"><span>
 </span></span><span style="display:flex;"><span>自增使用 ++
 </span></span><span style="display:flex;"><span>
@@ -592,7 +486,7 @@
 </span></span><span style="display:flex;"><span>    ++a的值是变量的新值（自增后的值）
 </span></span><span style="display:flex;"><span>    a++的值是变量的原值（自增前的值）
 </span></span></code></pre></div><p>自减</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-text" data-lang="text"><span style="display:flex;"><span>自减可以使变量在原值的基础上自减1
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-text" data-lang="text"><span style="display:flex;"><span>自减可以使变量在原值的基础上自减1
 </span></span><span style="display:flex;"><span>
 </span></span><span style="display:flex;"><span>自减使用 --
 </span></span><span style="display:flex;"><span>
@@ -605,11 +499,11 @@
 </span></span><span style="display:flex;"><span>    a++的值是变量的原值（自减前的值）
 </span></span></code></pre></div><h4 id="逻辑运算符">逻辑运算符</h4>
 <p>!</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-text" data-lang="text"><span style="display:flex;"><span>非运算可以对一个布尔值进行取反，true变false false边true
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-text" data-lang="text"><span style="display:flex;"><span>非运算可以对一个布尔值进行取反，true变false false边true
 </span></span><span style="display:flex;"><span>当对非布尔值使用!时，会先将其转换为布尔值然后再取反
 </span></span><span style="display:flex;"><span>我们可以利用!来将其他的数据类型转换为布尔值
 </span></span></code></pre></div><p>&amp;&amp;</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-text" data-lang="text"><span style="display:flex;"><span>&amp;&amp;可以对符号两侧的值进行与运算
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-text" data-lang="text"><span style="display:flex;"><span>&amp;&amp;可以对符号两侧的值进行与运算
 </span></span><span style="display:flex;"><span>只有两端的值都为true时，才会返回true。只要有一个false就会返回false。
 </span></span><span style="display:flex;"><span>与是一个短路的与，如果第一个值是false，则不再检查第二个值
 </span></span><span style="display:flex;"><span>对于非布尔值，它会将其转换为布尔值然后做运算，并返回原值
@@ -617,7 +511,7 @@
 </span></span><span style="display:flex;"><span>    1.如果第一个值为false，则返回第一个值
 </span></span><span style="display:flex;"><span>    2.如果第一个值为true，则返回第二个值
 </span></span></code></pre></div><p>||</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-text" data-lang="text"><span style="display:flex;"><span>||可以对符号两侧的值进行或运算
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-text" data-lang="text"><span style="display:flex;"><span>||可以对符号两侧的值进行或运算
 </span></span><span style="display:flex;"><span>只有两端都是false时，才会返回false。只要有一个true，就会返回true。
 </span></span><span style="display:flex;"><span>或是一个短路的或，如果第一个值是true，则不再检查第二个值
 </span></span><span style="display:flex;"><span>对于非布尔值，它会将其转换为布尔值然后做运算，并返回原值
@@ -628,17 +522,17 @@
 <p>=</p>
 <p>可以将符号右侧的值赋值给左侧变量</p>
 <p>+=</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#a6e22e">a</span> <span style="color:#f92672">+=</span> <span style="color:#ae81ff">5</span>; <span style="color:#75715e">// 相当于 a = a+5
-</span></span></span><span style="display:flex;"><span><span style="color:#75715e"></span><span style="color:#66d9ef">var</span> <span style="color:#a6e22e">str</span> <span style="color:#f92672">=</span> <span style="color:#e6db74">&#39;hello&#39;</span>;
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#a6e22e">a</span> <span style="color:#f92672">+=</span> <span style="color:#ae81ff">5</span>; <span style="color:#75715e">// 相当于 a = a+5
+</span></span></span><span style="display:flex;"><span><span style="color:#66d9ef">var</span> <span style="color:#a6e22e">str</span> <span style="color:#f92672">=</span> <span style="color:#e6db74">&#39;hello&#39;</span>;
 </span></span><span style="display:flex;"><span><span style="color:#a6e22e">str</span> <span style="color:#f92672">+=</span> <span style="color:#e6db74">&#39;world&#39;</span>;
 </span></span></code></pre></div><p>-=</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#a6e22e">a</span> <span style="color:#f92672">-=</span> <span style="color:#ae81ff">5</span>; <span style="color:#75715e">// 相当于 a = a-5
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#a6e22e">a</span> <span style="color:#f92672">-=</span> <span style="color:#ae81ff">5</span>; <span style="color:#75715e">// 相当于 a = a-5
 </span></span></span></code></pre></div><p>*=</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#a6e22e">a</span> <span style="color:#f92672">*=</span> <span style="color:#ae81ff">5</span>; <span style="color:#75715e">// 相当于 a = a*5
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#a6e22e">a</span> <span style="color:#f92672">*=</span> <span style="color:#ae81ff">5</span>; <span style="color:#75715e">// 相当于 a = a*5
 </span></span></span></code></pre></div><p>/=</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#a6e22e">a</span> <span style="color:#f92672">/=</span> <span style="color:#ae81ff">5</span>; <span style="color:#75715e">// 相当于 a = a/5
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#a6e22e">a</span> <span style="color:#f92672">/=</span> <span style="color:#ae81ff">5</span>; <span style="color:#75715e">// 相当于 a = a/5
 </span></span></span></code></pre></div><p>%=</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#a6e22e">a</span> <span style="color:#f92672">%=</span> <span style="color:#ae81ff">5</span>; <span style="color:#75715e">// 相当于 a = a%5
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#a6e22e">a</span> <span style="color:#f92672">%=</span> <span style="color:#ae81ff">5</span>; <span style="color:#75715e">// 相当于 a = a%5
 </span></span></span></code></pre></div><h4 id="关系运算符">关系运算符</h4>
 <p>关系运算符用来比较两个值之间的大小关系的</p>
 <p>&gt;、&gt;=、&lt;、&lt;=</p>
@@ -696,7 +590,7 @@
 <h4 id="条件判断和分支语句">条件判断和分支语句</h4>
 <h5 id="if-判断语句">if 判断语句</h5>
 <p>语法一</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#66d9ef">if</span>(<span style="color:#a6e22e">条件表达式</span>){
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#66d9ef">if</span>(<span style="color:#a6e22e">条件表达式</span>){
 </span></span><span style="display:flex;"><span>  <span style="color:#a6e22e">语句</span>...
 </span></span><span style="display:flex;"><span>}
 </span></span></code></pre></div><p>执行流程：</p>
@@ -712,7 +606,7 @@
 </li>
 </ul>
 <p>语法二</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#66d9ef">if</span>(<span style="color:#a6e22e">条件表达式</span>){
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#66d9ef">if</span>(<span style="color:#a6e22e">条件表达式</span>){
 </span></span><span style="display:flex;"><span>  <span style="color:#a6e22e">语句</span>...
 </span></span><span style="display:flex;"><span>}<span style="color:#66d9ef">else</span>{
 </span></span><span style="display:flex;"><span>  <span style="color:#a6e22e">语句</span>...
@@ -730,7 +624,7 @@
 </li>
 </ul>
 <p>语法三</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#66d9ef">if</span>(<span style="color:#a6e22e">条件表达式</span>){
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#66d9ef">if</span>(<span style="color:#a6e22e">条件表达式</span>){
 </span></span><span style="display:flex;"><span>  <span style="color:#a6e22e">语句</span>...
 </span></span><span style="display:flex;"><span>}<span style="color:#66d9ef">else</span> <span style="color:#66d9ef">if</span>(<span style="color:#a6e22e">条件表达式</span>){
 </span></span><span style="display:flex;"><span>  <span style="color:#a6e22e">语句</span>...
@@ -758,7 +652,7 @@
 </ul>
 <h5 id="条件分支语句">条件分支语句</h5>
 <p>switch 语句</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#66d9ef">switch</span>(<span style="color:#a6e22e">条件表达式</span>){
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#66d9ef">switch</span>(<span style="color:#a6e22e">条件表达式</span>){
 </span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">case</span> <span style="color:#a6e22e">表达式</span><span style="color:#f92672">:</span>
 </span></span><span style="display:flex;"><span>  <span style="color:#a6e22e">语句</span>...
 </span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">break</span>;
@@ -779,7 +673,7 @@
 <h4 id="循环语句">循环语句</h4>
 <p>通过循环语句可以反复执行某些语句多次</p>
 <p>while 循环：</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#66d9ef">while</span>(<span style="color:#a6e22e">条件表达式</span>){
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#66d9ef">while</span>(<span style="color:#a6e22e">条件表达式</span>){
 </span></span><span style="display:flex;"><span>    <span style="color:#a6e22e">语句</span>...
 </span></span><span style="display:flex;"><span>}
 </span></span></code></pre></div><p>执行流程：
@@ -788,7 +682,7 @@ while 语句在执行时，会先对条件表达式进行求值判断，
 如果判断结果为 true，则执行循环体
 循环体执行完毕，继续对条件表达式进行求值判断，依此类推</p>
 <p>do&hellip;while 循环：</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#66d9ef">do</span>{
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#66d9ef">do</span>{
 </span></span><span style="display:flex;"><span><span style="color:#a6e22e">语句</span>...
 </span></span><span style="display:flex;"><span>}<span style="color:#66d9ef">while</span>(<span style="color:#a6e22e">条件表达式</span>)
 </span></span></code></pre></div><p>执行流程</p>
@@ -817,7 +711,7 @@ while 语句在执行时，会先对条件表达式进行求值判断，
 </ul>
 <p>for 循环：</p>
 <p>语法：</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#66d9ef">for</span>(<span style="color:#a6e22e">①初始化表达式</span> ; <span style="color:#a6e22e">②条件表达式</span> ; <span style="color:#a6e22e">④更新表达式</span>){
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#66d9ef">for</span>(<span style="color:#a6e22e">①初始化表达式</span> ; <span style="color:#a6e22e">②条件表达式</span> ; <span style="color:#a6e22e">④更新表达式</span>){
 </span></span><span style="display:flex;"><span>    <span style="color:#a6e22e">③语句</span>...
 </span></span><span style="display:flex;"><span>}
 </span></span></code></pre></div><p>执行流程：</p>
@@ -839,7 +733,7 @@ while 语句在执行时，会先对条件表达式进行求值判断，
 </li>
 </ul>
 <p>死循环：</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#66d9ef">while</span> (<span style="color:#66d9ef">true</span>) {}
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#66d9ef">while</span> (<span style="color:#66d9ef">true</span>) {}
 </span></span><span style="display:flex;"><span>
 </span></span><span style="display:flex;"><span><span style="color:#66d9ef">for</span> (;;) {}
 </span></span></code></pre></div><h2 id="对象object">对象（Object）</h2>
@@ -859,27 +753,27 @@ while 语句在执行时，会先对条件表达式进行求值判断，
 <p>由开发人员自己创建的对象</p>
 <h3 id="创建对象">创建对象</h3>
 <p>方式一</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#66d9ef">var</span> <span style="color:#a6e22e">obj</span> <span style="color:#f92672">=</span> <span style="color:#66d9ef">new</span> Object();
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#66d9ef">var</span> <span style="color:#a6e22e">obj</span> <span style="color:#f92672">=</span> <span style="color:#66d9ef">new</span> Object();
 </span></span></code></pre></div><p>方式二</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#66d9ef">var</span> <span style="color:#a6e22e">obj</span> <span style="color:#f92672">=</span> {};
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#66d9ef">var</span> <span style="color:#a6e22e">obj</span> <span style="color:#f92672">=</span> {};
 </span></span></code></pre></div><h3 id="对象的属性">对象的属性</h3>
 <ol>
 <li>
 <p>向对象中添加属性</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#a6e22e">对象</span>.<span style="color:#a6e22e">属性名</span> <span style="color:#f92672">=</span> <span style="color:#a6e22e">属性值</span>;
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#a6e22e">对象</span>.<span style="color:#a6e22e">属性名</span> <span style="color:#f92672">=</span> <span style="color:#a6e22e">属性值</span>;
 </span></span><span style="display:flex;"><span><span style="color:#a6e22e">对象</span>[<span style="color:#e6db74">&#39;属性名&#39;</span>] <span style="color:#f92672">=</span> <span style="color:#a6e22e">属性值</span>; <span style="color:#75715e">//这种方式能够使用特殊的属性名
 </span></span></span></code></pre></div><p><strong>对象的属性名没有任何要求，不需要遵守标识符的规范，但是在开发中，尽量按照标识符的要求去写。</strong></p>
 <p>属性值也可以任意的数据类型。</p>
 </li>
 <li>
 <p>读取对象中的属性</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#a6e22e">对象</span>.<span style="color:#a6e22e">属性名</span>;
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#a6e22e">对象</span>.<span style="color:#a6e22e">属性名</span>;
 </span></span><span style="display:flex;"><span><span style="color:#a6e22e">对象</span>[<span style="color:#e6db74">&#39;属性名&#39;</span>]; <span style="color:#75715e">//&#34;属性名&#34;可以使字符串常量，也可以是字符串变量
 </span></span></span></code></pre></div><p>如果读取一个对象中没有的属性，它不会报错，而是返回一个 undefined</p>
 </li>
 <li>
 <p>删除对象中的属性</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#66d9ef">delete</span> <span style="color:#a6e22e">对象</span>.<span style="color:#a6e22e">属性名</span>;
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#66d9ef">delete</span> <span style="color:#a6e22e">对象</span>.<span style="color:#a6e22e">属性名</span>;
 </span></span><span style="display:flex;"><span><span style="color:#66d9ef">delete</span> <span style="color:#a6e22e">对象</span>[<span style="color:#e6db74">&#39;属性名&#39;</span>];
 </span></span></code></pre></div></li>
 </ol>
@@ -888,13 +782,13 @@ while 语句在执行时，会先对条件表达式进行求值判断，
 <p>语法：&ldquo;属性名&rdquo; in 对象</p>
 <p>如果在对象中含有该属性，则返回 true,如果没有则返回 false</p>
 <p>循环遍历对象自身的和继承的可枚举属性(不含 Symbol 属性)</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#66d9ef">var</span> <span style="color:#a6e22e">obj</span> <span style="color:#f92672">=</span> { <span style="color:#ae81ff">0</span><span style="color:#f92672">:</span> <span style="color:#e6db74">&#39;a&#39;</span>, <span style="color:#ae81ff">1</span><span style="color:#f92672">:</span> <span style="color:#e6db74">&#39;b&#39;</span>, <span style="color:#ae81ff">2</span><span style="color:#f92672">:</span> <span style="color:#e6db74">&#39;c&#39;</span> };
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#66d9ef">var</span> <span style="color:#a6e22e">obj</span> <span style="color:#f92672">=</span> { <span style="color:#ae81ff">0</span><span style="color:#f92672">:</span> <span style="color:#e6db74">&#39;a&#39;</span>, <span style="color:#ae81ff">1</span><span style="color:#f92672">:</span> <span style="color:#e6db74">&#39;b&#39;</span>, <span style="color:#ae81ff">2</span><span style="color:#f92672">:</span> <span style="color:#e6db74">&#39;c&#39;</span> };
 </span></span><span style="display:flex;"><span>
 </span></span><span style="display:flex;"><span><span style="color:#66d9ef">for</span> (<span style="color:#66d9ef">var</span> <span style="color:#a6e22e">i</span> <span style="color:#66d9ef">in</span> <span style="color:#a6e22e">obj</span>) {
 </span></span><span style="display:flex;"><span>  <span style="color:#a6e22e">console</span>.<span style="color:#a6e22e">log</span>(<span style="color:#a6e22e">i</span>, <span style="color:#e6db74">&#39;:&#39;</span>, <span style="color:#a6e22e">obj</span>[<span style="color:#a6e22e">i</span>]);
 </span></span><span style="display:flex;"><span>}
 </span></span></code></pre></div><h4 id="使用对象字面量在创建对象时直接向对象中添加属性">使用对象字面量，在创建对象时直接向对象中添加属性</h4>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#66d9ef">var</span> <span style="color:#a6e22e">obj</span> <span style="color:#f92672">=</span> {
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#66d9ef">var</span> <span style="color:#a6e22e">obj</span> <span style="color:#f92672">=</span> {
 </span></span><span style="display:flex;"><span>  <span style="color:#a6e22e">属性名</span><span style="color:#f92672">:</span> <span style="color:#a6e22e">属性值</span>,
 </span></span><span style="display:flex;"><span>  <span style="color:#a6e22e">属性名</span><span style="color:#f92672">:</span> <span style="color:#a6e22e">属性值</span>,
 </span></span><span style="display:flex;"><span>  <span style="color:#a6e22e">属性名</span><span style="color:#f92672">:</span> <span style="color:#a6e22e">属性值</span>,
@@ -921,12 +815,12 @@ while 语句在执行时，会先对条件表达式进行求值判断，
 <p>函数中可以封装一些代码，在需要的时候可以去调用函数来执行这些代码</p>
 <p>使用 typeof 检查一个函数时会返回 function</p>
 <h4 id="创建函数">创建函数</h4>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#75715e">// 函数声明
-</span></span></span><span style="display:flex;"><span><span style="color:#75715e"></span><span style="color:#66d9ef">function</span> <span style="color:#a6e22e">函数名</span>([<span style="color:#a6e22e">形参1</span>,<span style="color:#a6e22e">形参2</span>...<span style="color:#a6e22e">形参N</span>]){
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#75715e">// 函数声明
+</span></span></span><span style="display:flex;"><span><span style="color:#66d9ef">function</span> <span style="color:#a6e22e">函数名</span>([<span style="color:#a6e22e">形参1</span>,<span style="color:#a6e22e">形参2</span>...<span style="color:#a6e22e">形参N</span>]){
 </span></span><span style="display:flex;"><span><span style="color:#a6e22e">语句</span>...
 </span></span><span style="display:flex;"><span>}
 </span></span><span style="display:flex;"><span><span style="color:#75715e">// 函数表达式
-</span></span></span><span style="display:flex;"><span><span style="color:#75715e"></span><span style="color:#66d9ef">var</span> <span style="color:#a6e22e">函数名</span> <span style="color:#f92672">=</span> <span style="color:#66d9ef">function</span>([<span style="color:#a6e22e">形参1</span>,<span style="color:#a6e22e">形参2</span>...<span style="color:#a6e22e">形参N</span>]){
+</span></span></span><span style="display:flex;"><span><span style="color:#66d9ef">var</span> <span style="color:#a6e22e">函数名</span> <span style="color:#f92672">=</span> <span style="color:#66d9ef">function</span>([<span style="color:#a6e22e">形参1</span>,<span style="color:#a6e22e">形参2</span>...<span style="color:#a6e22e">形参N</span>]){
 </span></span><span style="display:flex;"><span><span style="color:#a6e22e">语句</span>...
 </span></span><span style="display:flex;"><span>};
 </span></span></code></pre></div><h4 id="调用函数">调用函数</h4>
@@ -936,7 +830,7 @@ while 语句在执行时，会先对条件表达式进行求值判断，
 <h4 id="立即执行函数">立即执行函数</h4>
 <p>函数定义完，立即被调用，这种函数叫做立即执行函数</p>
 <p>立即执行函数往往只会执行一次</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span>(<span style="color:#66d9ef">function</span> (<span style="color:#a6e22e">a</span>, <span style="color:#a6e22e">b</span>) {
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span>(<span style="color:#66d9ef">function</span> (<span style="color:#a6e22e">a</span>, <span style="color:#a6e22e">b</span>) {
 </span></span><span style="display:flex;"><span>  <span style="color:#a6e22e">console</span>.<span style="color:#a6e22e">log</span>(<span style="color:#e6db74">&#39;a = &#39;</span> <span style="color:#f92672">+</span> <span style="color:#a6e22e">a</span>);
 </span></span><span style="display:flex;"><span>  <span style="color:#a6e22e">console</span>.<span style="color:#a6e22e">log</span>(<span style="color:#e6db74">&#39;b = &#39;</span> <span style="color:#f92672">+</span> <span style="color:#a6e22e">b</span>);
 </span></span><span style="display:flex;"><span>})(<span style="color:#ae81ff">123</span>, <span style="color:#ae81ff">456</span>);
@@ -1009,7 +903,7 @@ while 语句在执行时，会先对条件表达式进行求值判断，
 <p>通过一个构造函数创建的对象，我们称该对象是这个构造函数的实例；通过同一个构造函数创建的对象，我们称为一类对象。</p>
 <p>构造函数就是一个普通的函数，只是他的调用方式不同，如果直接调用，它就是一个普通函数，如果使用 new 来调用，则它就是一个构造函数。</p>
 <p>例子：</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#66d9ef">function</span> <span style="color:#a6e22e">Person</span>(<span style="color:#a6e22e">name</span>, <span style="color:#a6e22e">age</span>, <span style="color:#a6e22e">gender</span>) {
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#66d9ef">function</span> <span style="color:#a6e22e">Person</span>(<span style="color:#a6e22e">name</span>, <span style="color:#a6e22e">age</span>, <span style="color:#a6e22e">gender</span>) {
 </span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">this</span>.<span style="color:#a6e22e">name</span> <span style="color:#f92672">=</span> <span style="color:#a6e22e">name</span>;
 </span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">this</span>.<span style="color:#a6e22e">age</span> <span style="color:#f92672">=</span> <span style="color:#a6e22e">age</span>;
 </span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">this</span>.<span style="color:#a6e22e">gender</span> <span style="color:#f92672">=</span> <span style="color:#a6e22e">gender</span>;
@@ -1049,8 +943,8 @@ while 语句在执行时，会先对条件表达式进行求值判断，
 <h3 id="tostring-方法">toString 方法</h3>
 <p>当我们直接在页面中打印一个对象时，事件上是输出的对象的 toString()方法的返回值</p>
 <p>如果我们希望在输出对象时不输出[object Object]，可以为对象添加一个 toString()方法</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#75715e">//修改Person原型的toString
-</span></span></span><span style="display:flex;"><span><span style="color:#75715e"></span><span style="color:#a6e22e">Person</span>.<span style="color:#a6e22e">prototype</span>.<span style="color:#a6e22e">toString</span> <span style="color:#f92672">=</span> <span style="color:#66d9ef">function</span> () {
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#75715e">//修改Person原型的toString
+</span></span></span><span style="display:flex;"><span><span style="color:#a6e22e">Person</span>.<span style="color:#a6e22e">prototype</span>.<span style="color:#a6e22e">toString</span> <span style="color:#f92672">=</span> <span style="color:#66d9ef">function</span> () {
 </span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">return</span> <span style="color:#e6db74">&#39;Person[name=&#39;</span> <span style="color:#f92672">+</span> <span style="color:#66d9ef">this</span>.<span style="color:#a6e22e">name</span> <span style="color:#f92672">+</span> <span style="color:#e6db74">&#39;,age=&#39;</span> <span style="color:#f92672">+</span> <span style="color:#66d9ef">this</span>.<span style="color:#a6e22e">age</span> <span style="color:#f92672">+</span> <span style="color:#e6db74">&#39;,gender=&#39;</span> <span style="color:#f92672">+</span> <span style="color:#66d9ef">this</span>.<span style="color:#a6e22e">gender</span> <span style="color:#f92672">+</span> <span style="color:#e6db74">&#39;]&#39;</span>;
 </span></span><span style="display:flex;"><span>};
 </span></span></code></pre></div><h3 id="垃圾回收gc">垃圾回收（GC）</h3>
@@ -1062,16 +956,16 @@ while 语句在执行时，会先对条件表达式进行求值判断，
 <p>数组也是一个对象，是一个用来存储数据的对象和 Object 类似，但是它的存储效率比普通对象要高；数组中保存的内容我们称为元素；数组使用索引（index）来操作元素；索引指由 0 开始的整数。</p>
 <h3 id="数组的操作">数组的操作</h3>
 <p>创建数组</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#66d9ef">var</span> <span style="color:#a6e22e">arr</span> <span style="color:#f92672">=</span> <span style="color:#66d9ef">new</span> Array();
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#66d9ef">var</span> <span style="color:#a6e22e">arr</span> <span style="color:#f92672">=</span> <span style="color:#66d9ef">new</span> Array();
 </span></span><span style="display:flex;"><span><span style="color:#66d9ef">var</span> <span style="color:#a6e22e">arr</span> <span style="color:#f92672">=</span> [];
 </span></span></code></pre></div><p>向数组中添加元素</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#a6e22e">arr</span>[<span style="color:#ae81ff">0</span>] <span style="color:#f92672">=</span> <span style="color:#ae81ff">123</span>;
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#a6e22e">arr</span>[<span style="color:#ae81ff">0</span>] <span style="color:#f92672">=</span> <span style="color:#ae81ff">123</span>;
 </span></span><span style="display:flex;"><span><span style="color:#a6e22e">arr</span>[<span style="color:#ae81ff">1</span>] <span style="color:#f92672">=</span> <span style="color:#e6db74">&#39;hello&#39;</span>;
 </span></span></code></pre></div><p>创建数组时直接添加元素</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span> <span style="color:#66d9ef">var</span> <span style="color:#a6e22e">arr</span> <span style="color:#f92672">=</span> [<span style="color:#a6e22e">元素1</span>,<span style="color:#a6e22e">元素2</span>....<span style="color:#a6e22e">元素N</span>];
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span> <span style="color:#66d9ef">var</span> <span style="color:#a6e22e">arr</span> <span style="color:#f92672">=</span> [<span style="color:#a6e22e">元素1</span>,<span style="color:#a6e22e">元素2</span>....<span style="color:#a6e22e">元素N</span>];
 </span></span></code></pre></div><p>获取和修改数组的长度
 使用 length 属性来操作数组的长度</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-text" data-lang="text"><span style="display:flex;"><span>获取长度
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-text" data-lang="text"><span style="display:flex;"><span>获取长度
 </span></span><span style="display:flex;"><span>数组.length
 </span></span><span style="display:flex;"><span>    length获取到的是数组的最大索引+1
 </span></span><span style="display:flex;"><span>    对于连续的数组，length获取到的就是数组中元素的个数
@@ -1085,38 +979,38 @@ while 语句在执行时，会先对条件表达式进行求值判断，
 </span></span><span style="display:flex;"><span>数组[数组.length] = 值;
 </span></span></code></pre></div><h3 id="数组的方法">数组的方法</h3>
 <table>
-<thead>
-<tr>
-<th style="text-align:left">方法名</th>
-<th style="text-align:left"></th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td style="text-align:left">push()</td>
-<td style="text-align:left">用来向数组的末尾添加一个或多个元素，并返回数组新的长度</td>
-</tr>
-<tr>
-<td style="text-align:left">pop()</td>
-<td style="text-align:left">用来删除数组的最后一个元素，并返回被删除的元素</td>
-</tr>
-<tr>
-<td style="text-align:left">unshift()</td>
-<td style="text-align:left">向数组的开头添加一个或多个元素，并返回数组的新的长度</td>
-</tr>
-<tr>
-<td style="text-align:left">shift()</td>
-<td style="text-align:left">删除数组的开头的一个元素，并返回被删除的元素</td>
-</tr>
-<tr>
-<td style="text-align:left">reverse()</td>
-<td style="text-align:left">可以用来反转一个数组，它会对原数组产生影响</td>
-</tr>
-<tr>
-<td style="text-align:left">concat()</td>
-<td style="text-align:left">可以连接两个或多个数组，它不会影响原数组，而是新数组作为返回值返回</td>
-</tr>
-</tbody>
+	<thead>
+			<tr>
+					<th style="text-align: left">方法名</th>
+					<th style="text-align: left"></th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td style="text-align: left">push()</td>
+					<td style="text-align: left">用来向数组的末尾添加一个或多个元素，并返回数组新的长度</td>
+			</tr>
+			<tr>
+					<td style="text-align: left">pop()</td>
+					<td style="text-align: left">用来删除数组的最后一个元素，并返回被删除的元素</td>
+			</tr>
+			<tr>
+					<td style="text-align: left">unshift()</td>
+					<td style="text-align: left">向数组的开头添加一个或多个元素，并返回数组的新的长度</td>
+			</tr>
+			<tr>
+					<td style="text-align: left">shift()</td>
+					<td style="text-align: left">删除数组的开头的一个元素，并返回被删除的元素</td>
+			</tr>
+			<tr>
+					<td style="text-align: left">reverse()</td>
+					<td style="text-align: left">可以用来反转一个数组，它会对原数组产生影响</td>
+			</tr>
+			<tr>
+					<td style="text-align: left">concat()</td>
+					<td style="text-align: left">可以连接两个或多个数组，它不会影响原数组，而是新数组作为返回值返回</td>
+			</tr>
+	</tbody>
 </table>
 <h4 id="slicesartend">slice(sart,[end])</h4>
 <p>可以从一个数组中截取指定的元素，该方法不会影响原数组，而是将截取到的内容封装为一个新的数组并返回。</p>
@@ -1164,21 +1058,21 @@ while 语句在执行时，会先对条件表达式进行求值判断，
 如果需要降序排列，则返回 b-a</p>
 </li>
 </ul>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#66d9ef">function</span>(<span style="color:#a6e22e">a</span>,<span style="color:#a6e22e">b</span>){
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#66d9ef">function</span>(<span style="color:#a6e22e">a</span>,<span style="color:#a6e22e">b</span>){
 </span></span><span style="display:flex;"><span>  <span style="color:#75715e">//升序排列
-</span></span></span><span style="display:flex;"><span><span style="color:#75715e"></span>  <span style="color:#75715e">//return a-b;
-</span></span></span><span style="display:flex;"><span><span style="color:#75715e"></span>
+</span></span></span><span style="display:flex;"><span>  <span style="color:#75715e">//return a-b;
+</span></span></span><span style="display:flex;"><span>
 </span></span><span style="display:flex;"><span>  <span style="color:#75715e">//降序排列
-</span></span></span><span style="display:flex;"><span><span style="color:#75715e"></span>  <span style="color:#66d9ef">return</span> <span style="color:#a6e22e">b</span><span style="color:#f92672">-</span><span style="color:#a6e22e">a</span>;
+</span></span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">return</span> <span style="color:#a6e22e">b</span><span style="color:#f92672">-</span><span style="color:#a6e22e">a</span>;
 </span></span><span style="display:flex;"><span>}
 </span></span></code></pre></div><h3 id="遍历数组">遍历数组</h3>
 <p>遍历数组就是将数组中元素都获取到</p>
 <p>一般情况我们都是使用 for 循环来遍历数组</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#66d9ef">for</span> (<span style="color:#66d9ef">var</span> <span style="color:#a6e22e">i</span> <span style="color:#f92672">=</span> <span style="color:#ae81ff">0</span>; <span style="color:#a6e22e">i</span> <span style="color:#f92672">&lt;</span> <span style="color:#a6e22e">数组</span>.<span style="color:#a6e22e">length</span>; <span style="color:#a6e22e">i</span><span style="color:#f92672">++</span>) {
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#66d9ef">for</span> (<span style="color:#66d9ef">var</span> <span style="color:#a6e22e">i</span> <span style="color:#f92672">=</span> <span style="color:#ae81ff">0</span>; <span style="color:#a6e22e">i</span> <span style="color:#f92672">&lt;</span> <span style="color:#a6e22e">数组</span>.<span style="color:#a6e22e">length</span>; <span style="color:#a6e22e">i</span><span style="color:#f92672">++</span>) {
 </span></span><span style="display:flex;"><span>  <span style="color:#75715e">//数组[i]
-</span></span></span><span style="display:flex;"><span><span style="color:#75715e"></span>}
+</span></span></span><span style="display:flex;"><span>}
 </span></span></code></pre></div><p>使用 forEach()方法来遍历数组（不兼容 IE8）</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#a6e22e">数组</span>.<span style="color:#a6e22e">forEach</span>(<span style="color:#66d9ef">function</span> (<span style="color:#a6e22e">value</span>, <span style="color:#a6e22e">index</span>, <span style="color:#a6e22e">obj</span>) {});
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#a6e22e">数组</span>.<span style="color:#a6e22e">forEach</span>(<span style="color:#66d9ef">function</span> (<span style="color:#a6e22e">value</span>, <span style="color:#a6e22e">index</span>, <span style="color:#a6e22e">obj</span>) {});
 </span></span><span style="display:flex;"><span><span style="color:#75715e">// value:正在遍历的元素
 </span></span></span><span style="display:flex;"><span><span style="color:#75715e">// index:正在遍历元素的索引
 </span></span></span><span style="display:flex;"><span><span style="color:#75715e">// obj:被遍历对象
@@ -1188,7 +1082,7 @@ while 语句在执行时，会先对条件表达式进行求值判断，
 <p>在 JS 中为我们提供了<strong>三个包装类：</strong></p>
 <p>String() Boolean() Number()</p>
 <p>通过这三个包装类可以创建基本数据类型的对象</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#66d9ef">var</span> <span style="color:#a6e22e">num</span> <span style="color:#f92672">=</span> <span style="color:#66d9ef">new</span> Number(<span style="color:#ae81ff">2</span>);
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#66d9ef">var</span> <span style="color:#a6e22e">num</span> <span style="color:#f92672">=</span> <span style="color:#66d9ef">new</span> Number(<span style="color:#ae81ff">2</span>);
 </span></span><span style="display:flex;"><span><span style="color:#66d9ef">var</span> <span style="color:#a6e22e">str</span> <span style="color:#f92672">=</span> <span style="color:#66d9ef">new</span> String(<span style="color:#e6db74">&#39;hello&#39;</span>);
 </span></span><span style="display:flex;"><span><span style="color:#66d9ef">var</span> <span style="color:#a6e22e">bool</span> <span style="color:#f92672">=</span> <span style="color:#66d9ef">new</span> Boolean(<span style="color:#66d9ef">true</span>);
 </span></span></code></pre></div><p>但是在实际应用中千万不要这么干。</p>
@@ -1197,199 +1091,199 @@ while 语句在执行时，会先对条件表达式进行求值判断，
 <h3 id="date">Date</h3>
 <p>日期的对象，在 JS 中通过 Date 对象来表示一个时间</p>
 <p>创建对象</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#75715e">// 创建一个当前的时间对象
-</span></span></span><span style="display:flex;"><span><span style="color:#75715e"></span><span style="color:#66d9ef">var</span> <span style="color:#a6e22e">d</span> <span style="color:#f92672">=</span> <span style="color:#66d9ef">new</span> Date();
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#75715e">// 创建一个当前的时间对象
+</span></span></span><span style="display:flex;"><span><span style="color:#66d9ef">var</span> <span style="color:#a6e22e">d</span> <span style="color:#f92672">=</span> <span style="color:#66d9ef">new</span> Date();
 </span></span><span style="display:flex;"><span><span style="color:#75715e">// 创建一个指定的时间对象
-</span></span></span><span style="display:flex;"><span><span style="color:#75715e"></span><span style="color:#66d9ef">var</span> <span style="color:#a6e22e">d</span> <span style="color:#f92672">=</span> <span style="color:#66d9ef">new</span> Date(<span style="color:#e6db74">&#39;月/日/年 时:分:秒&#39;</span>);
+</span></span></span><span style="display:flex;"><span><span style="color:#66d9ef">var</span> <span style="color:#a6e22e">d</span> <span style="color:#f92672">=</span> <span style="color:#66d9ef">new</span> Date(<span style="color:#e6db74">&#39;月/日/年 时:分:秒&#39;</span>);
 </span></span></code></pre></div><p>方法</p>
 <table>
-<thead>
-<tr>
-<th>方法名</th>
-<th></th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>getDate()</td>
-<td>当前日期对象是几日（1-31）</td>
-</tr>
-<tr>
-<td>getDay()</td>
-<td>返回当前日期对象时周几（0-6）</td>
-</tr>
-<tr>
-<td>getMonth()</td>
-<td>返回当前日期对象的月份（0-11）</td>
-</tr>
-<tr>
-<td>getFullYear()</td>
-<td>从 Date 对象以四位数字返回年份。</td>
-</tr>
-<tr>
-<td>getHours()</td>
-<td>返回 Date 对象的小时 (0 ~ 23)。</td>
-</tr>
-<tr>
-<td>getMinutes()</td>
-<td>返回 Date 对象的分钟 (0 ~ 59)。</td>
-</tr>
-<tr>
-<td>getSeconds()</td>
-<td>返回 Date 对象的秒数 (0 ~ 59)。</td>
-</tr>
-<tr>
-<td>getMilliseconds()</td>
-<td>返回 Date 对象的毫秒(0 ~ 999)。</td>
-</tr>
-<tr>
-<td>getTime()</td>
-<td>返回当前日期对象的时间戳</td>
-</tr>
-<tr>
-<td>Date.now()</td>
-<td>可以获取当前代码执行时的时间戳</td>
-</tr>
-</tbody>
+	<thead>
+			<tr>
+					<th>方法名</th>
+					<th></th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>getDate()</td>
+					<td>当前日期对象是几日（1-31）</td>
+			</tr>
+			<tr>
+					<td>getDay()</td>
+					<td>返回当前日期对象时周几（0-6）</td>
+			</tr>
+			<tr>
+					<td>getMonth()</td>
+					<td>返回当前日期对象的月份（0-11）</td>
+			</tr>
+			<tr>
+					<td>getFullYear()</td>
+					<td>从 Date 对象以四位数字返回年份。</td>
+			</tr>
+			<tr>
+					<td>getHours()</td>
+					<td>返回 Date 对象的小时 (0 ~ 23)。</td>
+			</tr>
+			<tr>
+					<td>getMinutes()</td>
+					<td>返回 Date 对象的分钟 (0 ~ 59)。</td>
+			</tr>
+			<tr>
+					<td>getSeconds()</td>
+					<td>返回 Date 对象的秒数 (0 ~ 59)。</td>
+			</tr>
+			<tr>
+					<td>getMilliseconds()</td>
+					<td>返回 Date 对象的毫秒(0 ~ 999)。</td>
+			</tr>
+			<tr>
+					<td>getTime()</td>
+					<td>返回当前日期对象的时间戳</td>
+			</tr>
+			<tr>
+					<td>Date.now()</td>
+					<td>可以获取当前代码执行时的时间戳</td>
+			</tr>
+	</tbody>
 </table>
 <h3 id="math">Math</h3>
 <p>Math 属于一个工具类，它不需要我们创建对象，它里边封装了属性运算相关的常量和方法，我们可以直接使用它来进行数学运算相关的操作。
 方法：</p>
 <table>
-<thead>
-<tr>
-<th>方法名</th>
-<th></th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Math.PI</td>
-<td>常量，圆周率</td>
-</tr>
-<tr>
-<td>Math.abs()</td>
-<td>绝对值运算</td>
-</tr>
-<tr>
-<td>Math.ceil()</td>
-<td>向上取整</td>
-</tr>
-<tr>
-<td>Math.floor()</td>
-<td>向下取整</td>
-</tr>
-<tr>
-<td>Math.round()</td>
-<td>四舍五入取整</td>
-</tr>
-<tr>
-<td>Math.random()</td>
-<td>生成一个 01 之间的随机数</td>
-</tr>
-<tr>
-<td>Math.pow(x,y)</td>
-<td>求 x 的 y 次幂</td>
-</tr>
-<tr>
-<td>Math.sqrt()</td>
-<td>对一个数进行开方</td>
-</tr>
-<tr>
-<td>Math.max()</td>
-<td>求多个数中最大值</td>
-</tr>
-<tr>
-<td>Math.min()</td>
-<td>求多个数中的最小值</td>
-</tr>
-</tbody>
+	<thead>
+			<tr>
+					<th>方法名</th>
+					<th></th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>Math.PI</td>
+					<td>常量，圆周率</td>
+			</tr>
+			<tr>
+					<td>Math.abs()</td>
+					<td>绝对值运算</td>
+			</tr>
+			<tr>
+					<td>Math.ceil()</td>
+					<td>向上取整</td>
+			</tr>
+			<tr>
+					<td>Math.floor()</td>
+					<td>向下取整</td>
+			</tr>
+			<tr>
+					<td>Math.round()</td>
+					<td>四舍五入取整</td>
+			</tr>
+			<tr>
+					<td>Math.random()</td>
+					<td>生成一个 01 之间的随机数</td>
+			</tr>
+			<tr>
+					<td>Math.pow(x,y)</td>
+					<td>求 x 的 y 次幂</td>
+			</tr>
+			<tr>
+					<td>Math.sqrt()</td>
+					<td>对一个数进行开方</td>
+			</tr>
+			<tr>
+					<td>Math.max()</td>
+					<td>求多个数中最大值</td>
+			</tr>
+			<tr>
+					<td>Math.min()</td>
+					<td>求多个数中的最小值</td>
+			</tr>
+	</tbody>
 </table>
 <h3 id="字符串的相关的方法">字符串的相关的方法</h3>
 <table>
-<thead>
-<tr>
-<th>方法名</th>
-<th></th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>String.prototype.padStart(maxLength, fillString=&rsquo;')</td>
-<td>填充字符串</td>
-</tr>
-<tr>
-<td>String.prototype.padEnd(maxLength, fillString=&rsquo;')</td>
-<td>填充字符串</td>
-</tr>
-<tr>
-<td>length</td>
-<td>获取字符串的长度</td>
-</tr>
-<tr>
-<td>charAt()</td>
-<td>根据索引获取指定的字符</td>
-</tr>
-<tr>
-<td>charCodeAt()</td>
-<td>根据索引获取指定的字符编码</td>
-</tr>
-<tr>
-<td>String.fromCharCode()</td>
-<td>根据字符编码获取字符</td>
-</tr>
-<tr>
-<td>indexOf()</td>
-<td>从一个字符串中检索指定内容 第一个字符串参数，找到返回索引，否则-1，第二个参数开始位置</td>
-</tr>
-<tr>
-<td>lastIndexOf()</td>
-<td>indexOf()的逆序版</td>
-</tr>
-<tr>
-<td>slice(start,[end])</td>
-<td>从一个字符串中截取指定的内容并返回，不影响原变量</td>
-</tr>
-<tr>
-<td>substr()</td>
-<td>和 slice()基本一致，不同的是它第二个参数不是索引，而是截取的数量</td>
-</tr>
-<tr>
-<td>substring()</td>
-<td>和 slice()基本一致，不同的是它不接受负值作参数，负值会修正为 0，substring()中第二个参数小于第一个，自动调整位置</td>
-</tr>
-<tr>
-<td>toLowerCase()</td>
-<td>将字符串转换为小写并返回</td>
-</tr>
-<tr>
-<td>toUpperCase()</td>
-<td>将字符串转换为大写并返回</td>
-</tr>
-<tr>
-<td>split()</td>
-<td>可以根据指定内容将一个字符串拆分为一个数组，可以接收一个字符串或正则表达式</td>
-</tr>
-<tr>
-<td>match()</td>
-<td>可以根据字符串正则表达式，从一个字符串中将符合条件的内容提取出来</td>
-</tr>
-<tr>
-<td>replace()</td>
-<td>可以将字符串中指定内容替换为新的内容</td>
-</tr>
-<tr>
-<td>search()</td>
-<td>可以搜索字符串中是否含有指定内容</td>
-</tr>
-</tbody>
+	<thead>
+			<tr>
+					<th>方法名</th>
+					<th></th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>String.prototype.padStart(maxLength, fillString=&rsquo;')</td>
+					<td>填充字符串</td>
+			</tr>
+			<tr>
+					<td>String.prototype.padEnd(maxLength, fillString=&rsquo;')</td>
+					<td>填充字符串</td>
+			</tr>
+			<tr>
+					<td>length</td>
+					<td>获取字符串的长度</td>
+			</tr>
+			<tr>
+					<td>charAt()</td>
+					<td>根据索引获取指定的字符</td>
+			</tr>
+			<tr>
+					<td>charCodeAt()</td>
+					<td>根据索引获取指定的字符编码</td>
+			</tr>
+			<tr>
+					<td>String.fromCharCode()</td>
+					<td>根据字符编码获取字符</td>
+			</tr>
+			<tr>
+					<td>indexOf()</td>
+					<td>从一个字符串中检索指定内容 第一个字符串参数，找到返回索引，否则-1，第二个参数开始位置</td>
+			</tr>
+			<tr>
+					<td>lastIndexOf()</td>
+					<td>indexOf()的逆序版</td>
+			</tr>
+			<tr>
+					<td>slice(start,[end])</td>
+					<td>从一个字符串中截取指定的内容并返回，不影响原变量</td>
+			</tr>
+			<tr>
+					<td>substr()</td>
+					<td>和 slice()基本一致，不同的是它第二个参数不是索引，而是截取的数量</td>
+			</tr>
+			<tr>
+					<td>substring()</td>
+					<td>和 slice()基本一致，不同的是它不接受负值作参数，负值会修正为 0，substring()中第二个参数小于第一个，自动调整位置</td>
+			</tr>
+			<tr>
+					<td>toLowerCase()</td>
+					<td>将字符串转换为小写并返回</td>
+			</tr>
+			<tr>
+					<td>toUpperCase()</td>
+					<td>将字符串转换为大写并返回</td>
+			</tr>
+			<tr>
+					<td>split()</td>
+					<td>可以根据指定内容将一个字符串拆分为一个数组，可以接收一个字符串或正则表达式</td>
+			</tr>
+			<tr>
+					<td>match()</td>
+					<td>可以根据字符串正则表达式，从一个字符串中将符合条件的内容提取出来</td>
+			</tr>
+			<tr>
+					<td>replace()</td>
+					<td>可以将字符串中指定内容替换为新的内容</td>
+			</tr>
+			<tr>
+					<td>search()</td>
+					<td>可以搜索字符串中是否含有指定内容</td>
+			</tr>
+	</tbody>
 </table>
 <h2 id="正则表达式">正则表达式</h2>
 <p>正则用来定义一些字符串的规则，程序可以根据这些规则来判断一个字符串是否符合规则，也可以将一个字符串中符合规则的内容提取出来。</p>
 <p>创建正则表达式:</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#66d9ef">var</span> <span style="color:#a6e22e">reg</span> <span style="color:#f92672">=</span> <span style="color:#66d9ef">new</span> RegExp(<span style="color:#e6db74">&#39;正则&#39;</span>, <span style="color:#e6db74">&#39;匹配模式&#39;</span>);
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#66d9ef">var</span> <span style="color:#a6e22e">reg</span> <span style="color:#f92672">=</span> <span style="color:#66d9ef">new</span> RegExp(<span style="color:#e6db74">&#39;正则&#39;</span>, <span style="color:#e6db74">&#39;匹配模式&#39;</span>);
 </span></span><span style="display:flex;"><span><span style="color:#75715e">// 注意：使用构造函数时，由于它的参数是一个字符串，而\是字符串中转义字符，如果要使用\则需要使用\\来代替
-</span></span></span><span style="display:flex;"><span><span style="color:#75715e"></span>
+</span></span></span><span style="display:flex;"><span>
 </span></span><span style="display:flex;"><span><span style="color:#66d9ef">var</span> <span style="color:#a6e22e">reg</span> <span style="color:#f92672">=</span> <span style="color:#e6db74">/正则表达式/</span>;
 </span></span><span style="display:flex;"><span><span style="color:#75715e">// 匹配模式 （匹配模式可以多个一起写：/gi）
 </span></span></span></code></pre></div><h3 id="语法">语法</h3>
@@ -1404,7 +1298,7 @@ while 语句在执行时，会先对条件表达式进行求值判断，
 <p>如果符合返回 true，否则返回 false</p>
 <p>例子:</p>
 <p>去掉两端的空格:</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#66d9ef">var</span> <span style="color:#a6e22e">s</span> <span style="color:#f92672">=</span> <span style="color:#e6db74">&#39;            f    afa    &#39;</span>;
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#66d9ef">var</span> <span style="color:#a6e22e">s</span> <span style="color:#f92672">=</span> <span style="color:#e6db74">&#39;            f    afa    &#39;</span>;
 </span></span><span style="display:flex;"><span><span style="color:#a6e22e">s</span> <span style="color:#f92672">=</span> <span style="color:#a6e22e">s</span>.<span style="color:#a6e22e">replace</span>(<span style="color:#e6db74">/^\s*|\s*$/g</span>, <span style="color:#e6db74">&#39;&#39;</span>);
 </span></span></code></pre></div><h2 id="dom">DOM</h2>
 <p>Document Object Model</p>
@@ -1422,35 +1316,35 @@ while 语句在执行时，会先对条件表达式进行求值判断，
 <h4 id="dom-查询">DOM 查询</h4>
 <p>在网页中浏览器已经为我们提供了<strong>document 对象</strong>，它代表的是整个网页，它是 window 对象的属性，可以在页面中直接使用。</p>
 <p>document 查询方法</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#75715e">// 根据元素的id属性查询一个元素节点对象：
-</span></span></span><span style="display:flex;"><span><span style="color:#75715e"></span>document.<span style="color:#a6e22e">getElementById</span>(<span style="color:#e6db74">&#39;id属性值&#39;</span>);
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#75715e">// 根据元素的id属性查询一个元素节点对象：
+</span></span></span><span style="display:flex;"><span>document.<span style="color:#a6e22e">getElementById</span>(<span style="color:#e6db74">&#39;id属性值&#39;</span>);
 </span></span><span style="display:flex;"><span><span style="color:#75715e">// 根据元素的name属性值查询一组元素节点对象:
-</span></span></span><span style="display:flex;"><span><span style="color:#75715e"></span>document.<span style="color:#a6e22e">getElementsByName</span>(<span style="color:#e6db74">&#39;name属性值&#39;</span>);
+</span></span></span><span style="display:flex;"><span>document.<span style="color:#a6e22e">getElementsByName</span>(<span style="color:#e6db74">&#39;name属性值&#39;</span>);
 </span></span><span style="display:flex;"><span><span style="color:#75715e">// 根据标签名来查询一组元素节点对象：
-</span></span></span><span style="display:flex;"><span><span style="color:#75715e"></span>document.<span style="color:#a6e22e">getElementsByTagName</span>(<span style="color:#e6db74">&#39;标签名&#39;</span>);
+</span></span></span><span style="display:flex;"><span>document.<span style="color:#a6e22e">getElementsByTagName</span>(<span style="color:#e6db74">&#39;标签名&#39;</span>);
 </span></span></code></pre></div><p><strong>元素的属性</strong>
 读取元素的属性：</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#a6e22e">语法</span><span style="color:#960050;background-color:#1e0010">：</span><span style="color:#a6e22e">元素</span>.<span style="color:#a6e22e">属性名</span>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#a6e22e">语法</span><span style="color:#960050;background-color:#1e0010">：</span><span style="color:#a6e22e">元素</span>.<span style="color:#a6e22e">属性名</span>
 </span></span><span style="display:flex;"><span><span style="color:#a6e22e">ele</span>.<span style="color:#a6e22e">name</span>
 </span></span><span style="display:flex;"><span><span style="color:#a6e22e">ele</span>.<span style="color:#a6e22e">id</span>
 </span></span><span style="display:flex;"><span><span style="color:#a6e22e">ele</span>.<span style="color:#a6e22e">value</span>
 </span></span><span style="display:flex;"><span><span style="color:#a6e22e">ele</span>.<span style="color:#a6e22e">className</span>
 </span></span></code></pre></div><p>修改元素的属性：</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#a6e22e">语法</span><span style="color:#960050;background-color:#1e0010">：</span><span style="color:#a6e22e">元素</span>.<span style="color:#a6e22e">属性名</span> <span style="color:#f92672">=</span> <span style="color:#a6e22e">属性值</span>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#a6e22e">语法</span><span style="color:#960050;background-color:#1e0010">：</span><span style="color:#a6e22e">元素</span>.<span style="color:#a6e22e">属性名</span> <span style="color:#f92672">=</span> <span style="color:#a6e22e">属性值</span>
 </span></span></code></pre></div><p>innerHTML：</p>
 <p>使用该属性可以获取或设置元素内部的 HTML 代码</p>
 <p>文档的加载：</p>
 <p>浏览器在加载一个页面时，是按照自上向下的顺序加载的，加载一行执行一行。如果将 js 代码编写到页面的上边，当代码执行时，页面中的 DOM 对象还没有加载，此时将会无法正常获取到 DOM 对象，导致 DOM 操作失败。</p>
 <p>解决方式一：</p>
 <p>可以将 js 代码编写到 body 的下边</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#f92672">&lt;</span><span style="color:#a6e22e">body</span><span style="color:#f92672">&gt;</span>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#f92672">&lt;</span><span style="color:#a6e22e">body</span><span style="color:#f92672">&gt;</span>
 </span></span><span style="display:flex;"><span>  <span style="color:#f92672">&lt;</span><span style="color:#a6e22e">button</span> <span style="color:#a6e22e">id</span><span style="color:#f92672">=</span><span style="color:#e6db74">&#39;btn&#39;</span><span style="color:#f92672">&gt;</span><span style="color:#a6e22e">按钮</span><span style="color:#f92672">&lt;</span><span style="color:#960050;background-color:#1e0010">/button&gt;</span>
 </span></span><span style="display:flex;"><span>
 </span></span><span style="display:flex;"><span>  <span style="color:#f92672">&lt;</span><span style="color:#a6e22e">script</span><span style="color:#f92672">&gt;</span><span style="color:#66d9ef">var</span> <span style="color:#a6e22e">btn</span> <span style="color:#f92672">=</span> document.<span style="color:#a6e22e">getElementById</span>(<span style="color:#e6db74">&#34;btn&#34;</span>); <span style="color:#a6e22e">btn</span>.<span style="color:#a6e22e">onclick</span> <span style="color:#f92672">=</span> <span style="color:#66d9ef">function</span>(){};<span style="color:#f92672">&lt;</span><span style="color:#960050;background-color:#1e0010">/script&gt;</span>
 </span></span><span style="display:flex;"><span><span style="color:#f92672">&lt;</span><span style="color:#960050;background-color:#1e0010">/body&gt;</span>
 </span></span></code></pre></div><p>解决方式二：</p>
 <p>将 js 代码编写到 window.onload = function(){}中；window.onload 对应的回调函数会在整个页面加载完毕以后才执行，所以可以确保代码执行时，DOM 对象已经加载完毕了。</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#f92672">&lt;</span><span style="color:#a6e22e">script</span><span style="color:#f92672">&gt;</span>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#f92672">&lt;</span><span style="color:#a6e22e">script</span><span style="color:#f92672">&gt;</span>
 </span></span><span style="display:flex;"><span>    window.<span style="color:#a6e22e">onload</span> <span style="color:#f92672">=</span> <span style="color:#66d9ef">function</span>(){
 </span></span><span style="display:flex;"><span>        <span style="color:#66d9ef">var</span> <span style="color:#a6e22e">btn</span> <span style="color:#f92672">=</span> document.<span style="color:#a6e22e">getElementById</span>(<span style="color:#e6db74">&#34;btn&#34;</span>);
 </span></span><span style="display:flex;"><span>        <span style="color:#a6e22e">btn</span>.<span style="color:#a6e22e">onclick</span> <span style="color:#f92672">=</span> <span style="color:#66d9ef">function</span>(){
@@ -1459,130 +1353,130 @@ while 语句在执行时，会先对条件表达式进行求值判断，
 </span></span><span style="display:flex;"><span><span style="color:#f92672">&lt;</span><span style="color:#960050;background-color:#1e0010">/script&gt;</span>
 </span></span></code></pre></div><p>DOM 查询 API：</p>
 <table>
-<thead>
-<tr>
-<th>name</th>
-<th></th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>元素.childNodes</td>
-<td>获取当前元素的<strong>所有子节点</strong>， <strong>会获取到空白的文本子节点</strong></td>
-</tr>
-<tr>
-<td>元素.children</td>
-<td>获取当前元素的<strong>所有子元素</strong></td>
-</tr>
-<tr>
-<td>元素.firstChild</td>
-<td>获取当前元素的<strong>第一个子节点</strong>，会获取到空白的文本子节点</td>
-</tr>
-<tr>
-<td>元素.lastChild</td>
-<td>获取当前元素的<strong>最后一个子节点</strong></td>
-</tr>
-<tr>
-<td>元素.parentNode</td>
-<td>获取当前元素的父元素</td>
-</tr>
-<tr>
-<td>元素.previousSibling</td>
-<td>获取当前元素的前一个兄弟节点</td>
-</tr>
-<tr>
-<td>元素.previousElementSibling</td>
-<td>获取前一个兄弟元素，IE8 及以下不支持</td>
-</tr>
-<tr>
-<td>元素.nextSibling</td>
-<td>获取当前元素的后一个兄弟节点</td>
-</tr>
-<tr>
-<td>元素.firstElementChild</td>
-<td>获取当前元素的第一个子元素，不支持 IE8 及以下的浏览器</td>
-</tr>
-<tr>
-<td>元素.innerHTML</td>
-<td>获取到标签内部的内容。包含 HTML 标签</td>
-</tr>
-<tr>
-<td>元素.innerText</td>
-<td>获取到标签内部的内容。不包含 HTML 标签</td>
-</tr>
-<tr>
-<td>元素.firstChild.nodeValue</td>
-<td><strong>读取标签内部的文本内容</strong></td>
-</tr>
-<tr>
-<td>document.all</td>
-<td>获取页面中的所有元素</td>
-</tr>
-<tr>
-<td>document.documentElement</td>
-<td>获取页面中 html 根元素</td>
-</tr>
-<tr>
-<td>document.body</td>
-<td>获取页面中的 body 元素</td>
-</tr>
-<tr>
-<td>document.getElementsByClassName()</td>
-<td>根据元素的 class 属性值查询一组元素节点对象</td>
-</tr>
-<tr>
-<td>document.querySelector()</td>
-<td><strong>根据 CSS 选择器去页面中查询一个元素</strong>，返回查询到的第一个元素</td>
-</tr>
-<tr>
-<td>document.querySelectorAll()</td>
-<td>根据 CSS 选择器去页面中查询一组元素，以数组方式返回</td>
-</tr>
-</tbody>
+	<thead>
+			<tr>
+					<th>name</th>
+					<th></th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>元素.childNodes</td>
+					<td>获取当前元素的<strong>所有子节点</strong>， <strong>会获取到空白的文本子节点</strong></td>
+			</tr>
+			<tr>
+					<td>元素.children</td>
+					<td>获取当前元素的<strong>所有子元素</strong></td>
+			</tr>
+			<tr>
+					<td>元素.firstChild</td>
+					<td>获取当前元素的<strong>第一个子节点</strong>，会获取到空白的文本子节点</td>
+			</tr>
+			<tr>
+					<td>元素.lastChild</td>
+					<td>获取当前元素的<strong>最后一个子节点</strong></td>
+			</tr>
+			<tr>
+					<td>元素.parentNode</td>
+					<td>获取当前元素的父元素</td>
+			</tr>
+			<tr>
+					<td>元素.previousSibling</td>
+					<td>获取当前元素的前一个兄弟节点</td>
+			</tr>
+			<tr>
+					<td>元素.previousElementSibling</td>
+					<td>获取前一个兄弟元素，IE8 及以下不支持</td>
+			</tr>
+			<tr>
+					<td>元素.nextSibling</td>
+					<td>获取当前元素的后一个兄弟节点</td>
+			</tr>
+			<tr>
+					<td>元素.firstElementChild</td>
+					<td>获取当前元素的第一个子元素，不支持 IE8 及以下的浏览器</td>
+			</tr>
+			<tr>
+					<td>元素.innerHTML</td>
+					<td>获取到标签内部的内容。包含 HTML 标签</td>
+			</tr>
+			<tr>
+					<td>元素.innerText</td>
+					<td>获取到标签内部的内容。不包含 HTML 标签</td>
+			</tr>
+			<tr>
+					<td>元素.firstChild.nodeValue</td>
+					<td><strong>读取标签内部的文本内容</strong></td>
+			</tr>
+			<tr>
+					<td>document.all</td>
+					<td>获取页面中的所有元素</td>
+			</tr>
+			<tr>
+					<td>document.documentElement</td>
+					<td>获取页面中 html 根元素</td>
+			</tr>
+			<tr>
+					<td>document.body</td>
+					<td>获取页面中的 body 元素</td>
+			</tr>
+			<tr>
+					<td>document.getElementsByClassName()</td>
+					<td>根据元素的 class 属性值查询一组元素节点对象</td>
+			</tr>
+			<tr>
+					<td>document.querySelector()</td>
+					<td><strong>根据 CSS 选择器去页面中查询一个元素</strong>，返回查询到的第一个元素</td>
+			</tr>
+			<tr>
+					<td>document.querySelectorAll()</td>
+					<td>根据 CSS 选择器去页面中查询一组元素，以数组方式返回</td>
+			</tr>
+	</tbody>
 </table>
 <h4 id="dom-修改">DOM 修改</h4>
 <table>
-<thead>
-<tr>
-<th>name</th>
-<th></th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>document.createElement(&ldquo;TagName&rdquo;)</td>
-<td>可以用于创建一个元素节点对象，它需要一个标签名作为参数，将会根据该标签名创建元素节点对象，并将创建好的对象作为返回值返回</td>
-</tr>
-<tr>
-<td>document.createTextNode(&ldquo;textContent&rdquo;)</td>
-<td>可以根据文本内容创建一个文本节点对象</td>
-</tr>
-<tr>
-<td>父节点.appendChild(子节点)</td>
-<td>向父节点中添加指定的子节点</td>
-</tr>
-<tr>
-<td>父节点.insertBefore(新节点,旧节点)</td>
-<td>将一个新的节点插入到旧节点的前边</td>
-</tr>
-<tr>
-<td>父节点.replaceChild(新节点,旧节点)</td>
-<td>使用一个新的节点去替换旧节点</td>
-</tr>
-<tr>
-<td>父节点.removeChild(子节点)</td>
-<td>删除指定的子节点，推荐方式：<strong>子节点.parentNode.removeChild(子节点)</strong></td>
-</tr>
-</tbody>
+	<thead>
+			<tr>
+					<th>name</th>
+					<th></th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>document.createElement(&ldquo;TagName&rdquo;)</td>
+					<td>可以用于创建一个元素节点对象，它需要一个标签名作为参数，将会根据该标签名创建元素节点对象，并将创建好的对象作为返回值返回</td>
+			</tr>
+			<tr>
+					<td>document.createTextNode(&ldquo;textContent&rdquo;)</td>
+					<td>可以根据文本内容创建一个文本节点对象</td>
+			</tr>
+			<tr>
+					<td>父节点.appendChild(子节点)</td>
+					<td>向父节点中添加指定的子节点</td>
+			</tr>
+			<tr>
+					<td>父节点.insertBefore(新节点,旧节点)</td>
+					<td>将一个新的节点插入到旧节点的前边</td>
+			</tr>
+			<tr>
+					<td>父节点.replaceChild(新节点,旧节点)</td>
+					<td>使用一个新的节点去替换旧节点</td>
+			</tr>
+			<tr>
+					<td>父节点.removeChild(子节点)</td>
+					<td>删除指定的子节点，推荐方式：<strong>子节点.parentNode.removeChild(子节点)</strong></td>
+			</tr>
+	</tbody>
 </table>
 <h3 id="dom-对-css-的操作">DOM 对 CSS 的操作</h3>
 <h4 id="读取和修改内联样式">读取和修改内联样式</h4>
 <p>使用 style 属性来操作元素的内联样式</p>
 <p>读取内联样式：</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#75715e">// 语法
-</span></span></span><span style="display:flex;"><span><span style="color:#75715e"></span><span style="color:#a6e22e">元素</span>.<span style="color:#a6e22e">style</span>.<span style="color:#a6e22e">样式名</span>;
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#75715e">// 语法
+</span></span></span><span style="display:flex;"><span><span style="color:#a6e22e">元素</span>.<span style="color:#a6e22e">style</span>.<span style="color:#a6e22e">样式名</span>;
 </span></span><span style="display:flex;"><span><span style="color:#75715e">// 例子
-</span></span></span><span style="display:flex;"><span><span style="color:#75715e"></span><span style="color:#a6e22e">元素</span>.<span style="color:#a6e22e">style</span>.<span style="color:#a6e22e">width</span>;
+</span></span></span><span style="display:flex;"><span><span style="color:#a6e22e">元素</span>.<span style="color:#a6e22e">style</span>.<span style="color:#a6e22e">width</span>;
 </span></span><span style="display:flex;"><span><span style="color:#a6e22e">元素</span>.<span style="color:#a6e22e">style</span>.<span style="color:#a6e22e">height</span>;
 </span></span><span style="display:flex;"><span><span style="color:#75715e">/*
 </span></span></span><span style="display:flex;"><span><span style="color:#75715e"> *注意：如果样式名中带有-，则需要将样式名修改为驼峰命名法将-去掉，然后后的字母改大写
@@ -1590,14 +1484,14 @@ while 语句在执行时，会先对条件表达式进行求值判断，
 </span></span></span><span style="display:flex;"><span><span style="color:#75715e"> *border-width &gt; borderWidth
 </span></span></span><span style="display:flex;"><span><span style="color:#75715e"> */</span>
 </span></span></code></pre></div><p>修改内联样式：</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#75715e">// 语法：
-</span></span></span><span style="display:flex;"><span><span style="color:#75715e"></span><span style="color:#a6e22e">元素</span>.<span style="color:#a6e22e">style</span>.<span style="color:#a6e22e">样式名</span> <span style="color:#f92672">=</span> <span style="color:#a6e22e">样式值</span>;
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#75715e">// 语法：
+</span></span></span><span style="display:flex;"><span><span style="color:#a6e22e">元素</span>.<span style="color:#a6e22e">style</span>.<span style="color:#a6e22e">样式名</span> <span style="color:#f92672">=</span> <span style="color:#a6e22e">样式值</span>;
 </span></span><span style="display:flex;"><span><span style="color:#75715e">/*
 </span></span></span><span style="display:flex;"><span><span style="color:#75715e"> *通过style修改和读取的样式都是内联样式，由于内联样式的优先级比较高，所以我们通过JS来修改*的样式，往往会立即生效，但是如果样式中设置了!important，则内联样式将不会生效。
 </span></span></span><span style="display:flex;"><span><span style="color:#75715e"> */</span>
 </span></span></code></pre></div><h4 id="读取元素的当前样式">读取元素的当前样式</h4>
 <p>正常浏览器</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#a6e22e">getComputedStyle</span>();
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#a6e22e">getComputedStyle</span>();
 </span></span><span style="display:flex;"><span><span style="color:#75715e">/*
 </span></span></span><span style="display:flex;"><span><span style="color:#75715e">这个方法是window对象的方法，可以返回一个对象，这个对象中保存着当前元素生效样式
 </span></span></span><span style="display:flex;"><span><span style="color:#75715e">
@@ -1611,7 +1505,7 @@ while 语句在执行时，会先对条件表达式进行求值判断，
 </span></span></span><span style="display:flex;"><span><span style="color:#75715e">*通过该方法读取到样式都是只读的不能修改
 </span></span></span><span style="display:flex;"><span><span style="color:#75715e">*/</span>
 </span></span></code></pre></div><p>IE8</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#a6e22e">元素</span>.<span style="color:#a6e22e">currentStyle</span>;
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#a6e22e">元素</span>.<span style="color:#a6e22e">currentStyle</span>;
 </span></span><span style="display:flex;"><span><span style="color:#75715e">/*
 </span></span></span><span style="display:flex;"><span><span style="color:#75715e"> *例子：
 </span></span></span><span style="display:flex;"><span><span style="color:#75715e"> *box.currentStyle[&#34;width&#34;]
@@ -1619,71 +1513,71 @@ while 语句在执行时，会先对条件表达式进行求值判断，
 </span></span></span><span style="display:flex;"><span><span style="color:#75715e"> *通过这个属性读取到的样式是只读的不能修改
 </span></span></span><span style="display:flex;"><span><span style="color:#75715e"> */</span>
 </span></span></code></pre></div><p>实现兼容性：</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#66d9ef">function</span> <span style="color:#a6e22e">getStyle</span>(<span style="color:#a6e22e">obj</span>, <span style="color:#a6e22e">name</span>) {
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#66d9ef">function</span> <span style="color:#a6e22e">getStyle</span>(<span style="color:#a6e22e">obj</span>, <span style="color:#a6e22e">name</span>) {
 </span></span><span style="display:flex;"><span>  <span style="color:#75715e">//对象.属性不存在，不会报错，如果直接寻找对象，（当前作用域到全局作用域）找不到会报错
-</span></span></span><span style="display:flex;"><span><span style="color:#75715e"></span>  <span style="color:#66d9ef">if</span> (window.<span style="color:#a6e22e">getComputedStyle</span>) {
+</span></span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">if</span> (window.<span style="color:#a6e22e">getComputedStyle</span>) {
 </span></span><span style="display:flex;"><span>    <span style="color:#75715e">//正常浏览器的方式，具有getComputedStyle()方法
-</span></span></span><span style="display:flex;"><span><span style="color:#75715e"></span>    <span style="color:#66d9ef">return</span> <span style="color:#a6e22e">getComputedStyle</span>(<span style="color:#a6e22e">obj</span>, <span style="color:#66d9ef">null</span>)[<span style="color:#a6e22e">name</span>];
+</span></span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">return</span> <span style="color:#a6e22e">getComputedStyle</span>(<span style="color:#a6e22e">obj</span>, <span style="color:#66d9ef">null</span>)[<span style="color:#a6e22e">name</span>];
 </span></span><span style="display:flex;"><span>  } <span style="color:#66d9ef">else</span> {
 </span></span><span style="display:flex;"><span>    <span style="color:#75715e">//IE8的方式，没有getComputedStyle()方法
-</span></span></span><span style="display:flex;"><span><span style="color:#75715e"></span>    <span style="color:#66d9ef">return</span> <span style="color:#a6e22e">obj</span>.<span style="color:#a6e22e">currentStyle</span>[<span style="color:#a6e22e">name</span>];
+</span></span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">return</span> <span style="color:#a6e22e">obj</span>.<span style="color:#a6e22e">currentStyle</span>[<span style="color:#a6e22e">name</span>];
 </span></span><span style="display:flex;"><span>  }
 </span></span><span style="display:flex;"><span>}
 </span></span></code></pre></div><h4 id="其他的样式相关的属性">其他的样式相关的属性</h4>
 <p>注意：以下样式都是只读的,未指明偏移量都是相对于当前窗口左上角</p>
 <table>
-<thead>
-<tr>
-<th>name</th>
-<th></th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>clientHeight</td>
-<td>元素的可见高度，包括元素的内容区和内边距的高度</td>
-</tr>
-<tr>
-<td>clientWidth</td>
-<td>元素的可见宽度，包括元素的内容区和内边距的宽度</td>
-</tr>
-<tr>
-<td>offsetHeight</td>
-<td>整个元素的高度，包括内容区、内边距、边框</td>
-</tr>
-<tr>
-<td>offfsetWidth</td>
-<td>整个元素的宽度，包括内容区、内边距、边框</td>
-</tr>
-<tr>
-<td>offsetParent</td>
-<td>当前元素的定位父元素</td>
-</tr>
-<tr>
-<td>offsetLeft</td>
-<td>当前元素和定位父元素之间的水平偏移量</td>
-</tr>
-<tr>
-<td>offsetTop</td>
-<td>当前元素和定位父元素之间的垂直偏移量</td>
-</tr>
-<tr>
-<td>scrollHeight</td>
-<td>获取元素滚动区域的高度</td>
-</tr>
-<tr>
-<td>scrollWidth</td>
-<td>获取元素滚动区域的宽度</td>
-</tr>
-<tr>
-<td>scrollTop</td>
-<td>获取元素垂直滚动条滚动的距离</td>
-</tr>
-<tr>
-<td>scrollLeft</td>
-<td>获取元素水平滚动条滚动的距离</td>
-</tr>
-</tbody>
+	<thead>
+			<tr>
+					<th>name</th>
+					<th></th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>clientHeight</td>
+					<td>元素的可见高度，包括元素的内容区和内边距的高度</td>
+			</tr>
+			<tr>
+					<td>clientWidth</td>
+					<td>元素的可见宽度，包括元素的内容区和内边距的宽度</td>
+			</tr>
+			<tr>
+					<td>offsetHeight</td>
+					<td>整个元素的高度，包括内容区、内边距、边框</td>
+			</tr>
+			<tr>
+					<td>offfsetWidth</td>
+					<td>整个元素的宽度，包括内容区、内边距、边框</td>
+			</tr>
+			<tr>
+					<td>offsetParent</td>
+					<td>当前元素的定位父元素</td>
+			</tr>
+			<tr>
+					<td>offsetLeft</td>
+					<td>当前元素和定位父元素之间的水平偏移量</td>
+			</tr>
+			<tr>
+					<td>offsetTop</td>
+					<td>当前元素和定位父元素之间的垂直偏移量</td>
+			</tr>
+			<tr>
+					<td>scrollHeight</td>
+					<td>获取元素滚动区域的高度</td>
+			</tr>
+			<tr>
+					<td>scrollWidth</td>
+					<td>获取元素滚动区域的宽度</td>
+			</tr>
+			<tr>
+					<td>scrollTop</td>
+					<td>获取元素垂直滚动条滚动的距离</td>
+			</tr>
+			<tr>
+					<td>scrollLeft</td>
+					<td>获取元素水平滚动条滚动的距离</td>
+			</tr>
+	</tbody>
 </table>
 <p>判断滚动条是否滚动到底：</p>
 <ol>
@@ -1701,7 +1595,7 @@ while 语句在执行时，会先对条件表达式进行求值判断，
 <p>当响应函数被调用时，浏览器每次都会将一个事件对象作为实参传递进响应函数中，这个事件对象中封装了当前事件的相关信息，比如：鼠标的坐标，键盘的按键，鼠标的按键，滚轮的方向……</p>
 <p>可以在响应函数中定义一个形参，来使用事件对象，但是在 IE8 以下浏览器中事件对象没有做为实参传递，而是作为 window 对象的属性保存</p>
 <p>例子：</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#a6e22e">元素</span>.<span style="color:#a6e22e">事件</span> <span style="color:#f92672">=</span> <span style="color:#66d9ef">function</span> (<span style="color:#a6e22e">event</span>) {
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#a6e22e">元素</span>.<span style="color:#a6e22e">事件</span> <span style="color:#f92672">=</span> <span style="color:#66d9ef">function</span> (<span style="color:#a6e22e">event</span>) {
 </span></span><span style="display:flex;"><span>  <span style="color:#a6e22e">event</span> <span style="color:#f92672">=</span> <span style="color:#a6e22e">event</span> <span style="color:#f92672">||</span> window.<span style="color:#a6e22e">event</span>;
 </span></span><span style="display:flex;"><span>};
 </span></span><span style="display:flex;"><span>
@@ -1722,7 +1616,7 @@ while 语句在执行时，会先对条件表达式进行求值判断，
 <h3 id="事件的冒泡bubble">事件的冒泡（Bubble）</h3>
 <p>事件的冒泡指的是事件向上传导，当后代元素上的事件被触发时，将会导致其祖先元素上的同类事件也会触发。</p>
 <p>事件的冒泡大部分情况下都是有益的，如果需要取消冒泡，则需要使用事件对象来取消，<strong>可以将事件对象的 cancelBubble 设置为 true，即可取消冒泡</strong></p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#a6e22e">元素</span>.<span style="color:#a6e22e">事件</span> <span style="color:#f92672">=</span> <span style="color:#66d9ef">function</span> (<span style="color:#a6e22e">event</span>) {
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#a6e22e">元素</span>.<span style="color:#a6e22e">事件</span> <span style="color:#f92672">=</span> <span style="color:#66d9ef">function</span> (<span style="color:#a6e22e">event</span>) {
 </span></span><span style="display:flex;"><span>  <span style="color:#a6e22e">event</span> <span style="color:#f92672">=</span> <span style="color:#a6e22e">event</span> <span style="color:#f92672">||</span> window.<span style="color:#a6e22e">event</span>;
 </span></span><span style="display:flex;"><span>  <span style="color:#a6e22e">event</span>.<span style="color:#a6e22e">cancelBubble</span> <span style="color:#f92672">=</span> <span style="color:#66d9ef">true</span>;
 </span></span><span style="display:flex;"><span>};
@@ -1761,18 +1655,18 @@ while 语句在执行时，会先对条件表达式进行求值判断，
 </ol>
 <p>这个方法也可以同时为一个事件绑定多个处理函数，不同的是它是后绑定先执行，执行顺序和 addEventListener()相反。</p>
 <h4 id="实现兼容性">实现兼容性</h4>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#66d9ef">function</span> <span style="color:#a6e22e">bind</span>(<span style="color:#a6e22e">obj</span> , <span style="color:#a6e22e">eventStr</span> , <span style="color:#a6e22e">callback</span>){
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#66d9ef">function</span> <span style="color:#a6e22e">bind</span>(<span style="color:#a6e22e">obj</span> , <span style="color:#a6e22e">eventStr</span> , <span style="color:#a6e22e">callback</span>){
 </span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">if</span>(<span style="color:#a6e22e">obj</span>.<span style="color:#a6e22e">addEventListener</span>){
 </span></span><span style="display:flex;"><span>        <span style="color:#75715e">//大部分浏览器兼容的方式
-</span></span></span><span style="display:flex;"><span><span style="color:#75715e"></span>        <span style="color:#a6e22e">obj</span>.<span style="color:#a6e22e">addEventListener</span>(<span style="color:#a6e22e">eventStr</span> , <span style="color:#66d9ef">function</span>(){
+</span></span></span><span style="display:flex;"><span>        <span style="color:#a6e22e">obj</span>.<span style="color:#a6e22e">addEventListener</span>(<span style="color:#a6e22e">eventStr</span> , <span style="color:#66d9ef">function</span>(){
 </span></span><span style="display:flex;"><span>            <span style="color:#75715e">//在匿名函数中调用回调函数
-</span></span></span><span style="display:flex;"><span><span style="color:#75715e"></span>            <span style="color:#a6e22e">callback</span>.<span style="color:#a6e22e">call</span>(<span style="color:#a6e22e">obj</span>);
+</span></span></span><span style="display:flex;"><span>            <span style="color:#a6e22e">callback</span>.<span style="color:#a6e22e">call</span>(<span style="color:#a6e22e">obj</span>);
 </span></span><span style="display:flex;"><span>        }), <span style="color:#66d9ef">false</span>);
 </span></span><span style="display:flex;"><span>    }<span style="color:#66d9ef">else</span>{
 </span></span><span style="display:flex;"><span>        <span style="color:#75715e">//IE8及以下
-</span></span></span><span style="display:flex;"><span><span style="color:#75715e"></span>        <span style="color:#a6e22e">obj</span>.<span style="color:#a6e22e">attachEvent</span>(<span style="color:#e6db74">&#34;on&#34;</span><span style="color:#f92672">+</span><span style="color:#a6e22e">eventStr</span> , <span style="color:#66d9ef">function</span>(){
+</span></span></span><span style="display:flex;"><span>        <span style="color:#a6e22e">obj</span>.<span style="color:#a6e22e">attachEvent</span>(<span style="color:#e6db74">&#34;on&#34;</span><span style="color:#f92672">+</span><span style="color:#a6e22e">eventStr</span> , <span style="color:#66d9ef">function</span>(){
 </span></span><span style="display:flex;"><span>            <span style="color:#75715e">//在匿名函数中调用回调函数
-</span></span></span><span style="display:flex;"><span><span style="color:#75715e"></span>            <span style="color:#a6e22e">callback</span>.<span style="color:#a6e22e">call</span>(<span style="color:#a6e22e">obj</span>);
+</span></span></span><span style="display:flex;"><span>            <span style="color:#a6e22e">callback</span>.<span style="color:#a6e22e">call</span>(<span style="color:#a6e22e">obj</span>);
 </span></span><span style="display:flex;"><span>        });
 </span></span><span style="display:flex;"><span>    }
 </span></span><span style="display:flex;"><span>}
@@ -1797,11 +1691,11 @@ while 语句在执行时，会先对条件表达式进行求值判断，
 <h3 id="常用事件">常用事件</h3>
 <h4 id="鼠标事件">鼠标事件</h4>
 <p>拖拽事件</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#66d9ef">function</span> <span style="color:#a6e22e">drag</span>(<span style="color:#a6e22e">obj</span>) {
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#66d9ef">function</span> <span style="color:#a6e22e">drag</span>(<span style="color:#a6e22e">obj</span>) {
 </span></span><span style="display:flex;"><span>  <span style="color:#75715e">//当鼠标在被拖拽元素上按下时，开始拖拽onmousedown
-</span></span></span><span style="display:flex;"><span><span style="color:#75715e"></span>  <span style="color:#a6e22e">obj</span>.<span style="color:#a6e22e">onmousedown</span> <span style="color:#f92672">=</span> <span style="color:#66d9ef">function</span> (<span style="color:#a6e22e">event</span>) {
+</span></span></span><span style="display:flex;"><span>  <span style="color:#a6e22e">obj</span>.<span style="color:#a6e22e">onmousedown</span> <span style="color:#f92672">=</span> <span style="color:#66d9ef">function</span> (<span style="color:#a6e22e">event</span>) {
 </span></span><span style="display:flex;"><span>    <span style="color:#75715e">//设置obj捕获所有鼠标按下的事件
-</span></span></span><span style="display:flex;"><span><span style="color:#75715e"></span>
+</span></span></span><span style="display:flex;"><span>
 </span></span><span style="display:flex;"><span>    <span style="color:#75715e">/*
 </span></span></span><span style="display:flex;"><span><span style="color:#75715e">     * setCapture()
 </span></span></span><span style="display:flex;"><span><span style="color:#75715e">     * - 只有IE支持，但是在火狐中调用时不会报错，
@@ -1812,31 +1706,31 @@ while 语句在执行时，会先对条件表达式进行求值判断，
 </span></span><span style="display:flex;"><span>    <span style="color:#a6e22e">event</span> <span style="color:#f92672">=</span> <span style="color:#a6e22e">event</span> <span style="color:#f92672">||</span> window.<span style="color:#a6e22e">event</span>;
 </span></span><span style="display:flex;"><span>
 </span></span><span style="display:flex;"><span>    <span style="color:#75715e">//obj的定位父元素相对于可视窗口左上角的水平偏移量 鼠标.clentX - 元素.offsetLeft
-</span></span></span><span style="display:flex;"><span><span style="color:#75715e"></span>    <span style="color:#75715e">//obj的定位父元素相对于可视窗口左上角的垂直偏移量 鼠标.clentY - 元素.offsetTop
-</span></span></span><span style="display:flex;"><span><span style="color:#75715e"></span>    <span style="color:#66d9ef">var</span> <span style="color:#a6e22e">ol</span> <span style="color:#f92672">=</span> <span style="color:#a6e22e">event</span>.<span style="color:#a6e22e">clientX</span> <span style="color:#f92672">-</span> <span style="color:#a6e22e">obj</span>.<span style="color:#a6e22e">offsetLeft</span>;
+</span></span></span><span style="display:flex;"><span>    <span style="color:#75715e">//obj的定位父元素相对于可视窗口左上角的垂直偏移量 鼠标.clentY - 元素.offsetTop
+</span></span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">var</span> <span style="color:#a6e22e">ol</span> <span style="color:#f92672">=</span> <span style="color:#a6e22e">event</span>.<span style="color:#a6e22e">clientX</span> <span style="color:#f92672">-</span> <span style="color:#a6e22e">obj</span>.<span style="color:#a6e22e">offsetLeft</span>;
 </span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">var</span> <span style="color:#a6e22e">ot</span> <span style="color:#f92672">=</span> <span style="color:#a6e22e">event</span>.<span style="color:#a6e22e">clientY</span> <span style="color:#f92672">-</span> <span style="color:#a6e22e">obj</span>.<span style="color:#a6e22e">offsetTop</span>;
 </span></span><span style="display:flex;"><span>
 </span></span><span style="display:flex;"><span>    <span style="color:#75715e">//为document绑定一个onmousemove事件
-</span></span></span><span style="display:flex;"><span><span style="color:#75715e"></span>    document.<span style="color:#a6e22e">onmousemove</span> <span style="color:#f92672">=</span> <span style="color:#66d9ef">function</span> (<span style="color:#a6e22e">event</span>) {
+</span></span></span><span style="display:flex;"><span>    document.<span style="color:#a6e22e">onmousemove</span> <span style="color:#f92672">=</span> <span style="color:#66d9ef">function</span> (<span style="color:#a6e22e">event</span>) {
 </span></span><span style="display:flex;"><span>      <span style="color:#a6e22e">event</span> <span style="color:#f92672">=</span> <span style="color:#a6e22e">event</span> <span style="color:#f92672">||</span> window.<span style="color:#a6e22e">event</span>;
 </span></span><span style="display:flex;"><span>      <span style="color:#75715e">//当鼠标移动时被拖拽元素跟随鼠标移动 onmousemove
-</span></span></span><span style="display:flex;"><span><span style="color:#75715e"></span>      <span style="color:#75715e">//获取鼠标的坐标
-</span></span></span><span style="display:flex;"><span><span style="color:#75715e"></span>      <span style="color:#66d9ef">var</span> <span style="color:#a6e22e">left</span> <span style="color:#f92672">=</span> <span style="color:#a6e22e">event</span>.<span style="color:#a6e22e">clientX</span> <span style="color:#f92672">-</span> <span style="color:#a6e22e">ol</span>;
+</span></span></span><span style="display:flex;"><span>      <span style="color:#75715e">//获取鼠标的坐标
+</span></span></span><span style="display:flex;"><span>      <span style="color:#66d9ef">var</span> <span style="color:#a6e22e">left</span> <span style="color:#f92672">=</span> <span style="color:#a6e22e">event</span>.<span style="color:#a6e22e">clientX</span> <span style="color:#f92672">-</span> <span style="color:#a6e22e">ol</span>;
 </span></span><span style="display:flex;"><span>      <span style="color:#66d9ef">var</span> <span style="color:#a6e22e">top</span> <span style="color:#f92672">=</span> <span style="color:#a6e22e">event</span>.<span style="color:#a6e22e">clientY</span> <span style="color:#f92672">-</span> <span style="color:#a6e22e">ot</span>;
 </span></span><span style="display:flex;"><span>      <span style="color:#75715e">//修改obj的位置
-</span></span></span><span style="display:flex;"><span><span style="color:#75715e"></span>      <span style="color:#a6e22e">obj</span>.<span style="color:#a6e22e">style</span>.<span style="color:#a6e22e">left</span> <span style="color:#f92672">=</span> <span style="color:#a6e22e">left</span> <span style="color:#f92672">+</span> <span style="color:#e6db74">&#39;px&#39;</span>;
+</span></span></span><span style="display:flex;"><span>      <span style="color:#a6e22e">obj</span>.<span style="color:#a6e22e">style</span>.<span style="color:#a6e22e">left</span> <span style="color:#f92672">=</span> <span style="color:#a6e22e">left</span> <span style="color:#f92672">+</span> <span style="color:#e6db74">&#39;px&#39;</span>;
 </span></span><span style="display:flex;"><span>      <span style="color:#a6e22e">obj</span>.<span style="color:#a6e22e">style</span>.<span style="color:#a6e22e">top</span> <span style="color:#f92672">=</span> <span style="color:#a6e22e">top</span> <span style="color:#f92672">+</span> <span style="color:#e6db74">&#39;px&#39;</span>;
 </span></span><span style="display:flex;"><span>    };
 </span></span><span style="display:flex;"><span>
 </span></span><span style="display:flex;"><span>    <span style="color:#75715e">//为document绑定一个鼠标松开事件
-</span></span></span><span style="display:flex;"><span><span style="color:#75715e"></span>    document.<span style="color:#a6e22e">onmouseup</span> <span style="color:#f92672">=</span> <span style="color:#66d9ef">function</span> () {
+</span></span></span><span style="display:flex;"><span>    document.<span style="color:#a6e22e">onmouseup</span> <span style="color:#f92672">=</span> <span style="color:#66d9ef">function</span> () {
 </span></span><span style="display:flex;"><span>      <span style="color:#75715e">//当鼠标松开时，被拖拽元素固定在当前位置 onmouseup
-</span></span></span><span style="display:flex;"><span><span style="color:#75715e"></span>      <span style="color:#75715e">//取消document的onmousemove事件
-</span></span></span><span style="display:flex;"><span><span style="color:#75715e"></span>      document.<span style="color:#a6e22e">onmousemove</span> <span style="color:#f92672">=</span> <span style="color:#66d9ef">null</span>;
+</span></span></span><span style="display:flex;"><span>      <span style="color:#75715e">//取消document的onmousemove事件
+</span></span></span><span style="display:flex;"><span>      document.<span style="color:#a6e22e">onmousemove</span> <span style="color:#f92672">=</span> <span style="color:#66d9ef">null</span>;
 </span></span><span style="display:flex;"><span>      <span style="color:#75715e">//取消document的onmouseup事件
-</span></span></span><span style="display:flex;"><span><span style="color:#75715e"></span>      document.<span style="color:#a6e22e">onmouseup</span> <span style="color:#f92672">=</span> <span style="color:#66d9ef">null</span>;
+</span></span></span><span style="display:flex;"><span>      document.<span style="color:#a6e22e">onmouseup</span> <span style="color:#f92672">=</span> <span style="color:#66d9ef">null</span>;
 </span></span><span style="display:flex;"><span>      <span style="color:#75715e">//当鼠标松开时，取消对事件的捕获
-</span></span></span><span style="display:flex;"><span><span style="color:#75715e"></span>      <span style="color:#a6e22e">obj</span>.<span style="color:#a6e22e">releaseCapture</span> <span style="color:#f92672">&amp;&amp;</span> <span style="color:#a6e22e">obj</span>.<span style="color:#a6e22e">releaseCapture</span>();
+</span></span></span><span style="display:flex;"><span>      <span style="color:#a6e22e">obj</span>.<span style="color:#a6e22e">releaseCapture</span> <span style="color:#f92672">&amp;&amp;</span> <span style="color:#a6e22e">obj</span>.<span style="color:#a6e22e">releaseCapture</span>();
 </span></span><span style="display:flex;"><span>    };
 </span></span><span style="display:flex;"><span>    <span style="color:#75715e">/*
 </span></span></span><span style="display:flex;"><span><span style="color:#75715e">     * 当我们拖拽一个网页中的内容时，浏览器会默认去搜索引擎中搜索内容，
@@ -1851,11 +1745,11 @@ while 语句在执行时，会先对条件表达式进行求值判断，
 </span></span><span style="display:flex;"><span>}
 </span></span></code></pre></div><p>滚轮事件</p>
 <p>onwheel 都支持</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#75715e">//获取id为box1的div
-</span></span></span><span style="display:flex;"><span><span style="color:#75715e"></span><span style="color:#66d9ef">var</span> <span style="color:#a6e22e">box1</span> <span style="color:#f92672">=</span> document.<span style="color:#a6e22e">getElementById</span>(<span style="color:#e6db74">&#39;box1&#39;</span>);
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#75715e">//获取id为box1的div
+</span></span></span><span style="display:flex;"><span><span style="color:#66d9ef">var</span> <span style="color:#a6e22e">box1</span> <span style="color:#f92672">=</span> document.<span style="color:#a6e22e">getElementById</span>(<span style="color:#e6db74">&#39;box1&#39;</span>);
 </span></span><span style="display:flex;"><span>
 </span></span><span style="display:flex;"><span><span style="color:#75715e">//为box1绑定一个鼠标滚轮滚动的事件
-</span></span></span><span style="display:flex;"><span><span style="color:#75715e"></span><span style="color:#75715e">/*
+</span></span></span><span style="display:flex;"><span><span style="color:#75715e">/*
 </span></span></span><span style="display:flex;"><span><span style="color:#75715e"> * onmousewheel鼠标滚轮滚动的事件，会在滚轮滚动时触发，
 </span></span></span><span style="display:flex;"><span><span style="color:#75715e"> *     但是火狐不支持该属性
 </span></span></span><span style="display:flex;"><span><span style="color:#75715e"> *
@@ -1867,27 +1761,27 @@ while 语句在执行时，会先对条件表达式进行求值判断，
 </span></span><span style="display:flex;"><span>  <span style="color:#a6e22e">event</span> <span style="color:#f92672">=</span> <span style="color:#a6e22e">event</span> <span style="color:#f92672">||</span> window.<span style="color:#a6e22e">event</span>;
 </span></span><span style="display:flex;"><span>
 </span></span><span style="display:flex;"><span>  <span style="color:#75715e">//event.wheelDelta 可以获取鼠标滚轮滚动的方向
-</span></span></span><span style="display:flex;"><span><span style="color:#75715e"></span>  <span style="color:#75715e">//向上滚 120   向下滚 -120
-</span></span></span><span style="display:flex;"><span><span style="color:#75715e"></span>  <span style="color:#75715e">//wheelDelta这个值我们不看大小，只看正负
-</span></span></span><span style="display:flex;"><span><span style="color:#75715e"></span>
+</span></span></span><span style="display:flex;"><span>  <span style="color:#75715e">//向上滚 120   向下滚 -120
+</span></span></span><span style="display:flex;"><span>  <span style="color:#75715e">//wheelDelta这个值我们不看大小，只看正负
+</span></span></span><span style="display:flex;"><span>
 </span></span><span style="display:flex;"><span>  <span style="color:#75715e">//alert(event.wheelDelta);
-</span></span></span><span style="display:flex;"><span><span style="color:#75715e"></span>
+</span></span></span><span style="display:flex;"><span>
 </span></span><span style="display:flex;"><span>  <span style="color:#75715e">//wheelDelta这个属性火狐中不支持
-</span></span></span><span style="display:flex;"><span><span style="color:#75715e"></span>  <span style="color:#75715e">//在火狐中使用event.detail来获取滚动的方向
-</span></span></span><span style="display:flex;"><span><span style="color:#75715e"></span>  <span style="color:#75715e">//向上滚 -3  向下滚 3
-</span></span></span><span style="display:flex;"><span><span style="color:#75715e"></span>  <span style="color:#75715e">//alert(event.detail);
-</span></span></span><span style="display:flex;"><span><span style="color:#75715e"></span>
+</span></span></span><span style="display:flex;"><span>  <span style="color:#75715e">//在火狐中使用event.detail来获取滚动的方向
+</span></span></span><span style="display:flex;"><span>  <span style="color:#75715e">//向上滚 -3  向下滚 3
+</span></span></span><span style="display:flex;"><span>  <span style="color:#75715e">//alert(event.detail);
+</span></span></span><span style="display:flex;"><span>
 </span></span><span style="display:flex;"><span>  <span style="color:#75715e">/*
 </span></span></span><span style="display:flex;"><span><span style="color:#75715e">   * 当鼠标滚轮向下滚动时，box1变长
 </span></span></span><span style="display:flex;"><span><span style="color:#75715e">   *     当滚轮向上滚动时，box1变短
 </span></span></span><span style="display:flex;"><span><span style="color:#75715e">   */</span>
 </span></span><span style="display:flex;"><span>  <span style="color:#75715e">//判断鼠标滚轮滚动的方向
-</span></span></span><span style="display:flex;"><span><span style="color:#75715e"></span>  <span style="color:#66d9ef">if</span> (<span style="color:#a6e22e">event</span>.<span style="color:#a6e22e">wheelDelta</span> <span style="color:#f92672">&gt;</span> <span style="color:#ae81ff">0</span> <span style="color:#f92672">||</span> <span style="color:#a6e22e">event</span>.<span style="color:#a6e22e">detail</span> <span style="color:#f92672">&lt;</span> <span style="color:#ae81ff">0</span>) {
+</span></span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">if</span> (<span style="color:#a6e22e">event</span>.<span style="color:#a6e22e">wheelDelta</span> <span style="color:#f92672">&gt;</span> <span style="color:#ae81ff">0</span> <span style="color:#f92672">||</span> <span style="color:#a6e22e">event</span>.<span style="color:#a6e22e">detail</span> <span style="color:#f92672">&lt;</span> <span style="color:#ae81ff">0</span>) {
 </span></span><span style="display:flex;"><span>    <span style="color:#75715e">//向上滚，box1变短
-</span></span></span><span style="display:flex;"><span><span style="color:#75715e"></span>    <span style="color:#a6e22e">box1</span>.<span style="color:#a6e22e">style</span>.<span style="color:#a6e22e">height</span> <span style="color:#f92672">=</span> <span style="color:#a6e22e">box1</span>.<span style="color:#a6e22e">clientHeight</span> <span style="color:#f92672">-</span> <span style="color:#ae81ff">10</span> <span style="color:#f92672">+</span> <span style="color:#e6db74">&#39;px&#39;</span>;
+</span></span></span><span style="display:flex;"><span>    <span style="color:#a6e22e">box1</span>.<span style="color:#a6e22e">style</span>.<span style="color:#a6e22e">height</span> <span style="color:#f92672">=</span> <span style="color:#a6e22e">box1</span>.<span style="color:#a6e22e">clientHeight</span> <span style="color:#f92672">-</span> <span style="color:#ae81ff">10</span> <span style="color:#f92672">+</span> <span style="color:#e6db74">&#39;px&#39;</span>;
 </span></span><span style="display:flex;"><span>  } <span style="color:#66d9ef">else</span> {
 </span></span><span style="display:flex;"><span>    <span style="color:#75715e">//向下滚，box1变长
-</span></span></span><span style="display:flex;"><span><span style="color:#75715e"></span>    <span style="color:#a6e22e">box1</span>.<span style="color:#a6e22e">style</span>.<span style="color:#a6e22e">height</span> <span style="color:#f92672">=</span> <span style="color:#a6e22e">box1</span>.<span style="color:#a6e22e">clientHeight</span> <span style="color:#f92672">+</span> <span style="color:#ae81ff">10</span> <span style="color:#f92672">+</span> <span style="color:#e6db74">&#39;px&#39;</span>;
+</span></span></span><span style="display:flex;"><span>    <span style="color:#a6e22e">box1</span>.<span style="color:#a6e22e">style</span>.<span style="color:#a6e22e">height</span> <span style="color:#f92672">=</span> <span style="color:#a6e22e">box1</span>.<span style="color:#a6e22e">clientHeight</span> <span style="color:#f92672">+</span> <span style="color:#ae81ff">10</span> <span style="color:#f92672">+</span> <span style="color:#e6db74">&#39;px&#39;</span>;
 </span></span><span style="display:flex;"><span>  }
 </span></span><span style="display:flex;"><span>
 </span></span><span style="display:flex;"><span>  <span style="color:#75715e">/*
@@ -1905,12 +1799,12 @@ while 语句在执行时，会先对条件表达式进行求值判断，
 </span></span><span style="display:flex;"><span>};
 </span></span><span style="display:flex;"><span>
 </span></span><span style="display:flex;"><span><span style="color:#75715e">//为火狐绑定滚轮事件
-</span></span></span><span style="display:flex;"><span><span style="color:#75715e"></span><span style="color:#a6e22e">bind</span>(<span style="color:#a6e22e">box1</span>, <span style="color:#e6db74">&#39;DOMMouseScroll&#39;</span>, <span style="color:#a6e22e">box1</span>.<span style="color:#a6e22e">onmousewheel</span>);
+</span></span></span><span style="display:flex;"><span><span style="color:#a6e22e">bind</span>(<span style="color:#a6e22e">box1</span>, <span style="color:#e6db74">&#39;DOMMouseScroll&#39;</span>, <span style="color:#a6e22e">box1</span>.<span style="color:#a6e22e">onmousewheel</span>);
 </span></span><span style="display:flex;"><span>
 </span></span><span style="display:flex;"><span><span style="color:#66d9ef">function</span> <span style="color:#a6e22e">bind</span>(<span style="color:#a6e22e">obj</span>, <span style="color:#a6e22e">eventStr</span>, <span style="color:#a6e22e">callback</span>) {
 </span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">if</span> (<span style="color:#a6e22e">obj</span>.<span style="color:#a6e22e">addEventListener</span>) {
 </span></span><span style="display:flex;"><span>    <span style="color:#75715e">//大部分浏览器兼容的方式
-</span></span></span><span style="display:flex;"><span><span style="color:#75715e"></span>    <span style="color:#a6e22e">obj</span>.<span style="color:#a6e22e">addEventListener</span>(
+</span></span></span><span style="display:flex;"><span>    <span style="color:#a6e22e">obj</span>.<span style="color:#a6e22e">addEventListener</span>(
 </span></span><span style="display:flex;"><span>      <span style="color:#a6e22e">eventStr</span>,
 </span></span><span style="display:flex;"><span>      <span style="color:#66d9ef">function</span> () {
 </span></span><span style="display:flex;"><span>        <span style="color:#a6e22e">callback</span>.<span style="color:#a6e22e">call</span>(<span style="color:#a6e22e">obj</span>);
@@ -1919,7 +1813,7 @@ while 语句在执行时，会先对条件表达式进行求值判断，
 </span></span><span style="display:flex;"><span>    );
 </span></span><span style="display:flex;"><span>  } <span style="color:#66d9ef">else</span> {
 </span></span><span style="display:flex;"><span>    <span style="color:#75715e">//IE8及以下
-</span></span></span><span style="display:flex;"><span><span style="color:#75715e"></span>    <span style="color:#a6e22e">obj</span>.<span style="color:#a6e22e">attachEvent</span>(<span style="color:#e6db74">&#39;on&#39;</span> <span style="color:#f92672">+</span> <span style="color:#a6e22e">eventStr</span>, <span style="color:#66d9ef">function</span> () {
+</span></span></span><span style="display:flex;"><span>    <span style="color:#a6e22e">obj</span>.<span style="color:#a6e22e">attachEvent</span>(<span style="color:#e6db74">&#39;on&#39;</span> <span style="color:#f92672">+</span> <span style="color:#a6e22e">eventStr</span>, <span style="color:#66d9ef">function</span> () {
 </span></span><span style="display:flex;"><span>      <span style="color:#a6e22e">callback</span>.<span style="color:#a6e22e">call</span>(<span style="color:#a6e22e">obj</span>);
 </span></span><span style="display:flex;"><span>    });
 </span></span><span style="display:flex;"><span>  }
@@ -1934,14 +1828,14 @@ while 语句在执行时，会先对条件表达式进行求值判断，
 <p>可以通过 keyCode 来获取按键的编码，通过它可以判断哪个按键被按下，除了 keyCode，事件对象中还提供了几个属性：</p>
 <p>altKey、ctrlKey、shiftKey</p>
 <p>这个三个用来判断 alt ctrl 和 shift 是否被按下，如果按下则返回 true，否则返回 false。</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#a6e22e">input</span>.<span style="color:#a6e22e">onkeydown</span> <span style="color:#f92672">=</span> <span style="color:#66d9ef">function</span> (<span style="color:#a6e22e">event</span>) {
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#a6e22e">input</span>.<span style="color:#a6e22e">onkeydown</span> <span style="color:#f92672">=</span> <span style="color:#66d9ef">function</span> (<span style="color:#a6e22e">event</span>) {
 </span></span><span style="display:flex;"><span>  <span style="color:#a6e22e">event</span> <span style="color:#f92672">=</span> <span style="color:#a6e22e">event</span> <span style="color:#f92672">||</span> window.<span style="color:#a6e22e">event</span>;
 </span></span><span style="display:flex;"><span>  <span style="color:#75715e">//数字 48 - 57
-</span></span></span><span style="display:flex;"><span><span style="color:#75715e"></span>  <span style="color:#75715e">//使文本框中不能输入数字
-</span></span></span><span style="display:flex;"><span><span style="color:#75715e"></span>  <span style="color:#66d9ef">if</span> (<span style="color:#a6e22e">event</span>.<span style="color:#a6e22e">keyCode</span> <span style="color:#f92672">&gt;=</span> <span style="color:#ae81ff">48</span> <span style="color:#f92672">&amp;&amp;</span> <span style="color:#a6e22e">event</span>.<span style="color:#a6e22e">keyCode</span> <span style="color:#f92672">&lt;=</span> <span style="color:#ae81ff">57</span>) {
+</span></span></span><span style="display:flex;"><span>  <span style="color:#75715e">//使文本框中不能输入数字
+</span></span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">if</span> (<span style="color:#a6e22e">event</span>.<span style="color:#a6e22e">keyCode</span> <span style="color:#f92672">&gt;=</span> <span style="color:#ae81ff">48</span> <span style="color:#f92672">&amp;&amp;</span> <span style="color:#a6e22e">event</span>.<span style="color:#a6e22e">keyCode</span> <span style="color:#f92672">&lt;=</span> <span style="color:#ae81ff">57</span>) {
 </span></span><span style="display:flex;"><span>    <span style="color:#75715e">//在文本框中输入内容，属于onkeydown的默认行为
-</span></span></span><span style="display:flex;"><span><span style="color:#75715e"></span>    <span style="color:#75715e">//如果在onkeydown中取消了默认行为，则输入的内容，不会出现在文本框中
-</span></span></span><span style="display:flex;"><span><span style="color:#75715e"></span>    <span style="color:#66d9ef">return</span> <span style="color:#66d9ef">false</span>;
+</span></span></span><span style="display:flex;"><span>    <span style="color:#75715e">//如果在onkeydown中取消了默认行为，则输入的内容，不会出现在文本框中
+</span></span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">return</span> <span style="color:#66d9ef">false</span>;
 </span></span><span style="display:flex;"><span>  }
 </span></span><span style="display:flex;"><span>};
 </span></span></code></pre></div><h2 id="bom">BOM</h2>
@@ -1963,7 +1857,7 @@ BOM 对象。这些 BOM 对象在浏览器中都是作为 window 对象的属性
 <p>代表的当前浏览器的信息，通过该对象可以来识别不同的浏览器，由于历史原因，Navigator 对象中的大部分属性都已经不能帮助我们识别浏览器了， 一般我们只会使用 userAgent 来判断浏览器的信息。</p>
 <p>userAgent 是一个字符串，这个字符串中包含有用来描述浏览器信息的内容，不同的浏览器会有不同的 userAgent。</p>
 <p>在 IE11 中已经将微软和 IE 相关的标识都已经去除了，所以我们基本已经不能通过 UserAgent 来识别一个浏览器是否是 IE 了。</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#a6e22e">alert</span>(<span style="color:#a6e22e">navigator</span>.<span style="color:#a6e22e">appName</span>);
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#a6e22e">alert</span>(<span style="color:#a6e22e">navigator</span>.<span style="color:#a6e22e">appName</span>);
 </span></span><span style="display:flex;"><span><span style="color:#66d9ef">var</span> <span style="color:#a6e22e">ua</span> <span style="color:#f92672">=</span> <span style="color:#a6e22e">navigator</span>.<span style="color:#a6e22e">userAgent</span>;
 </span></span><span style="display:flex;"><span><span style="color:#a6e22e">console</span>.<span style="color:#a6e22e">log</span>(<span style="color:#a6e22e">ua</span>);
 </span></span></code></pre></div><h3 id="history">History</h3>
@@ -2009,12 +1903,12 @@ BOM 对象。这些 BOM 对象在浏览器中都是作为 window 对象的属性
 <p>返回值：返回一个 Number 类型的数据，这个数字用来作为定时器的唯一标识</p>
 <p>clearInterval()可以用来关闭一个定时器</p>
 <p>方法中需要一个定时器的标识作为参数，这样将关闭标识对应的定时器</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#66d9ef">var</span> <span style="color:#a6e22e">num</span> <span style="color:#f92672">=</span> <span style="color:#ae81ff">1</span>;
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#66d9ef">var</span> <span style="color:#a6e22e">num</span> <span style="color:#f92672">=</span> <span style="color:#ae81ff">1</span>;
 </span></span><span style="display:flex;"><span><span style="color:#66d9ef">var</span> <span style="color:#a6e22e">timer</span> <span style="color:#f92672">=</span> <span style="color:#a6e22e">setInterval</span>(<span style="color:#66d9ef">function</span> () {
 </span></span><span style="display:flex;"><span>  <span style="color:#a6e22e">count</span>.<span style="color:#a6e22e">innerHTML</span> <span style="color:#f92672">=</span> <span style="color:#a6e22e">num</span><span style="color:#f92672">++</span>;
 </span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">if</span> (<span style="color:#a6e22e">num</span> <span style="color:#f92672">==</span> <span style="color:#ae81ff">11</span>) {
 </span></span><span style="display:flex;"><span>    <span style="color:#75715e">//关闭定时器
-</span></span></span><span style="display:flex;"><span><span style="color:#75715e"></span>    <span style="color:#a6e22e">clearInterval</span>(<span style="color:#a6e22e">timer</span>);
+</span></span></span><span style="display:flex;"><span>    <span style="color:#a6e22e">clearInterval</span>(<span style="color:#a6e22e">timer</span>);
 </span></span><span style="display:flex;"><span>  }
 </span></span><span style="display:flex;"><span>}, <span style="color:#ae81ff">1000</span>);
 </span></span><span style="display:flex;"><span><span style="color:#a6e22e">clearInterval</span>(<span style="color:#a6e22e">timer</span>);
@@ -2024,7 +1918,7 @@ BOM 对象。这些 BOM 对象在浏览器中都是作为 window 对象的属性
 <p>延时调用和定时调用实际上是可以互相代替的，在开发中可以根据自己需要去选择。</p>
 <p>clearTimeout()</p>
 <p>clearTimeout()来关闭一个延时调用。</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#66d9ef">var</span> <span style="color:#a6e22e">timer</span> <span style="color:#f92672">=</span> <span style="color:#a6e22e">setTimeout</span>(<span style="color:#66d9ef">function</span> () {
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#66d9ef">var</span> <span style="color:#a6e22e">timer</span> <span style="color:#f92672">=</span> <span style="color:#a6e22e">setTimeout</span>(<span style="color:#66d9ef">function</span> () {
 </span></span><span style="display:flex;"><span>  <span style="color:#a6e22e">console</span>.<span style="color:#a6e22e">log</span>(<span style="color:#a6e22e">num</span><span style="color:#f92672">++</span>);
 </span></span><span style="display:flex;"><span>}, <span style="color:#ae81ff">3000</span>);
 </span></span><span style="display:flex;"><span>
@@ -2032,9 +1926,9 @@ BOM 对象。这些 BOM 对象在浏览器中都是作为 window 对象的属性
 </span></span></code></pre></div><h2 id="修改元素的类更改样式">修改元素的类更改样式</h2>
 <p>通过 style 属性来修改元素的样式，每修改一个样式，浏览器就需要重新渲染一次页面。 这样的执行的性能是比较差的，而且这种形式当我们要修改多个样式时，也不太方便 我希望一行代码，可以同时修改多个样式。</p>
 <p>我们可以通过修改元素的 class 属性来间接的修改样式.这样一来，我们只需要修改一次，即可同时修改多个样式，浏览器只需要重新渲染页面一次，性能比较好，并且这种方式，可以使表现和行为进一步的分离。</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#a6e22e">box</span>.<span style="color:#a6e22e">className</span> <span style="color:#f92672">+=</span> <span style="color:#e6db74">&#39; b2&#39;</span>; <span style="color:#75715e">//注意有空格，添加class属性
-</span></span></span></code></pre></div><div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#75715e">//定义一个函数，用来向一个元素中添加指定的class属性值
-</span></span></span><span style="display:flex;"><span><span style="color:#75715e"></span><span style="color:#75715e">/*
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#a6e22e">box</span>.<span style="color:#a6e22e">className</span> <span style="color:#f92672">+=</span> <span style="color:#e6db74">&#39; b2&#39;</span>; <span style="color:#75715e">//注意有空格，添加class属性
+</span></span></span></code></pre></div><div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#75715e">//定义一个函数，用来向一个元素中添加指定的class属性值
+</span></span></span><span style="display:flex;"><span><span style="color:#75715e">/*
 </span></span></span><span style="display:flex;"><span><span style="color:#75715e"> * 参数:
 </span></span></span><span style="display:flex;"><span><span style="color:#75715e"> *     obj 要添加class属性的元素
 </span></span></span><span style="display:flex;"><span><span style="color:#75715e"> *  cn 要添加的class值
@@ -2061,9 +1955,9 @@ BOM 对象。这些 BOM 对象在浏览器中都是作为 window 对象的属性
 </span></span></span><span style="display:flex;"><span><span style="color:#75715e"> */</span>
 </span></span><span style="display:flex;"><span><span style="color:#66d9ef">function</span> <span style="color:#a6e22e">removeClass</span>(<span style="color:#a6e22e">obj</span>, <span style="color:#a6e22e">cn</span>) {
 </span></span><span style="display:flex;"><span>  <span style="color:#75715e">//创建一个正则表达式
-</span></span></span><span style="display:flex;"><span><span style="color:#75715e"></span>  <span style="color:#66d9ef">var</span> <span style="color:#a6e22e">reg</span> <span style="color:#f92672">=</span> <span style="color:#66d9ef">new</span> RegExp(<span style="color:#e6db74">&#39;\\b&#39;</span> <span style="color:#f92672">+</span> <span style="color:#a6e22e">cn</span> <span style="color:#f92672">+</span> <span style="color:#e6db74">&#39;\\b&#39;</span>);
+</span></span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">var</span> <span style="color:#a6e22e">reg</span> <span style="color:#f92672">=</span> <span style="color:#66d9ef">new</span> RegExp(<span style="color:#e6db74">&#39;\\b&#39;</span> <span style="color:#f92672">+</span> <span style="color:#a6e22e">cn</span> <span style="color:#f92672">+</span> <span style="color:#e6db74">&#39;\\b&#39;</span>);
 </span></span><span style="display:flex;"><span>  <span style="color:#75715e">//删除class
-</span></span></span><span style="display:flex;"><span><span style="color:#75715e"></span>  <span style="color:#a6e22e">obj</span>.<span style="color:#a6e22e">className</span> <span style="color:#f92672">=</span> <span style="color:#a6e22e">obj</span>.<span style="color:#a6e22e">className</span>.<span style="color:#a6e22e">replace</span>(<span style="color:#a6e22e">reg</span>, <span style="color:#e6db74">&#39;&#39;</span>);
+</span></span></span><span style="display:flex;"><span>  <span style="color:#a6e22e">obj</span>.<span style="color:#a6e22e">className</span> <span style="color:#f92672">=</span> <span style="color:#a6e22e">obj</span>.<span style="color:#a6e22e">className</span>.<span style="color:#a6e22e">replace</span>(<span style="color:#a6e22e">reg</span>, <span style="color:#e6db74">&#39;&#39;</span>);
 </span></span><span style="display:flex;"><span>}
 </span></span><span style="display:flex;"><span>
 </span></span><span style="display:flex;"><span><span style="color:#75715e">/*
@@ -2073,12 +1967,12 @@ BOM 对象。这些 BOM 对象在浏览器中都是作为 window 对象的属性
 </span></span></span><span style="display:flex;"><span><span style="color:#75715e"> */</span>
 </span></span><span style="display:flex;"><span><span style="color:#66d9ef">function</span> <span style="color:#a6e22e">toggleClass</span>(<span style="color:#a6e22e">obj</span>, <span style="color:#a6e22e">cn</span>) {
 </span></span><span style="display:flex;"><span>  <span style="color:#75715e">//判断obj中是否含有cn
-</span></span></span><span style="display:flex;"><span><span style="color:#75715e"></span>  <span style="color:#66d9ef">if</span> (<span style="color:#a6e22e">hasClass</span>(<span style="color:#a6e22e">obj</span>, <span style="color:#a6e22e">cn</span>)) {
+</span></span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">if</span> (<span style="color:#a6e22e">hasClass</span>(<span style="color:#a6e22e">obj</span>, <span style="color:#a6e22e">cn</span>)) {
 </span></span><span style="display:flex;"><span>    <span style="color:#75715e">//有，则删除
-</span></span></span><span style="display:flex;"><span><span style="color:#75715e"></span>    <span style="color:#a6e22e">removeClass</span>(<span style="color:#a6e22e">obj</span>, <span style="color:#a6e22e">cn</span>);
+</span></span></span><span style="display:flex;"><span>    <span style="color:#a6e22e">removeClass</span>(<span style="color:#a6e22e">obj</span>, <span style="color:#a6e22e">cn</span>);
 </span></span><span style="display:flex;"><span>  } <span style="color:#66d9ef">else</span> {
 </span></span><span style="display:flex;"><span>    <span style="color:#75715e">//没有，则添加
-</span></span></span><span style="display:flex;"><span><span style="color:#75715e"></span>    <span style="color:#a6e22e">addClass</span>(<span style="color:#a6e22e">obj</span>, <span style="color:#a6e22e">cn</span>);
+</span></span></span><span style="display:flex;"><span>    <span style="color:#a6e22e">addClass</span>(<span style="color:#a6e22e">obj</span>, <span style="color:#a6e22e">cn</span>);
 </span></span><span style="display:flex;"><span>  }
 </span></span><span style="display:flex;"><span>}
 </span></span></code></pre></div><h2 id="json">JSON</h2>
@@ -2091,36 +1985,36 @@ BOM 对象。这些 BOM 对象在浏览器中都是作为 window 对象的属性
 <li>对象的键名必须放在双引号里面。</li>
 <li>数组或对象最后一个成员的后面，不能加逗号。</li>
 </ol>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-json" data-lang="json"><span style="display:flex;"><span>[
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-json" data-lang="json"><span style="display:flex;"><span>[
 </span></span><span style="display:flex;"><span>  { <span style="color:#f92672">&#34;name&#34;</span>: <span style="color:#e6db74">&#34;孙悟空&#34;</span>, <span style="color:#f92672">&#34;age&#34;</span>: <span style="color:#ae81ff">18</span>, <span style="color:#f92672">&#34;gender&#34;</span>: <span style="color:#e6db74">&#34;男&#34;</span> },
 </span></span><span style="display:flex;"><span>  { <span style="color:#f92672">&#34;name&#34;</span>: <span style="color:#e6db74">&#34;孙悟空&#34;</span>, <span style="color:#f92672">&#34;age&#34;</span>: <span style="color:#ae81ff">18</span>, <span style="color:#f92672">&#34;gender&#34;</span>: <span style="color:#e6db74">&#34;男&#34;</span> }
 </span></span><span style="display:flex;"><span>]
 </span></span></code></pre></div><h3 id="json-和-js-对象转换">JSON 和 JS 对象转换</h3>
 <p>JSON 转 JS 对象</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#66d9ef">var</span> <span style="color:#a6e22e">jsObj</span> <span style="color:#f92672">=</span> <span style="color:#a6e22e">JSON</span>.<span style="color:#a6e22e">parse</span>(<span style="color:#a6e22e">jsonStr</span>);
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#66d9ef">var</span> <span style="color:#a6e22e">jsObj</span> <span style="color:#f92672">=</span> <span style="color:#a6e22e">JSON</span>.<span style="color:#a6e22e">parse</span>(<span style="color:#a6e22e">jsonStr</span>);
 </span></span></code></pre></div><p>JS 对象转 JSON</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#66d9ef">var</span> <span style="color:#a6e22e">jsonStr</span> <span style="color:#f92672">=</span> <span style="color:#a6e22e">JSON</span>.<span style="color:#a6e22e">stringify</span>(<span style="color:#a6e22e">jsObj</span>);
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#66d9ef">var</span> <span style="color:#a6e22e">jsonStr</span> <span style="color:#f92672">=</span> <span style="color:#a6e22e">JSON</span>.<span style="color:#a6e22e">stringify</span>(<span style="color:#a6e22e">jsObj</span>);
 </span></span></code></pre></div><h2 id="other">other</h2>
 <h3 id="localstorage">localStorage</h3>
 <p>localStorage 用于长久保存整个网站的数据，保存的数据没有过期时间，直到手动去删除。</p>
 <p>localStorage 属性是只读的。</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#75715e">// 保存数据
-</span></span></span><span style="display:flex;"><span><span style="color:#75715e"></span><span style="color:#a6e22e">localStorage</span>.<span style="color:#a6e22e">setItem</span>(<span style="color:#e6db74">&#39;key&#39;</span>, <span style="color:#e6db74">&#39;value&#39;</span>);
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#75715e">// 保存数据
+</span></span></span><span style="display:flex;"><span><span style="color:#a6e22e">localStorage</span>.<span style="color:#a6e22e">setItem</span>(<span style="color:#e6db74">&#39;key&#39;</span>, <span style="color:#e6db74">&#39;value&#39;</span>);
 </span></span><span style="display:flex;"><span>
 </span></span><span style="display:flex;"><span><span style="color:#75715e">// 读取数据
-</span></span></span><span style="display:flex;"><span><span style="color:#75715e"></span><span style="color:#66d9ef">var</span> <span style="color:#a6e22e">lastname</span> <span style="color:#f92672">=</span> <span style="color:#a6e22e">localStorage</span>.<span style="color:#a6e22e">getItem</span>(<span style="color:#e6db74">&#39;key&#39;</span>);
+</span></span></span><span style="display:flex;"><span><span style="color:#66d9ef">var</span> <span style="color:#a6e22e">lastname</span> <span style="color:#f92672">=</span> <span style="color:#a6e22e">localStorage</span>.<span style="color:#a6e22e">getItem</span>(<span style="color:#e6db74">&#39;key&#39;</span>);
 </span></span><span style="display:flex;"><span>
 </span></span><span style="display:flex;"><span><span style="color:#75715e">// 删除数据
-</span></span></span><span style="display:flex;"><span><span style="color:#75715e"></span><span style="color:#a6e22e">localStorage</span>.<span style="color:#a6e22e">removeItem</span>(<span style="color:#e6db74">&#39;key&#39;</span>);
+</span></span></span><span style="display:flex;"><span><span style="color:#a6e22e">localStorage</span>.<span style="color:#a6e22e">removeItem</span>(<span style="color:#e6db74">&#39;key&#39;</span>);
 </span></span></code></pre></div><h3 id="eval">eval()</h3>
 <p>eval()
 这个函数可以用来执行一段字符串形式的 JS 代码，并将执行结果返回</p>
 <p>如果使用 eval()执行的字符串中含有{},它会将{}当成是代码块；如果不希望将其当成代码块解析，则需要在字符串前后各加上左右括号()。</p>
 <p>eval()这个函数的功能很强大，可以直接执行一个字符串中的 js 代码，但是在开发中尽量不要使用，首先它的执行性能比较差，然后它还具有安全隐患。</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#66d9ef">var</span> <span style="color:#a6e22e">str</span> <span style="color:#f92672">=</span> <span style="color:#e6db74">&#39;{&#34;name&#34;:&#34;孙悟空&#34;,&#34;age&#34;:18,&#34;gender&#34;:&#34;男&#34;}&#39;</span>;
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#66d9ef">var</span> <span style="color:#a6e22e">str</span> <span style="color:#f92672">=</span> <span style="color:#e6db74">&#39;{&#34;name&#34;:&#34;孙悟空&#34;,&#34;age&#34;:18,&#34;gender&#34;:&#34;男&#34;}&#39;</span>;
 </span></span><span style="display:flex;"><span><span style="color:#66d9ef">var</span> <span style="color:#a6e22e">obj</span> <span style="color:#f92672">=</span> eval(<span style="color:#e6db74">&#39;(&#39;</span> <span style="color:#f92672">+</span> <span style="color:#a6e22e">str</span> <span style="color:#f92672">+</span> <span style="color:#e6db74">&#39;)&#39;</span>);
 </span></span></code></pre></div><h3 id="编码">编码</h3>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-html" data-lang="html"><span style="display:flex;"><span><span style="color:#75715e">&lt;!DOCTYPE html&gt;</span>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-html" data-lang="html"><span style="display:flex;"><span><span style="color:#75715e">&lt;!DOCTYPE html&gt;</span>
 </span></span><span style="display:flex;"><span>&lt;<span style="color:#f92672">html</span>&gt;
 </span></span><span style="display:flex;"><span>  &lt;<span style="color:#f92672">head</span>&gt;
 </span></span><span style="display:flex;"><span>    &lt;<span style="color:#f92672">meta</span> <span style="color:#a6e22e">charset</span><span style="color:#f92672">=</span><span style="color:#e6db74">&#34;UTF-8&#34;</span> /&gt;
@@ -2143,78 +2037,36 @@ BOM 对象。这些 BOM 对象在浏览器中都是作为 window 对象的属性
 </span></span><span style="display:flex;"><span>&lt;/<span style="color:#f92672">html</span>&gt;
 </span></span></code></pre></div><h3 id="confirm">confirm()</h3>
 <p>用于弹出一个带有确认和取消按钮的提示框，需要一个字符串作为参数，该字符串将会作为提示文字显示出来，如果用户点击确认则会返回 true，如果点击取消则返回 false。</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#66d9ef">var</span> <span style="color:#a6e22e">flag</span> <span style="color:#f92672">=</span> <span style="color:#a6e22e">confirm</span>(<span style="color:#e6db74">&#39;确认删除&#39;</span> <span style="color:#f92672">+</span> <span style="color:#a6e22e">name</span> <span style="color:#f92672">+</span> <span style="color:#e6db74">&#39;吗?&#39;</span>);
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#66d9ef">var</span> <span style="color:#a6e22e">flag</span> <span style="color:#f92672">=</span> <span style="color:#a6e22e">confirm</span>(<span style="color:#e6db74">&#39;确认删除&#39;</span> <span style="color:#f92672">+</span> <span style="color:#a6e22e">name</span> <span style="color:#f92672">+</span> <span style="color:#e6db74">&#39;吗?&#39;</span>);
 </span></span></code></pre></div></section>
 
-  
-  
-  <footer class="mt-12 flex flex-wrap">
-     
-    <a
-      class="mb-1.5 mr-1.5 rounded-lg bg-black/[3%] px-5 py-1.5 no-underline dark:bg-white/[8%]"
+  <footer class="mt-12 flex flex-wrap"><a
+      class="mb-1.5 rounded-lg bg-black/[3%] px-5 py-1 no-underline hover:bg-black/[6%] ltr:mr-1.5 rtl:ml-1.5 dark:bg-white/[8%] dark:hover:bg-white/[12%]"
       href="/tags/javascript"
       >JavaScript</a
-    >
-    
-  </footer>
-  
-
-  
-  
-  
-  
-  <nav class="mt-24 flex rounded-lg bg-black/[3%] text-lg dark:bg-white/[8%]">
-    
-    <a
-      class="flex w-1/2 items-center rounded-l-md p-6 pr-3 font-semibold no-underline hover:bg-black/[2%] dark:hover:bg-white/[3%]"
-      href="/article/quickly-build-hexo-personal-blog-and-deploy-it-to-github/"
-      ><span class="mr-1.5">←</span><span>快速搭建 Hexo 个人博客并部署至 GitHub</span></a
-    >
-    
-    
-    <a
-      class="ml-auto flex w-1/2 items-center justify-end rounded-r-md p-6 pl-3 font-semibold no-underline hover:bg-black/[2%] dark:hover:bg-white/[3%]"
+    ></footer><nav
+    class="mt-24 flex overflow-hidden rounded-xl bg-black/[3%] text-lg leading-[1.2]! *:flex *:w-1/2 *:items-center *:p-5 *:font-medium *:no-underline dark:bg-white/[8%] [&>*:hover]:bg-black/[2%] dark:[&>*:hover]:bg-white/[3%]"
+  ><a class="ltr:pr-3 rtl:pl-3" href="/article/quickly-build-hexo-personal-blog-and-deploy-it-to-github/"
+      ><span class="ltr:mr-1.5 rtl:ml-1.5">←</span><span>快速搭建 Hexo 个人博客并部署至 GitHub</span></a
+    ><a
+      class="justify-end pl-3 ltr:ml-auto rtl:mr-auto"
       href="/article/floyd-minimum-ring/"
-      ><span>Floyd 最小环算法</span><span class="ml-1.5">→</span></a
-    >
-    
-  </nav>
-  
-  
-
-  
-  
-
-  
-  
-
-  
-
-
-  
-</article>
-
-
-    </main>
-
-    <footer
-  class="opaco mx-auto flex h-[4.5rem] max-w-3xl items-center px-8 text-[0.9em] opacity-60"
+      ><span>Floyd 最小环算法</span><span class="ltr:ml-1.5 rtl:mr-1.5">→</span></a
+    ></nav></article></main><footer
+  class="mx-auto flex h-[4.5rem] max-w-(--w) items-center px-8 text-xs tracking-wider uppercase opacity-60"
 >
-  <div class="mr-auto">
-    &copy; 2024
-    <a class="link" href="/">Tian Jiale&#39;s Blog</a>
-  </div>
+  <div class="mr-auto">&copy;2026
+    <a class="link" href="/">Tian Jiale&#39;s Blog</a></div>
   <a class="link mx-6" href="https://gohugo.io/" rel="noopener" target="_blank"
-    >Powered by Hugo️️</a
+    >powered by hugo️️</a
   >️
   <a
     class="link"
     href="https://github.com/nanxiaobei/hugo-paper"
     rel="noopener"
     target="_blank"
-    >✎ Paper</a
+    >hugo-paper</a
   >
 </footer>
-
-  </body>
+</body>
 </html>

@@ -1,19 +1,24 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>Vmware on Tian Jiale&#39;s Blog</title>
-    <link>/en/tags/vmware/</link>
-    <description>Recent content in Vmware on Tian Jiale&#39;s Blog</description>
-    <generator>Hugo</generator>
-    <language>en</language>
-    <lastBuildDate>Sun, 13 Feb 2022 20:19:13 +0000</lastBuildDate>
-    <atom:link href="/en/tags/vmware/index.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>VMware development virtual machine starts and shuts down with the system.</title>
-      <link>/en/article/vmware-development-virtual-machine-starts-and-shuts-down-with-the-system/</link>
-      <pubDate>Sun, 13 Feb 2022 20:19:13 +0000</pubDate>
-      <guid>/en/article/vmware-development-virtual-machine-starts-and-shuts-down-with-the-system/</guid>
-      <description>Reasons for Vmware Virtual Machine Development Windows development is sometimes so unsatisfactory, especially when the services developed need to run in Linux, and there are always some inexplicable problems if you develop in Windows, so it is necessary to develop in Linux. There are several options for using Linux development environment in Windows, such as WSL2, Hyper-V, VitualBox and Vmware. WSL2 is so tied to Windows that many configurations cannot</description>
-    </item>
-  </channel>
+	<channel>
+		<title>Vmware on Tian Jiale&#39;s Blog</title>
+		<link>/en/tags/vmware/</link>
+		<description>Recent content in Vmware on Tian Jiale&#39;s Blog</description>
+		<generator>Hugo</generator>
+		<language>en</language>
+		
+		
+		
+		
+			<lastBuildDate>Sun, 13 Feb 2022 20:19:13 +0000</lastBuildDate>
+		
+			<atom:link href="/en/tags/vmware/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>VMware development virtual machine starts and shuts down with the system.</title>
+				<link>/en/article/vmware-development-virtual-machine-starts-and-shuts-down-with-the-system/</link>
+				<pubDate>Sun, 13 Feb 2022 20:19:13 +0000</pubDate>
+				<guid>/en/article/vmware-development-virtual-machine-starts-and-shuts-down-with-the-system/</guid>
+				<description>&lt;h2 id=&#34;reasons-for-vmware-virtual-machine-development&#34;&gt;Reasons for Vmware Virtual Machine Development&lt;/h2&gt;&#xA;&lt;p&gt;Windows development is sometimes so unsatisfactory, especially when the services developed need to run in Linux, and there are always some inexplicable problems if you develop in Windows, so it is necessary to develop in Linux.&lt;/p&gt;&#xA;&lt;p&gt;There are several options for using Linux development environment in Windows, such as WSL2, Hyper-V, VitualBox and Vmware. WSL2 is so tied to Windows that many configurations cannot be done as you wish. Hyper-V is more flexible, but it takes a long time to start up and shut down, and its performance is not very good. The more prominent problem is that I still don&amp;rsquo;t know how the network topology is, which causes a lot of problems for practical use. VirtualBox has not been used, but because of its open source and free reasons may switch to this in the future. Vmware is the best independent, the configuration and storage of virtual machines are saved in the form of separate files, which is convenient for migration and backup, and its network configuration is more flexible, so it is the first choice for Linux development.&lt;/p&gt;</description>
+			</item>
+	</channel>
 </rss>

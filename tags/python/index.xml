@@ -1,26 +1,31 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>Python on Tian Jiale&#39;s Blog</title>
-    <link>/tags/python/</link>
-    <description>Recent content in Python on Tian Jiale&#39;s Blog</description>
-    <generator>Hugo</generator>
-    <language>zh-cn</language>
-    <lastBuildDate>Mon, 22 Feb 2021 18:57:38 +0000</lastBuildDate>
-    <atom:link href="/tags/python/index.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>使用 Hexo 之后原有博客怎么办？</title>
-      <link>/article/what-about-the-original-blog-after-using-hexo/</link>
-      <pubDate>Mon, 22 Feb 2021 18:57:38 +0000</pubDate>
-      <guid>/article/what-about-the-original-blog-after-using-hexo/</guid>
-      <description>想法与思路 在一月底二月初写了一份博客代码，然后在两天前接触了 Hexo 这个静态博客生成器，悲剧地发现还是这个简单快捷。转为 Hexo 之后原博客代码要想不荒废</description>
-    </item>
-    <item>
-      <title>用 python 操作表格</title>
-      <link>/article/manipulating-tables-with-python/</link>
-      <pubDate>Fri, 12 Feb 2021 13:23:47 +0000</pubDate>
-      <guid>/article/manipulating-tables-with-python/</guid>
-      <description>一、xlrd 和 xlwt 需要先执行 pip3 install xlrd 和 pip3 install xlwt 安装模块 对于 excel 来说，整个 excel 文件称为工作簿，工作簿中的每个页称为工作表，工作表又由单元格组成。 对于 xlrd 和</description>
-    </item>
-  </channel>
+	<channel>
+		<title>Python on Tian Jiale&#39;s Blog</title>
+		<link>/tags/python/</link>
+		<description>Recent content in Python on Tian Jiale&#39;s Blog</description>
+		<generator>Hugo</generator>
+		<language>zh-cn</language>
+		
+		
+		
+		
+			<lastBuildDate>Mon, 22 Feb 2021 18:57:38 +0000</lastBuildDate>
+		
+			<atom:link href="/tags/python/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>使用 Hexo 之后原有博客怎么办？</title>
+				<link>/article/what-about-the-original-blog-after-using-hexo/</link>
+				<pubDate>Mon, 22 Feb 2021 18:57:38 +0000</pubDate>
+				<guid>/article/what-about-the-original-blog-after-using-hexo/</guid>
+				<description>&lt;h2 id=&#34;想法与思路&#34;&gt;想法与思路&lt;/h2&gt;&#xA;&lt;p&gt;在一月底二月初写了一份博客代码，然后在两天前接触了 Hexo 这个静态博客生成器，悲剧地发现还是这个简单快捷。转为 Hexo 之后原博客代码要想不荒废那不是得每更一篇文就要去博客后台提交文章？而且有的文章小毛病一大堆可能要三天两头地修改，就这繁杂的工作能把我折腾地放弃写博客。&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>用 python 操作表格</title>
+				<link>/article/manipulating-tables-with-python/</link>
+				<pubDate>Fri, 12 Feb 2021 13:23:47 +0000</pubDate>
+				<guid>/article/manipulating-tables-with-python/</guid>
+				<description>&lt;h2 id=&#34;一xlrd-和-xlwt&#34;&gt;一、xlrd 和 xlwt&lt;/h2&gt;&#xA;&lt;p&gt;需要先执行 pip3 install xlrd 和 pip3 install xlwt 安装模块&lt;/p&gt;&#xA;&lt;p&gt;对于 excel 来说，整个 excel 文件称为工作簿，工作簿中的每个页称为工作表，工作表又由单元格组成。&lt;/p&gt;&#xA;&lt;p&gt;对于 xlrd 和 xlwt，行数和列数从 0 开始，单元格的行和列也从 0 开始，例如 sheet.row_values(2)表示第三行的内容，sheet.cell(1,2).value 表示第二行第三列单元格的内容。&lt;/p&gt;</description>
+			</item>
+	</channel>
 </rss>

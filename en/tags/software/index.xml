@@ -1,19 +1,24 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>Software on Tian Jiale&#39;s Blog</title>
-    <link>/en/tags/software/</link>
-    <description>Recent content in Software on Tian Jiale&#39;s Blog</description>
-    <generator>Hugo</generator>
-    <language>en</language>
-    <lastBuildDate>Fri, 01 Oct 2021 19:55:34 +0000</lastBuildDate>
-    <atom:link href="/en/tags/software/index.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>Nginx getting started guide.</title>
-      <link>/en/article/nginx-getting-started-guide/</link>
-      <pubDate>Sat, 03 Jul 2021 08:50:45 +0000</pubDate>
-      <guid>/en/article/nginx-getting-started-guide/</guid>
-      <description>Introduction Nginx is a lightweight HTTP server that uses an event-driven, asynchronous, non-blocking processing framework, which gives it excellent IO performance and is often used for server-side reverse proxying and load balancing.&#xA;Quick Start Install nginx&#xA;sudo apt-get install nginx Uninstall nginx&#xA;sudo apt-get uninstall nginx Start nginx&#xA;nginx Stop nginx&#xA;nginx -s stop Hot restart nginx&#xA;nginx -s reload install in CentOS Install compilation tools and library files yum -y install make zlib zlib-devel gcc-c++ libtool openssl openssl-devel Install Download PCRE PCRE is used to enable Nginx to support Rewrite.</description>
-    </item>
-  </channel>
+	<channel>
+		<title>Software on Tian Jiale&#39;s Blog</title>
+		<link>/en/tags/software/</link>
+		<description>Recent content in Software on Tian Jiale&#39;s Blog</description>
+		<generator>Hugo</generator>
+		<language>en</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 01 Oct 2021 19:55:34 +0000</lastBuildDate>
+		
+			<atom:link href="/en/tags/software/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Nginx getting started guide.</title>
+				<link>/en/article/nginx-getting-started-guide/</link>
+				<pubDate>Sat, 03 Jul 2021 08:50:45 +0000</pubDate>
+				<guid>/en/article/nginx-getting-started-guide/</guid>
+				<description>&lt;h2 id=&#34;introduction&#34;&gt;Introduction&lt;/h2&gt;&#xA;&lt;p&gt;Nginx is a lightweight HTTP server that uses an event-driven, asynchronous, non-blocking processing framework, which gives it excellent IO performance and is often used for server-side &lt;strong&gt;reverse proxying&lt;/strong&gt; and &lt;strong&gt;load balancing&lt;/strong&gt;.&lt;/p&gt;&#xA;&lt;h2 id=&#34;quick-start&#34;&gt;Quick Start&lt;/h2&gt;&#xA;&lt;p&gt;Install nginx&lt;/p&gt;&#xA;&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-bash&#34; data-lang=&#34;bash&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;sudo apt-get install nginx&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;Uninstall nginx&lt;/p&gt;&#xA;&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-bash&#34; data-lang=&#34;bash&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;sudo apt-get uninstall nginx&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;Start nginx&lt;/p&gt;&#xA;&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-bash&#34; data-lang=&#34;bash&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;nginx&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;Stop nginx&lt;/p&gt;&#xA;&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-bash&#34; data-lang=&#34;bash&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;nginx -s stop&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;Hot restart nginx&lt;/p&gt;&#xA;&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-bash&#34; data-lang=&#34;bash&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;nginx -s reload&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h2 id=&#34;install-in-centos&#34;&gt;install in CentOS&lt;/h2&gt;&#xA;&lt;h3 id=&#34;install-compilation-tools-and-library-files&#34;&gt;Install compilation tools and library files&lt;/h3&gt;&#xA;&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-shell&#34; data-lang=&#34;shell&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;yum -y install make zlib zlib-devel gcc-c++ libtool  openssl openssl-devel&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h3 id=&#34;install-download-pcre&#34;&gt;&lt;del&gt;Install&lt;/del&gt; Download PCRE&lt;/h3&gt;&#xA;&lt;p&gt;PCRE is used to enable Nginx to support Rewrite.&lt;/p&gt;</description>
+			</item>
+	</channel>
 </rss>

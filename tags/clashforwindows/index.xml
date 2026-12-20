@@ -1,19 +1,24 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>ClashForWindows on Tian Jiale&#39;s Blog</title>
-    <link>/tags/clashforwindows/</link>
-    <description>Recent content in ClashForWindows on Tian Jiale&#39;s Blog</description>
-    <generator>Hugo</generator>
-    <language>zh-cn</language>
-    <lastBuildDate>Thu, 26 Jan 2023 21:34:00 +0000</lastBuildDate>
-    <atom:link href="/tags/clashforwindows/index.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>使用 ClashForWindows 时的一些问题</title>
-      <link>/article/problems-in-using-clashforwindows/</link>
-      <pubDate>Thu, 26 Jan 2023 21:34:00 +0000</pubDate>
-      <guid>/article/problems-in-using-clashforwindows/</guid>
-      <description>什么是 ClashForWindows ClashForWindows 是一个开源的 Clash 的图形化界面，可以在 Windows 上使用。既然看了这篇文章，那就意味着你已经知道 Clash 是什么了，所以这里就不再赘述了。 安装 我选择的是</description>
-    </item>
-  </channel>
+	<channel>
+		<title>ClashForWindows on Tian Jiale&#39;s Blog</title>
+		<link>/tags/clashforwindows/</link>
+		<description>Recent content in ClashForWindows on Tian Jiale&#39;s Blog</description>
+		<generator>Hugo</generator>
+		<language>zh-cn</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 26 Jan 2023 21:34:00 +0000</lastBuildDate>
+		
+			<atom:link href="/tags/clashforwindows/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>使用 ClashForWindows 时的一些问题</title>
+				<link>/article/problems-in-using-clashforwindows/</link>
+				<pubDate>Thu, 26 Jan 2023 21:34:00 +0000</pubDate>
+				<guid>/article/problems-in-using-clashforwindows/</guid>
+				<description>&lt;h2 id=&#34;什么是-clashforwindows&#34;&gt;什么是 ClashForWindows&lt;/h2&gt;&#xA;&lt;p&gt;ClashForWindows 是一个开源的 Clash 的图形化界面，可以在 Windows 上使用。既然看了这篇文章，那就意味着你已经知道 Clash 是什么了，所以这里就不再赘述了。&lt;/p&gt;&#xA;&lt;h2 id=&#34;安装&#34;&gt;安装&lt;/h2&gt;&#xA;&lt;p&gt;我选择的是使用 scoop 安装，因为我觉得这样比较方便。scoop 是 Windows 平台的软件管理工具，可以看看查看官网 &lt;a href=&#34;https://scoop.sh/&#34;&gt;scoop.sh&lt;/a&gt;。&lt;/p&gt;</description>
+			</item>
+	</channel>
 </rss>

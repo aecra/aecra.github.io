@@ -6,42 +6,12 @@
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 <html
   class="not-ready lg:text-base"
-  style="--bg: #faf8f1"
+  style="--bg:#faf8f1"
   lang="zh-cn"
->
-  <head>
+  dir="ltr"
+><head>
   <meta charset="utf-8" />
   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
   <meta
@@ -55,57 +25,29 @@
   
   <meta name="theme-color" />
 
-  
-  
-  
-  
-  <meta name="description" content="前言 摘要 OAuth2.0 授权框架允许第三方应用获取对 HTTP 服务的有限的访问权限，既可以以资源所有者名义在资源所有者和 HTTP 服务之间进行允许的交互，也可以允许第三方" />
-  <meta name="author" content="Tian Jiale" />
-  
+  <meta name="description" content="前言
+摘要
+OAuth2.0 授权框架允许第三方应用获取对 HTTP 服务的有限的访问权限，既可以以资源所有者名义在资源所有者和 HTTP 服务之间进行允许的交互，也可以允许第三方应用以自己的名义进行访问。本规范取代并淘汰 RFC 5849 中描述的 OAuth 1.0 协议。" />
+  <meta name="author" content="Tian Jiale&#39;s Blog" /><link
+    rel="preload stylesheet"
+    as="style"
+    href="/main.min.71a71e4bb7905b20072dde1c67299e252e8781f59045167d43a7102d5da4e040.css"
+    integrity="sha256-caceS7eQWyAHLd4cZymeJS6HgfWQRRZ9Q6cQLV2k4EA="
+    crossorigin="anonymous"
+  />
 
-  
-  
-  
-  
-  
-  
-  <link rel="preload stylesheet" as="style" href="/main.min.css" />
-
-  
-  
-  
-  
   
   <link rel="preload" as="image" href="/theme.png" />
 
-  
-  
-  
-  
   <link rel="preload" as="image" href="https://static.aecra.cn/avatar.png" />
-  
-  
 
-  
-  
   <link rel="preload" as="image" href="/github.svg" />
-  
-  
 
-  
-  
   <script
     defer
     src="/highlight.min.js"
-    onload="hljs.initHighlightingOnLoad();"
-  ></script>
-  
-
-  
-  
-  
-  
-<link
+    onload="hljs.initHighlightingOnLoad()"
+  ></script><link
   rel="stylesheet"
   href="https://cdn.jsdelivr.net/npm/katex@0.16.7/dist/katex.min.css"
   integrity="sha384-3UiQGuEI4TTMaFmGIZumfRPtfKQ3trwQE2JgosJxCnGmQpL/lJdjpcHkaaFwHlcI"
@@ -122,10 +64,7 @@
   src="https://cdn.jsdelivr.net/npm/katex@0.16.7/dist/contrib/auto-render.min.js"
   integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
   crossorigin="anonymous"
-></script>
-
-
-<script>
+></script><script>
   document.addEventListener('DOMContentLoaded', () =>
     renderMathInElement(document.body, {
       
@@ -140,27 +79,22 @@
   );
 </script>
 
-  
-  
-  
 
   
-  <link rel="icon" href="/favicon.ico" />
-  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <link
+    rel="icon"
+    href="/favicon.ico"
+  />
+  <link
+    rel="apple-touch-icon"
+    href="/apple-touch-icon.png"
+  />
 
-  
-  <meta name="generator" content="Hugo 0.127.0">
-
-  
-  
-  
-  
-  
-    
+  <meta name="generator" content="Hugo 0.172.4">
       <script async src="https://www.googletagmanager.com/gtag/js?id=G-V4ML7JFB21"></script>
       <script>
         var doNotTrack = false;
-        if ( false ) {
+        if ( true ) {
           var dnt = (navigator.doNotTrack || window.doNotTrack || navigator.msDoNotTrack);
           var doNotTrack = (dnt == "1" || dnt == "yes");
         }
@@ -171,67 +105,52 @@
           gtag('config', 'G-V4ML7JFB21');
         }
       </script>
-    
-  
+	<meta itemprop="name" content="RFC6749 | OAuth 2.0 授权框架 中文版">
+	<meta itemprop="description" content="在寻找 RFC6749 中文版翻译时找到的版本都存在较大的问题，所以自己翻译后在这里提供一个经校对的人工翻译版本。">
+	<meta itemprop="datePublished" content="2022-02-21T22:44:13+00:00">
+	<meta itemprop="dateModified" content="2022-02-21T22:44:13+00:00">
+	<meta itemprop="wordCount" content="34486">
+	<meta itemprop="keywords" content="RFC,翻译"><meta property="og:url" content="/article/the-oauth-2.0-authorization-framework-in-chinese/">
+	<meta property="og:site_name" content="Tian Jiale&#39;s Blog">
+	<meta property="og:title" content="RFC6749 | OAuth 2.0 授权框架 中文版">
+	<meta property="og:description" content="在寻找 RFC6749 中文版翻译时找到的版本都存在较大的问题，所以自己翻译后在这里提供一个经校对的人工翻译版本。">
+	<meta property="og:locale" content="zh_cn">
+	<meta property="og:type" content="article">
+		<meta property="article:section" content="post">
+		<meta property="article:published_time" content="2022-02-21T22:44:13+00:00">
+		<meta property="article:modified_time" content="2022-02-21T22:44:13+00:00">
+		<meta property="article:tag" content="RFC">
+		<meta property="article:tag" content="翻译">
 
+	<meta name="twitter:card" content="summary">
+	<meta name="twitter:title" content="RFC6749 | OAuth 2.0 授权框架 中文版">
+	<meta name="twitter:description" content="在寻找 RFC6749 中文版翻译时找到的版本都存在较大的问题，所以自己翻译后在这里提供一个经校对的人工翻译版本。">
 
-  
-  
-  <meta itemprop="name" content="RFC6749 | OAuth 2.0 授权框架 中文版">
-  <meta itemprop="description" content="在寻找 RFC6749 中文版翻译时找到的版本都存在较大的问题，所以自己翻译后在这里提供一个经校对的人工翻译版本。">
-  <meta itemprop="datePublished" content="2022-02-21T22:44:13+00:00">
-  <meta itemprop="dateModified" content="2022-02-21T22:44:13+00:00">
-  <meta itemprop="wordCount" content="34486">
-  <meta itemprop="keywords" content="RFC,翻译">
-  
-  <meta property="og:url" content="/article/the-oauth-2.0-authorization-framework-in-chinese/">
-  <meta property="og:site_name" content="Tian Jiale&#39;s Blog">
-  <meta property="og:title" content="RFC6749 | OAuth 2.0 授权框架 中文版">
-  <meta property="og:description" content="在寻找 RFC6749 中文版翻译时找到的版本都存在较大的问题，所以自己翻译后在这里提供一个经校对的人工翻译版本。">
-  <meta property="og:locale" content="zh_cn">
-  <meta property="og:type" content="article">
-    <meta property="article:section" content="post">
-    <meta property="article:published_time" content="2022-02-21T22:44:13+00:00">
-    <meta property="article:modified_time" content="2022-02-21T22:44:13+00:00">
-    <meta property="article:tag" content="RFC">
-    <meta property="article:tag" content="翻译">
-
-  
-  
-  <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="RFC6749 | OAuth 2.0 授权框架 中文版">
-  <meta name="twitter:description" content="在寻找 RFC6749 中文版翻译时找到的版本都存在较大的问题，所以自己翻译后在这里提供一个经校对的人工翻译版本。">
-
-  
-  
-  
   <link rel="canonical" href="/article/the-oauth-2.0-authorization-framework-in-chinese/" />
-  
-  
 </head>
-
-  <body class="text-black duration-200 ease-out dark:text-white">
-    <header class="mx-auto flex h-[4.5rem] max-w-3xl px-8 lg:justify-center">
-  <div class="relative z-50 mr-auto flex items-center">
+<body
+    class="bg-(--bg) text-black antialiased duration-200 ease-out [-webkit-tap-highlight-color:transparent] dark:text-white"
+  ><header
+  class="mx-auto flex h-[4.5rem] max-w-(--w) px-8 whitespace-nowrap lg:justify-center"
+>
+  <div class="relative z-50 flex items-center ltr:mr-auto rtl:ml-auto">
     <a
-      class="-translate-x-[1px] -translate-y-[1px] text-2xl font-semibold"
+      class="-translate-y-[1px] text-2xl font-medium"
       href="/"
       >Tian Jiale&#39;s Blog</a
     >
     <div
-      class="btn-dark text-[0] ml-4 h-6 w-6 shrink-0 cursor-pointer [background:url(./theme.png)_left_center/_auto_theme('spacing.6')_no-repeat] [transition:_background-position_0.4s_steps(5)] dark:[background-position:right]"
+      class="btn-dark text-[0px] ltr:ml-4 rtl:mr-4 h-6 w-6 shrink-0 cursor-pointer [background:url(./theme.png)_left_center/_auto_theme('spacing.6')_no-repeat] [transition:_background-position_0.4s_steps(5)] dark:[background-position:right]"
       role="button"
       aria-label="Dark"
     ></div>
   </div>
 
   <div
-    class="btn-menu relative z-50 -mr-8 flex h-[4.5rem] w-[5rem] shrink-0 cursor-pointer flex-col items-center justify-center gap-2.5 lg:hidden"
+    class="btn-menu relative z-50 flex h-[4.5rem] w-[5rem] shrink-0 cursor-pointer flex-col items-center justify-center gap-2.5 lg:hidden ltr:-mr-8 rtl:-ml-8"
     role="button"
     aria-label="Menu"
   ></div>
-
-  
 
   <script>
     
@@ -250,7 +169,7 @@
     const metaTheme = document.querySelector('meta[name="theme-color"]');
     const lightBg = '#faf8f1'.replace(/"/g, '');
     const setDark = (isDark) => {
-      metaTheme.setAttribute('content', isDark ? '#000' : lightBg);
+      metaTheme.setAttribute('content', isDark ? "rgb(0 0 0 / 85%)" : lightBg);
       htmlClass[isDark ? 'add' : 'remove']('dark');
       localStorage.setItem('dark', isDark);
     };
@@ -277,68 +196,35 @@
   </script>
 
   <div
-    class="nav-wrapper fixed inset-x-0 top-full z-40 flex h-full select-none flex-col justify-center pb-16 duration-200 dark:bg-black lg:static lg:h-auto lg:flex-row lg:!bg-transparent lg:pb-0 lg:transition-none"
-  >
-    
-    
-    <nav class="lg:ml-12 lg:flex lg:flex-row lg:items-center lg:space-x-6">
-      
-      <a
-        class="block text-center text-2xl leading-[5rem] lg:text-base lg:font-normal"
+    class="nav-wrapper fixed inset-x-0 top-full z-40 flex h-full flex-col justify-center bg-(--bg) pb-16 duration-200 select-none lg:static lg:h-auto lg:flex-row lg:bg-transparent! lg:pb-0 lg:transition-none"
+  ><nav
+      class="lg:ml-12 lg:flex lg:flex-row lg:items-center lg:space-x-10 rtl:space-x-reverse"
+    ><a
+        class="block text-center text-xl leading-[5rem] lg:text-base lg:font-normal"
         href="/about/"
         >关 于</a
-      >
-      
-      <a
-        class="block text-center text-2xl leading-[5rem] lg:text-base lg:font-normal"
+      ><a
+        class="block text-center text-xl leading-[5rem] lg:text-base lg:font-normal"
         href="/link/"
         >友 链</a
-      >
-      
-    </nav>
-    
-
-    
-    <nav
-      class="mt-12 flex justify-center space-x-10 dark:invert lg:ml-12 lg:mt-0 lg:items-center lg:space-x-6"
+      ></nav><nav
+      class="mt-12 flex justify-center space-x-10 lg:mt-0 lg:items-center ltr:lg:ml-14 rtl:space-x-reverse rtl:lg:mr-14 dark:invert"
     >
-      
       <a
-        class="h-8 w-8 text-[0] [background:var(--url)_center_center/cover_no-repeat] lg:h-6 lg:w-6"
+        class="h-7 w-7 text-[0px] [background:var(--url)_center_center/cover_no-repeat] lg:h-6 lg:w-6"
         style="--url: url(./github.svg)"
         href="https://github.com/aecra"
         target="_blank"
         rel="me"
-      >
-        github
-      </a>
-      
+      >github</a>
     </nav>
-    
   </div>
 </header>
-
-
-    <main
-      class="prose prose-neutral relative mx-auto min-h-[calc(100%-9rem)] max-w-3xl px-8 pb-16 pt-12 dark:prose-invert"
-    >
-      
-
-<article>
-  <header class="mb-16">
-    <h1 class="!my-0 pb-2.5">RFC6749 | OAuth 2.0 授权框架 中文版</h1>
-
-    
-    <div class="text-sm antialiased opacity-60">
-      
-      <time>Feb 21, 2022</time>
-      
-      
-      
-      
-    </div>
-    
-  </header>
+<main
+      class="prose prose-neutral dark:prose-invert relative mx-auto min-h-[calc(100vh-9rem)] max-w-(--w) px-8 pt-14 pb-16"
+    ><article>
+  <header class="mb-14">
+    <h1 class="my-0! pb-2.5">RFC6749 | OAuth 2.0 授权框架 中文版</h1><div class="text-xs antialiased opacity-60"><time>Feb 21, 2022</time></div></header>
 
   <section><h2 id="前言">前言</h2>
 <h3 id="摘要">摘要</h3>
@@ -2012,81 +1898,37 @@ EMail: <a href="mailto:dick.hardt@gmail.com">dick.hardt@gmail.com</a>
 URI: <a href="http://dickhardt.org/">http://dickhardt.org/</a></p>
 </section>
 
-  
-  
-  <footer class="mt-12 flex flex-wrap">
-     
-    <a
-      class="mb-1.5 mr-1.5 rounded-lg bg-black/[3%] px-5 py-1.5 no-underline dark:bg-white/[8%]"
+  <footer class="mt-12 flex flex-wrap"><a
+      class="mb-1.5 rounded-lg bg-black/[3%] px-5 py-1 no-underline hover:bg-black/[6%] ltr:mr-1.5 rtl:ml-1.5 dark:bg-white/[8%] dark:hover:bg-white/[12%]"
       href="/tags/rfc"
       >RFC</a
-    >
-     
-    <a
-      class="mb-1.5 mr-1.5 rounded-lg bg-black/[3%] px-5 py-1.5 no-underline dark:bg-white/[8%]"
+    ><a
+      class="mb-1.5 rounded-lg bg-black/[3%] px-5 py-1 no-underline hover:bg-black/[6%] ltr:mr-1.5 rtl:ml-1.5 dark:bg-white/[8%] dark:hover:bg-white/[12%]"
       href="/tags/%E7%BF%BB%E8%AF%91"
       >翻译</a
-    >
-    
-  </footer>
-  
-
-  
-  
-  
-  
-  <nav class="mt-24 flex rounded-lg bg-black/[3%] text-lg dark:bg-white/[8%]">
-    
-    <a
-      class="flex w-1/2 items-center rounded-l-md p-6 pr-3 font-semibold no-underline hover:bg-black/[2%] dark:hover:bg-white/[3%]"
-      href="/article/vim-command-manual/"
-      ><span class="mr-1.5">←</span><span>Vim 命令速查表</span></a
-    >
-    
-    
-    <a
-      class="ml-auto flex w-1/2 items-center justify-end rounded-r-md p-6 pl-3 font-semibold no-underline hover:bg-black/[2%] dark:hover:bg-white/[3%]"
+    ></footer><nav
+    class="mt-24 flex overflow-hidden rounded-xl bg-black/[3%] text-lg leading-[1.2]! *:flex *:w-1/2 *:items-center *:p-5 *:font-medium *:no-underline dark:bg-white/[8%] [&>*:hover]:bg-black/[2%] dark:[&>*:hover]:bg-white/[3%]"
+  ><a class="ltr:pr-3 rtl:pl-3" href="/article/vim-command-manual/"
+      ><span class="ltr:mr-1.5 rtl:ml-1.5">←</span><span>Vim 命令速查表</span></a
+    ><a
+      class="justify-end pl-3 ltr:ml-auto rtl:mr-auto"
       href="/article/vmware-development-virtual-machine-starts-and-shuts-down-with-the-system/"
-      ><span>Vmware 开发虚拟机随系统启动与关闭</span><span class="ml-1.5">→</span></a
-    >
-    
-  </nav>
-  
-  
-
-  
-  
-
-  
-  
-
-  
-
-
-  
-</article>
-
-
-    </main>
-
-    <footer
-  class="opaco mx-auto flex h-[4.5rem] max-w-3xl items-center px-8 text-[0.9em] opacity-60"
+      ><span>Vmware 开发虚拟机随系统启动与关闭</span><span class="ltr:ml-1.5 rtl:mr-1.5">→</span></a
+    ></nav></article></main><footer
+  class="mx-auto flex h-[4.5rem] max-w-(--w) items-center px-8 text-xs tracking-wider uppercase opacity-60"
 >
-  <div class="mr-auto">
-    &copy; 2024
-    <a class="link" href="/">Tian Jiale&#39;s Blog</a>
-  </div>
+  <div class="mr-auto">&copy;2026
+    <a class="link" href="/">Tian Jiale&#39;s Blog</a></div>
   <a class="link mx-6" href="https://gohugo.io/" rel="noopener" target="_blank"
-    >Powered by Hugo️️</a
+    >powered by hugo️️</a
   >️
   <a
     class="link"
     href="https://github.com/nanxiaobei/hugo-paper"
     rel="noopener"
     target="_blank"
-    >✎ Paper</a
+    >hugo-paper</a
   >
 </footer>
-
-  </body>
+</body>
 </html>

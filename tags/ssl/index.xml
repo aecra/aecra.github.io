@@ -1,19 +1,24 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>SSL on Tian Jiale&#39;s Blog</title>
-    <link>/tags/ssl/</link>
-    <description>Recent content in SSL on Tian Jiale&#39;s Blog</description>
-    <generator>Hugo</generator>
-    <language>zh-cn</language>
-    <lastBuildDate>Fri, 17 Sep 2021 15:37:09 +0000</lastBuildDate>
-    <atom:link href="/tags/ssl/index.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>记 SSL 证书使用一大坑</title>
-      <link>/article/remember-a-bug-in-use-ssl-certificates/</link>
-      <pubDate>Fri, 17 Sep 2021 15:37:09 +0000</pubDate>
-      <guid>/article/remember-a-bug-in-use-ssl-certificates/</guid>
-      <description>SSL 是什么？ SSL(Secure Sockets Layer 安全套接字协议),及其继任者传输层安全（Transport Layer Security，TLS）是为网络通信提供安全及数据完整性的一种</description>
-    </item>
-  </channel>
+	<channel>
+		<title>SSL on Tian Jiale&#39;s Blog</title>
+		<link>/tags/ssl/</link>
+		<description>Recent content in SSL on Tian Jiale&#39;s Blog</description>
+		<generator>Hugo</generator>
+		<language>zh-cn</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 17 Sep 2021 15:37:09 +0000</lastBuildDate>
+		
+			<atom:link href="/tags/ssl/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>记 SSL 证书使用一大坑</title>
+				<link>/article/remember-a-bug-in-use-ssl-certificates/</link>
+				<pubDate>Fri, 17 Sep 2021 15:37:09 +0000</pubDate>
+				<guid>/article/remember-a-bug-in-use-ssl-certificates/</guid>
+				<description>&lt;h2 id=&#34;ssl-是什么&#34;&gt;SSL 是什么？&lt;/h2&gt;&#xA;&lt;p&gt;SSL(Secure Sockets Layer &lt;a href=&#34;https://baike.baidu.com/item/%E5%AE%89%E5%85%A8%E5%A5%97%E6%8E%A5%E5%AD%97%E5%8D%8F%E8%AE%AE&#34;&gt;安全套接字协议&lt;/a&gt;),及其继任者&lt;a href=&#34;https://baike.baidu.com/item/%E4%BC%A0%E8%BE%93%E5%B1%82%E5%AE%89%E5%85%A8&#34;&gt;传输层安全&lt;/a&gt;（Transport Layer Security，TLS）是为&lt;a href=&#34;https://baike.baidu.com/item/%E7%BD%91%E7%BB%9C%E9%80%9A%E4%BF%A1/9636548&#34;&gt;网络通信&lt;/a&gt;提供安全及&lt;a href=&#34;https://baike.baidu.com/item/%E6%95%B0%E6%8D%AE%E5%AE%8C%E6%95%B4%E6%80%A7/110071&#34;&gt;数据完整性&lt;/a&gt;的一种安全协议。TLS 与 SSL 在&lt;a href=&#34;https://baike.baidu.com/item/%E4%BC%A0%E8%BE%93%E5%B1%82/4329536&#34;&gt;传输层&lt;/a&gt;与&lt;a href=&#34;https://baike.baidu.com/item/%E5%BA%94%E7%94%A8%E5%B1%82/16412033&#34;&gt;应用层&lt;/a&gt;之间对网络连接进行加密。&lt;/p&gt;&#xA;&lt;h2 id=&#34;ssl-证书&#34;&gt;SSL 证书&lt;/h2&gt;&#xA;&lt;p&gt;SSL 证书是一种遵守 SSL 协议的服务器数字证书，由受信任的根证书颁发机构颁发。&lt;/p&gt;&#xA;&lt;h3 id=&#34;证书格式&#34;&gt;证书格式&lt;/h3&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;.DER .CER，文件是二进制格式，只保存证书，不保存私钥。&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;.PEM，一般是文本格式，可保存证书，可保存私钥。&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;.CRT，可以是二进制格式，可以是文本格式，与 .DER 格式相同，不保存私钥。&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;.PFX .P12，二进制格式，同时包含证书和私钥，一般有密码保护。&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;.JKS，二进制格式，同时包含证书和私钥，一般有密码保护。&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+			</item>
+	</channel>
 </rss>

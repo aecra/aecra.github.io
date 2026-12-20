@@ -6,42 +6,12 @@
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 <html
   class="not-ready lg:text-base"
-  style="--bg: #faf8f1"
+  style="--bg:#faf8f1"
   lang="en"
->
-  <head>
+  dir="ltr"
+><head>
   <meta charset="utf-8" />
   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
   <meta
@@ -55,63 +25,44 @@
   
   <meta name="theme-color" />
 
-  
-  
-  
-  
-  <meta name="description" content="Introduction Nginx is a lightweight HTTP server that uses an event-driven, asynchronous, non-blocking processing framework, which gives it excellent IO performance and is often used for server-side reverse proxying and load balancing.
-Quick Start Install nginx
-sudo apt-get install nginx Uninstall nginx
-sudo apt-get uninstall nginx Start nginx
-nginx Stop nginx
-nginx -s stop Hot restart nginx
-nginx -s reload install in CentOS Install compilation tools and library files yum -y install make zlib zlib-devel gcc-c&#43;&#43; libtool openssl openssl-devel Install Download PCRE PCRE is used to enable Nginx to support Rewrite." />
-  <meta name="author" content="Tian Jiale" />
-  
+  <meta name="description" content="Introduction
+Nginx is a lightweight HTTP server that uses an event-driven, asynchronous, non-blocking processing framework, which gives it excellent IO performance and is often used for server-side reverse proxying and load balancing.
+Quick Start
+Install nginx
+sudo apt-get install nginx
+Uninstall nginx
+sudo apt-get uninstall nginx
+Start nginx
+nginx
+Stop nginx
+nginx -s stop
+Hot restart nginx
+nginx -s reload
+install in CentOS
+Install compilation tools and library files
+yum -y install make zlib zlib-devel gcc-c&#43;&#43; libtool  openssl openssl-devel
+Install Download PCRE
+PCRE is used to enable Nginx to support Rewrite." />
+  <meta name="author" content="Tian Jiale&#39;s Blog" /><link
+    rel="preload stylesheet"
+    as="style"
+    href="/main.min.71a71e4bb7905b20072dde1c67299e252e8781f59045167d43a7102d5da4e040.css"
+    integrity="sha256-caceS7eQWyAHLd4cZymeJS6HgfWQRRZ9Q6cQLV2k4EA="
+    crossorigin="anonymous"
+  />
 
-  
-  
-  
-  
-  
-  
-  <link rel="preload stylesheet" as="style" href="/main.min.css" />
-
-  
-  
-  
-  
   
   <link rel="preload" as="image" href="/theme.png" />
 
-  
-  
-  
-  
   <link rel="preload" as="image" href="https://static.aecra.cn/avatar.png" />
-  
-  
 
-  
-  
   <link rel="preload" as="image" href="/github.svg" />
-  
-  
 
-  
-  
   <script
     defer
     src="/highlight.min.js"
-    onload="hljs.initHighlightingOnLoad();"
-  ></script>
-  
-
-  
-  
-  
-  
-<link
+    onload="hljs.initHighlightingOnLoad()"
+  ></script><link
   rel="stylesheet"
   href="https://cdn.jsdelivr.net/npm/katex@0.16.7/dist/katex.min.css"
   integrity="sha384-3UiQGuEI4TTMaFmGIZumfRPtfKQ3trwQE2JgosJxCnGmQpL/lJdjpcHkaaFwHlcI"
@@ -128,10 +79,7 @@ nginx -s reload install in CentOS Install compilation tools and library files yu
   src="https://cdn.jsdelivr.net/npm/katex@0.16.7/dist/contrib/auto-render.min.js"
   integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
   crossorigin="anonymous"
-></script>
-
-
-<script>
+></script><script>
   document.addEventListener('DOMContentLoaded', () =>
     renderMathInElement(document.body, {
       
@@ -146,27 +94,22 @@ nginx -s reload install in CentOS Install compilation tools and library files yu
   );
 </script>
 
-  
-  
-  
 
   
-  <link rel="icon" href="/favicon.ico" />
-  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <link
+    rel="icon"
+    href="/favicon.ico"
+  />
+  <link
+    rel="apple-touch-icon"
+    href="/apple-touch-icon.png"
+  />
 
-  
-  <meta name="generator" content="Hugo 0.127.0">
-
-  
-  
-  
-  
-  
-    
+  <meta name="generator" content="Hugo 0.172.4">
       <script async src="https://www.googletagmanager.com/gtag/js?id=G-V4ML7JFB21"></script>
       <script>
         var doNotTrack = false;
-        if ( false ) {
+        if ( true ) {
           var dnt = (navigator.doNotTrack || window.doNotTrack || navigator.msDoNotTrack);
           var doNotTrack = (dnt == "1" || dnt == "yes");
         }
@@ -177,66 +120,51 @@ nginx -s reload install in CentOS Install compilation tools and library files yu
           gtag('config', 'G-V4ML7JFB21');
         }
       </script>
-    
-  
+	<meta itemprop="name" content="Nginx getting started guide.">
+	<meta itemprop="description" content="Since it is an introduction, it can only be some basic things.">
+	<meta itemprop="datePublished" content="2021-07-03T08:50:45+00:00">
+	<meta itemprop="dateModified" content="2021-10-01T19:55:34+00:00">
+	<meta itemprop="wordCount" content="723">
+	<meta itemprop="keywords" content="Software"><meta property="og:url" content="/en/article/nginx-getting-started-guide/">
+	<meta property="og:site_name" content="Tian Jiale&#39;s Blog">
+	<meta property="og:title" content="Nginx getting started guide.">
+	<meta property="og:description" content="Since it is an introduction, it can only be some basic things.">
+	<meta property="og:locale" content="en">
+	<meta property="og:type" content="article">
+		<meta property="article:section" content="post">
+		<meta property="article:published_time" content="2021-07-03T08:50:45+00:00">
+		<meta property="article:modified_time" content="2021-10-01T19:55:34+00:00">
+		<meta property="article:tag" content="Software">
 
+	<meta name="twitter:card" content="summary">
+	<meta name="twitter:title" content="Nginx getting started guide.">
+	<meta name="twitter:description" content="Since it is an introduction, it can only be some basic things.">
 
-  
-  
-  <meta itemprop="name" content="Nginx getting started guide.">
-  <meta itemprop="description" content="Since it is an introduction, it can only be some basic things.">
-  <meta itemprop="datePublished" content="2021-07-03T08:50:45+00:00">
-  <meta itemprop="dateModified" content="2021-10-01T19:55:34+00:00">
-  <meta itemprop="wordCount" content="723">
-  <meta itemprop="keywords" content="Software">
-  
-  <meta property="og:url" content="/en/article/nginx-getting-started-guide/">
-  <meta property="og:site_name" content="Tian Jiale&#39;s Blog">
-  <meta property="og:title" content="Nginx getting started guide.">
-  <meta property="og:description" content="Since it is an introduction, it can only be some basic things.">
-  <meta property="og:locale" content="en">
-  <meta property="og:type" content="article">
-    <meta property="article:section" content="post">
-    <meta property="article:published_time" content="2021-07-03T08:50:45+00:00">
-    <meta property="article:modified_time" content="2021-10-01T19:55:34+00:00">
-    <meta property="article:tag" content="Software">
-
-  
-  
-  <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="Nginx getting started guide.">
-  <meta name="twitter:description" content="Since it is an introduction, it can only be some basic things.">
-
-  
-  
-  
   <link rel="canonical" href="/en/article/nginx-getting-started-guide/" />
-  
-  
 </head>
-
-  <body class="text-black duration-200 ease-out dark:text-white">
-    <header class="mx-auto flex h-[4.5rem] max-w-3xl px-8 lg:justify-center">
-  <div class="relative z-50 mr-auto flex items-center">
+<body
+    class="bg-(--bg) text-black antialiased duration-200 ease-out [-webkit-tap-highlight-color:transparent] dark:text-white"
+  ><header
+  class="mx-auto flex h-[4.5rem] max-w-(--w) px-8 whitespace-nowrap lg:justify-center"
+>
+  <div class="relative z-50 flex items-center ltr:mr-auto rtl:ml-auto">
     <a
-      class="-translate-x-[1px] -translate-y-[1px] text-2xl font-semibold"
+      class="-translate-y-[1px] text-2xl font-medium"
       href="/"
       >Tian Jiale&#39;s Blog</a
     >
     <div
-      class="btn-dark text-[0] ml-4 h-6 w-6 shrink-0 cursor-pointer [background:url(./theme.png)_left_center/_auto_theme('spacing.6')_no-repeat] [transition:_background-position_0.4s_steps(5)] dark:[background-position:right]"
+      class="btn-dark text-[0px] ltr:ml-4 rtl:mr-4 h-6 w-6 shrink-0 cursor-pointer [background:url(./theme.png)_left_center/_auto_theme('spacing.6')_no-repeat] [transition:_background-position_0.4s_steps(5)] dark:[background-position:right]"
       role="button"
       aria-label="Dark"
     ></div>
   </div>
 
   <div
-    class="btn-menu relative z-50 -mr-8 flex h-[4.5rem] w-[5rem] shrink-0 cursor-pointer flex-col items-center justify-center gap-2.5 lg:hidden"
+    class="btn-menu relative z-50 flex h-[4.5rem] w-[5rem] shrink-0 cursor-pointer flex-col items-center justify-center gap-2.5 lg:hidden ltr:-mr-8 rtl:-ml-8"
     role="button"
     aria-label="Menu"
   ></div>
-
-  
 
   <script>
     
@@ -255,7 +183,7 @@ nginx -s reload install in CentOS Install compilation tools and library files yu
     const metaTheme = document.querySelector('meta[name="theme-color"]');
     const lightBg = '#faf8f1'.replace(/"/g, '');
     const setDark = (isDark) => {
-      metaTheme.setAttribute('content', isDark ? '#000' : lightBg);
+      metaTheme.setAttribute('content', isDark ? "rgb(0 0 0 / 85%)" : lightBg);
       htmlClass[isDark ? 'add' : 'remove']('dark');
       localStorage.setItem('dark', isDark);
     };
@@ -282,69 +210,42 @@ nginx -s reload install in CentOS Install compilation tools and library files yu
   </script>
 
   <div
-    class="nav-wrapper fixed inset-x-0 top-full z-40 flex h-full select-none flex-col justify-center pb-16 duration-200 dark:bg-black lg:static lg:h-auto lg:flex-row lg:!bg-transparent lg:pb-0 lg:transition-none"
-  >
-    
-    
-
-    
-    <nav
-      class="mt-12 flex justify-center space-x-10 dark:invert lg:ml-12 lg:mt-0 lg:items-center lg:space-x-6"
+    class="nav-wrapper fixed inset-x-0 top-full z-40 flex h-full flex-col justify-center bg-(--bg) pb-16 duration-200 select-none lg:static lg:h-auto lg:flex-row lg:bg-transparent! lg:pb-0 lg:transition-none"
+  ><nav
+      class="mt-12 flex justify-center space-x-10 lg:mt-0 lg:items-center ltr:lg:ml-14 rtl:space-x-reverse rtl:lg:mr-14 dark:invert"
     >
-      
       <a
-        class="h-8 w-8 text-[0] [background:var(--url)_center_center/cover_no-repeat] lg:h-6 lg:w-6"
+        class="h-7 w-7 text-[0px] [background:var(--url)_center_center/cover_no-repeat] lg:h-6 lg:w-6"
         style="--url: url(./github.svg)"
         href="https://github.com/aecra"
         target="_blank"
         rel="me"
-      >
-        github
-      </a>
-      
+      >github</a>
     </nav>
-    
   </div>
 </header>
-
-
-    <main
-      class="prose prose-neutral relative mx-auto min-h-[calc(100%-9rem)] max-w-3xl px-8 pb-16 pt-12 dark:prose-invert"
-    >
-      
-
-<article>
-  <header class="mb-16">
-    <h1 class="!my-0 pb-2.5">Nginx getting started guide.</h1>
-
-    
-    <div class="text-sm antialiased opacity-60">
-      
-      <time>Jul 3, 2021</time>
-      
-      
-      
-      
-    </div>
-    
-  </header>
+<main
+      class="prose prose-neutral dark:prose-invert relative mx-auto min-h-[calc(100vh-9rem)] max-w-(--w) px-8 pt-14 pb-16"
+    ><article>
+  <header class="mb-14">
+    <h1 class="my-0! pb-2.5">Nginx getting started guide.</h1><div class="text-xs antialiased opacity-60"><time>Jul 3, 2021</time></div></header>
 
   <section><h2 id="introduction">Introduction</h2>
 <p>Nginx is a lightweight HTTP server that uses an event-driven, asynchronous, non-blocking processing framework, which gives it excellent IO performance and is often used for server-side <strong>reverse proxying</strong> and <strong>load balancing</strong>.</p>
 <h2 id="quick-start">Quick Start</h2>
 <p>Install nginx</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>sudo apt-get install nginx
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>sudo apt-get install nginx
 </span></span></code></pre></div><p>Uninstall nginx</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>sudo apt-get uninstall nginx
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>sudo apt-get uninstall nginx
 </span></span></code></pre></div><p>Start nginx</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>nginx
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>nginx
 </span></span></code></pre></div><p>Stop nginx</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>nginx -s stop
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>nginx -s stop
 </span></span></code></pre></div><p>Hot restart nginx</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>nginx -s reload
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>nginx -s reload
 </span></span></code></pre></div><h2 id="install-in-centos">install in CentOS</h2>
 <h3 id="install-compilation-tools-and-library-files">Install compilation tools and library files</h3>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-shell" data-lang="shell"><span style="display:flex;"><span>yum -y install make zlib zlib-devel gcc-c++ libtool  openssl openssl-devel
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-shell" data-lang="shell"><span style="display:flex;"><span>yum -y install make zlib zlib-devel gcc-c++ libtool  openssl openssl-devel
 </span></span></code></pre></div><h3 id="install-download-pcre"><del>Install</del> Download PCRE</h3>
 <p>PCRE is used to enable Nginx to support Rewrite.</p>
 <p>There are two very problematic areas here, the first is the version of PCRE to install, in <a href="https://www.pcre.org">PCRE official website</a> we learned that PCRE2 has been released in 2015, according to the law of software updates, now NGINX should be able to support PCRE2, but after the actual installation trial and error found that it does not support PCRE2, and on StackOverflow it even says you need to use PCRE.</p>
@@ -356,23 +257,23 @@ nginx -s reload install in CentOS Install compilation tools and library files yu
 </li>
 <li>
 <p>Unzip the code package.</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-shell" data-lang="shell"><span style="display:flex;"><span>unzip pcre-8.45.zip
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-shell" data-lang="shell"><span style="display:flex;"><span>unzip pcre-8.45.zip
 </span></span></code></pre></div></li>
 </ol>
 <h3 id="install-nginx">Install Nginx</h3>
 <ol>
 <li>
 <p>Download Nginx，<a href="https://nginx.org/en/download.html">Download Links</a> 。</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-shell" data-lang="shell"><span style="display:flex;"><span>cd /usr/local/src/
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-shell" data-lang="shell"><span style="display:flex;"><span>cd /usr/local/src/
 </span></span><span style="display:flex;"><span>wget https://nginx.org/download/nginx-1.20.1.tar.gz
 </span></span></code></pre></div></li>
 <li>
 <p>Unzip the installation package</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-shell" data-lang="shell"><span style="display:flex;"><span>tar zxvf nginx-1.20.1.tar.gz
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-shell" data-lang="shell"><span style="display:flex;"><span>tar zxvf nginx-1.20.1.tar.gz
 </span></span></code></pre></div></li>
 <li>
 <p>Compile and install</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-shell" data-lang="shell"><span style="display:flex;"><span><span style="color:#75715e"># Adding Users and Groups</span>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-shell" data-lang="shell"><span style="display:flex;"><span><span style="color:#75715e"># Adding Users and Groups</span>
 </span></span><span style="display:flex;"><span>groupadd www
 </span></span><span style="display:flex;"><span>useradd -g www www
 </span></span><span style="display:flex;"><span>
@@ -381,19 +282,19 @@ nginx -s reload install in CentOS Install compilation tools and library files yu
 </span></span><span style="display:flex;"><span>
 </span></span><span style="display:flex;"><span><span style="color:#75715e"># Configuration</span>
 </span></span><span style="display:flex;"><span>./configure <span style="color:#ae81ff">\
-</span></span></span><span style="display:flex;"><span><span style="color:#ae81ff"></span>--user<span style="color:#f92672">=</span>www <span style="color:#ae81ff">\
-</span></span></span><span style="display:flex;"><span><span style="color:#ae81ff"></span>--group<span style="color:#f92672">=</span>www <span style="color:#ae81ff">\
-</span></span></span><span style="display:flex;"><span><span style="color:#ae81ff"></span>--prefix<span style="color:#f92672">=</span>/usr/local/nginx <span style="color:#ae81ff">\
-</span></span></span><span style="display:flex;"><span><span style="color:#ae81ff"></span>--with-stream <span style="color:#ae81ff">\
-</span></span></span><span style="display:flex;"><span><span style="color:#ae81ff"></span>--with-stream_ssl_preread_module <span style="color:#ae81ff">\
-</span></span></span><span style="display:flex;"><span><span style="color:#ae81ff"></span>--with-http_ssl_module <span style="color:#ae81ff">\
-</span></span></span><span style="display:flex;"><span><span style="color:#ae81ff"></span>--with-http_stub_status_module <span style="color:#ae81ff">\
-</span></span></span><span style="display:flex;"><span><span style="color:#ae81ff"></span>--with-http_realip_module <span style="color:#ae81ff">\
-</span></span></span><span style="display:flex;"><span><span style="color:#ae81ff"></span>--with-http_dav_module <span style="color:#ae81ff">\
-</span></span></span><span style="display:flex;"><span><span style="color:#ae81ff"></span>--with-http_gzip_static_module <span style="color:#ae81ff">\
-</span></span></span><span style="display:flex;"><span><span style="color:#ae81ff"></span>--with-http_v2_module <span style="color:#ae81ff">\
-</span></span></span><span style="display:flex;"><span><span style="color:#ae81ff"></span>--with-pcre <span style="color:#ae81ff">\
-</span></span></span><span style="display:flex;"><span><span style="color:#ae81ff"></span>--with-pcre<span style="color:#f92672">=</span>/usr/local/src/pcre-8.45
+</span></span></span><span style="display:flex;"><span>--user<span style="color:#f92672">=</span>www <span style="color:#ae81ff">\
+</span></span></span><span style="display:flex;"><span>--group<span style="color:#f92672">=</span>www <span style="color:#ae81ff">\
+</span></span></span><span style="display:flex;"><span>--prefix<span style="color:#f92672">=</span>/usr/local/nginx <span style="color:#ae81ff">\
+</span></span></span><span style="display:flex;"><span>--with-stream <span style="color:#ae81ff">\
+</span></span></span><span style="display:flex;"><span>--with-stream_ssl_preread_module <span style="color:#ae81ff">\
+</span></span></span><span style="display:flex;"><span>--with-http_ssl_module <span style="color:#ae81ff">\
+</span></span></span><span style="display:flex;"><span>--with-http_stub_status_module <span style="color:#ae81ff">\
+</span></span></span><span style="display:flex;"><span>--with-http_realip_module <span style="color:#ae81ff">\
+</span></span></span><span style="display:flex;"><span>--with-http_dav_module <span style="color:#ae81ff">\
+</span></span></span><span style="display:flex;"><span>--with-http_gzip_static_module <span style="color:#ae81ff">\
+</span></span></span><span style="display:flex;"><span>--with-http_v2_module <span style="color:#ae81ff">\
+</span></span></span><span style="display:flex;"><span>--with-pcre <span style="color:#ae81ff">\
+</span></span></span><span style="display:flex;"><span>--with-pcre<span style="color:#f92672">=</span>/usr/local/src/pcre-8.45
 </span></span><span style="display:flex;"><span>
 </span></span><span style="display:flex;"><span><span style="color:#75715e"># Compile and install</span>
 </span></span><span style="display:flex;"><span>make <span style="color:#f92672">&amp;&amp;</span> make install
@@ -404,11 +305,11 @@ nginx -s reload install in CentOS Install compilation tools and library files yu
 <ol>
 <li>
 <p>Create the nginx.service file in the system services directory</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-shell" data-lang="shell"><span style="display:flex;"><span>vi /usr/lib/systemd/system/nginx.service
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-shell" data-lang="shell"><span style="display:flex;"><span>vi /usr/lib/systemd/system/nginx.service
 </span></span></code></pre></div></li>
 <li>
 <p>Write in the following</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-text" data-lang="text"><span style="display:flex;"><span>[Unit]
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-text" data-lang="text"><span style="display:flex;"><span>[Unit]
 </span></span><span style="display:flex;"><span>Description=nginx
 </span></span><span style="display:flex;"><span>After=network.target
 </span></span><span style="display:flex;"><span>
@@ -437,7 +338,7 @@ nginx -s reload install in CentOS Install compilation tools and library files yu
 </li>
 <li>
 <p>Set boot-up</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-shell" data-lang="shell"><span style="display:flex;"><span>systemctl enable nginx.service
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-shell" data-lang="shell"><span style="display:flex;"><span>systemctl enable nginx.service
 </span></span></code></pre></div><p>A reboot of the server is required after this step for successful configuration.</p>
 </li>
 </ol>
@@ -448,20 +349,20 @@ nginx -s reload install in CentOS Install compilation tools and library files yu
 <li><code>/var/log/nginx</code> The default log directory of the nginx server</li>
 </ul>
 <h3 id="configuration-file-structure">Configuration file structure</h3>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-nginx" data-lang="nginx"><span style="display:flex;"><span><span style="color:#66d9ef">...</span>              <span style="color:#75715e">#Global block
-</span></span></span><span style="display:flex;"><span><span style="color:#75715e"></span>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-nginx" data-lang="nginx"><span style="display:flex;"><span><span style="color:#66d9ef">...</span>              <span style="color:#75715e">#Global block
+</span></span></span><span style="display:flex;"><span>
 </span></span><span style="display:flex;"><span><span style="color:#e6db74">events</span> {         <span style="color:#75715e">#events block
-</span></span></span><span style="display:flex;"><span><span style="color:#75715e"></span>   <span style="color:#f92672">...</span>
+</span></span></span><span style="display:flex;"><span>   <span style="color:#f92672">...</span>
 </span></span><span style="display:flex;"><span><span style="color:#960050;background-color:#1e0010">}</span>
 </span></span><span style="display:flex;"><span>
 </span></span><span style="display:flex;"><span><span style="color:#e6db74">http</span>      <span style="color:#75715e">#http block
-</span></span></span><span style="display:flex;"><span><span style="color:#75715e"></span>{
+</span></span></span><span style="display:flex;"><span>{
 </span></span><span style="display:flex;"><span>    <span style="color:#f92672">...</span>
 </span></span><span style="display:flex;"><span>    <span style="color:#e6db74">server</span>        <span style="color:#75715e">#server blocks
-</span></span></span><span style="display:flex;"><span><span style="color:#75715e"></span>    {
+</span></span></span><span style="display:flex;"><span>    {
 </span></span><span style="display:flex;"><span>        <span style="color:#f92672">...</span>
 </span></span><span style="display:flex;"><span>        <span style="color:#e6db74">location</span> <span style="color:#e6db74">[PATTERN]</span>   <span style="color:#75715e">#location blocks
-</span></span></span><span style="display:flex;"><span><span style="color:#75715e"></span>        {
+</span></span></span><span style="display:flex;"><span>        {
 </span></span><span style="display:flex;"><span>            <span style="color:#f92672">...</span>
 </span></span><span style="display:flex;"><span>        <span style="color:#960050;background-color:#1e0010">}</span>
 </span></span><span style="display:flex;"><span>        <span style="color:#e6db74">location</span> <span style="color:#e6db74">[PATTERN]</span>
@@ -485,75 +386,33 @@ nginx -s reload install in CentOS Install compilation tools and library files yu
 <p>Official documentation: <a href="https://docs.nginx.com/nginx/">Link</a></p>
 </section>
 
-  
-  
-  <footer class="mt-12 flex flex-wrap">
-     
-    <a
-      class="mb-1.5 mr-1.5 rounded-lg bg-black/[3%] px-5 py-1.5 no-underline dark:bg-white/[8%]"
+  <footer class="mt-12 flex flex-wrap"><a
+      class="mb-1.5 rounded-lg bg-black/[3%] px-5 py-1 no-underline hover:bg-black/[6%] ltr:mr-1.5 rtl:ml-1.5 dark:bg-white/[8%] dark:hover:bg-white/[12%]"
       href="/tags/software"
       >software</a
-    >
-    
-  </footer>
-  
-
-  
-  
-  
-  
-  <nav class="mt-24 flex rounded-lg bg-black/[3%] text-lg dark:bg-white/[8%]">
-    
-    <a
-      class="flex w-1/2 items-center rounded-l-md p-6 pr-3 font-semibold no-underline hover:bg-black/[2%] dark:hover:bg-white/[3%]"
-      href="/en/article/how-to-mount-host-folder-in-vmware-20.04-on-windows/"
-      ><span class="mr-1.5">←</span><span>How to mount host folder in VMware 20.04 on Windows.</span></a
-    >
-    
-    
-    <a
-      class="ml-auto flex w-1/2 items-center justify-end rounded-r-md p-6 pl-3 font-semibold no-underline hover:bg-black/[2%] dark:hover:bg-white/[3%]"
+    ></footer><nav
+    class="mt-24 flex overflow-hidden rounded-xl bg-black/[3%] text-lg leading-[1.2]! *:flex *:w-1/2 *:items-center *:p-5 *:font-medium *:no-underline dark:bg-white/[8%] [&>*:hover]:bg-black/[2%] dark:[&>*:hover]:bg-white/[3%]"
+  ><a class="ltr:pr-3 rtl:pl-3" href="/en/article/how-to-mount-host-folder-in-vmware-20.04-on-windows/"
+      ><span class="ltr:mr-1.5 rtl:ml-1.5">←</span><span>How to mount host folder in VMware 20.04 on Windows.</span></a
+    ><a
+      class="justify-end pl-3 ltr:ml-auto rtl:mr-auto"
       href="/en/article/docker-tutorial/"
-      ><span>Docker tutorial</span><span class="ml-1.5">→</span></a
-    >
-    
-  </nav>
-  
-  
-
-  
-  
-
-  
-  
-
-  
-
-
-  
-</article>
-
-
-    </main>
-
-    <footer
-  class="opaco mx-auto flex h-[4.5rem] max-w-3xl items-center px-8 text-[0.9em] opacity-60"
+      ><span>Docker tutorial</span><span class="ltr:ml-1.5 rtl:mr-1.5">→</span></a
+    ></nav></article></main><footer
+  class="mx-auto flex h-[4.5rem] max-w-(--w) items-center px-8 text-xs tracking-wider uppercase opacity-60"
 >
-  <div class="mr-auto">
-    &copy; 2024
-    <a class="link" href="/">Tian Jiale&#39;s Blog</a>
-  </div>
+  <div class="mr-auto">&copy;2026
+    <a class="link" href="/">Tian Jiale&#39;s Blog</a></div>
   <a class="link mx-6" href="https://gohugo.io/" rel="noopener" target="_blank"
-    >Powered by Hugo️️</a
+    >powered by hugo️️</a
   >️
   <a
     class="link"
     href="https://github.com/nanxiaobei/hugo-paper"
     rel="noopener"
     target="_blank"
-    >✎ Paper</a
+    >hugo-paper</a
   >
 </footer>
-
-  </body>
+</body>
 </html>

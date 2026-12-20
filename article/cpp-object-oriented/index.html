@@ -6,42 +6,12 @@
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 <html
   class="not-ready lg:text-base"
-  style="--bg: #faf8f1"
+  style="--bg:#faf8f1"
   lang="zh-cn"
->
-  <head>
+  dir="ltr"
+><head>
   <meta charset="utf-8" />
   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
   <meta
@@ -55,57 +25,37 @@
   
   <meta name="theme-color" />
 
-  
-  
-  
-  
-  <meta name="description" content="引用 引用： int n = 4; int &amp; r = n; // r引用了n,r的类型是int &amp; 某个变量的引用，等价与这个变量，相当于这个变量的别名 常引用： int n=4; const int &amp; r = n; // r" />
-  <meta name="author" content="Tian Jiale" />
-  
+  <meta name="description" content="引用
+引用：
+int n = 4;
+int &amp; r = n; // r引用了n,r的类型是int &amp;
+某个变量的引用，等价与这个变量，相当于这个变量的别名
+常引用：
+int n=4;
+const int &amp; r = n; // r的类型是const int &amp;
+r = 200; // 编译错误
+n = 300; // 编译正确
+不能通过常引用去修改引用的内容" />
+  <meta name="author" content="Tian Jiale&#39;s Blog" /><link
+    rel="preload stylesheet"
+    as="style"
+    href="/main.min.71a71e4bb7905b20072dde1c67299e252e8781f59045167d43a7102d5da4e040.css"
+    integrity="sha256-caceS7eQWyAHLd4cZymeJS6HgfWQRRZ9Q6cQLV2k4EA="
+    crossorigin="anonymous"
+  />
 
-  
-  
-  
-  
-  
-  
-  <link rel="preload stylesheet" as="style" href="/main.min.css" />
-
-  
-  
-  
-  
   
   <link rel="preload" as="image" href="/theme.png" />
 
-  
-  
-  
-  
   <link rel="preload" as="image" href="https://static.aecra.cn/avatar.png" />
-  
-  
 
-  
-  
   <link rel="preload" as="image" href="/github.svg" />
-  
-  
 
-  
-  
   <script
     defer
     src="/highlight.min.js"
-    onload="hljs.initHighlightingOnLoad();"
-  ></script>
-  
-
-  
-  
-  
-  
-<link
+    onload="hljs.initHighlightingOnLoad()"
+  ></script><link
   rel="stylesheet"
   href="https://cdn.jsdelivr.net/npm/katex@0.16.7/dist/katex.min.css"
   integrity="sha384-3UiQGuEI4TTMaFmGIZumfRPtfKQ3trwQE2JgosJxCnGmQpL/lJdjpcHkaaFwHlcI"
@@ -122,10 +72,7 @@
   src="https://cdn.jsdelivr.net/npm/katex@0.16.7/dist/contrib/auto-render.min.js"
   integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
   crossorigin="anonymous"
-></script>
-
-
-<script>
+></script><script>
   document.addEventListener('DOMContentLoaded', () =>
     renderMathInElement(document.body, {
       
@@ -140,27 +87,22 @@
   );
 </script>
 
-  
-  
-  
 
   
-  <link rel="icon" href="/favicon.ico" />
-  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <link
+    rel="icon"
+    href="/favicon.ico"
+  />
+  <link
+    rel="apple-touch-icon"
+    href="/apple-touch-icon.png"
+  />
 
-  
-  <meta name="generator" content="Hugo 0.127.0">
-
-  
-  
-  
-  
-  
-    
+  <meta name="generator" content="Hugo 0.172.4">
       <script async src="https://www.googletagmanager.com/gtag/js?id=G-V4ML7JFB21"></script>
       <script>
         var doNotTrack = false;
-        if ( false ) {
+        if ( true ) {
           var dnt = (navigator.doNotTrack || window.doNotTrack || navigator.msDoNotTrack);
           var doNotTrack = (dnt == "1" || dnt == "yes");
         }
@@ -171,66 +113,51 @@
           gtag('config', 'G-V4ML7JFB21');
         }
       </script>
-    
-  
+	<meta itemprop="name" content="C&#43;&#43; 面向对象">
+	<meta itemprop="description" content="本文是学习 C&#43;&#43; 面向对象时的学习笔记。">
+	<meta itemprop="datePublished" content="2021-02-16T20:01:41+00:00">
+	<meta itemprop="dateModified" content="2021-02-16T20:01:41+00:00">
+	<meta itemprop="wordCount" content="7201">
+	<meta itemprop="keywords" content="C&#43;&#43;"><meta property="og:url" content="/article/cpp-object-oriented/">
+	<meta property="og:site_name" content="Tian Jiale&#39;s Blog">
+	<meta property="og:title" content="C&#43;&#43; 面向对象">
+	<meta property="og:description" content="本文是学习 C&#43;&#43; 面向对象时的学习笔记。">
+	<meta property="og:locale" content="zh_cn">
+	<meta property="og:type" content="article">
+		<meta property="article:section" content="post">
+		<meta property="article:published_time" content="2021-02-16T20:01:41+00:00">
+		<meta property="article:modified_time" content="2021-02-16T20:01:41+00:00">
+		<meta property="article:tag" content="C&#43;&#43;">
 
+	<meta name="twitter:card" content="summary">
+	<meta name="twitter:title" content="C&#43;&#43; 面向对象">
+	<meta name="twitter:description" content="本文是学习 C&#43;&#43; 面向对象时的学习笔记。">
 
-  
-  
-  <meta itemprop="name" content="C&#43;&#43; 面向对象">
-  <meta itemprop="description" content="本文是学习 C&#43;&#43; 面向对象时的学习笔记。">
-  <meta itemprop="datePublished" content="2021-02-16T20:01:41+00:00">
-  <meta itemprop="dateModified" content="2021-02-16T20:01:41+00:00">
-  <meta itemprop="wordCount" content="7201">
-  <meta itemprop="keywords" content="C&#43;&#43;">
-  
-  <meta property="og:url" content="/article/cpp-object-oriented/">
-  <meta property="og:site_name" content="Tian Jiale&#39;s Blog">
-  <meta property="og:title" content="C&#43;&#43; 面向对象">
-  <meta property="og:description" content="本文是学习 C&#43;&#43; 面向对象时的学习笔记。">
-  <meta property="og:locale" content="zh_cn">
-  <meta property="og:type" content="article">
-    <meta property="article:section" content="post">
-    <meta property="article:published_time" content="2021-02-16T20:01:41+00:00">
-    <meta property="article:modified_time" content="2021-02-16T20:01:41+00:00">
-    <meta property="article:tag" content="C&#43;&#43;">
-
-  
-  
-  <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="C&#43;&#43; 面向对象">
-  <meta name="twitter:description" content="本文是学习 C&#43;&#43; 面向对象时的学习笔记。">
-
-  
-  
-  
   <link rel="canonical" href="/article/cpp-object-oriented/" />
-  
-  
 </head>
-
-  <body class="text-black duration-200 ease-out dark:text-white">
-    <header class="mx-auto flex h-[4.5rem] max-w-3xl px-8 lg:justify-center">
-  <div class="relative z-50 mr-auto flex items-center">
+<body
+    class="bg-(--bg) text-black antialiased duration-200 ease-out [-webkit-tap-highlight-color:transparent] dark:text-white"
+  ><header
+  class="mx-auto flex h-[4.5rem] max-w-(--w) px-8 whitespace-nowrap lg:justify-center"
+>
+  <div class="relative z-50 flex items-center ltr:mr-auto rtl:ml-auto">
     <a
-      class="-translate-x-[1px] -translate-y-[1px] text-2xl font-semibold"
+      class="-translate-y-[1px] text-2xl font-medium"
       href="/"
       >Tian Jiale&#39;s Blog</a
     >
     <div
-      class="btn-dark text-[0] ml-4 h-6 w-6 shrink-0 cursor-pointer [background:url(./theme.png)_left_center/_auto_theme('spacing.6')_no-repeat] [transition:_background-position_0.4s_steps(5)] dark:[background-position:right]"
+      class="btn-dark text-[0px] ltr:ml-4 rtl:mr-4 h-6 w-6 shrink-0 cursor-pointer [background:url(./theme.png)_left_center/_auto_theme('spacing.6')_no-repeat] [transition:_background-position_0.4s_steps(5)] dark:[background-position:right]"
       role="button"
       aria-label="Dark"
     ></div>
   </div>
 
   <div
-    class="btn-menu relative z-50 -mr-8 flex h-[4.5rem] w-[5rem] shrink-0 cursor-pointer flex-col items-center justify-center gap-2.5 lg:hidden"
+    class="btn-menu relative z-50 flex h-[4.5rem] w-[5rem] shrink-0 cursor-pointer flex-col items-center justify-center gap-2.5 lg:hidden ltr:-mr-8 rtl:-ml-8"
     role="button"
     aria-label="Menu"
   ></div>
-
-  
 
   <script>
     
@@ -249,7 +176,7 @@
     const metaTheme = document.querySelector('meta[name="theme-color"]');
     const lightBg = '#faf8f1'.replace(/"/g, '');
     const setDark = (isDark) => {
-      metaTheme.setAttribute('content', isDark ? '#000' : lightBg);
+      metaTheme.setAttribute('content', isDark ? "rgb(0 0 0 / 85%)" : lightBg);
       htmlClass[isDark ? 'add' : 'remove']('dark');
       localStorage.setItem('dark', isDark);
     };
@@ -276,79 +203,46 @@
   </script>
 
   <div
-    class="nav-wrapper fixed inset-x-0 top-full z-40 flex h-full select-none flex-col justify-center pb-16 duration-200 dark:bg-black lg:static lg:h-auto lg:flex-row lg:!bg-transparent lg:pb-0 lg:transition-none"
-  >
-    
-    
-    <nav class="lg:ml-12 lg:flex lg:flex-row lg:items-center lg:space-x-6">
-      
-      <a
-        class="block text-center text-2xl leading-[5rem] lg:text-base lg:font-normal"
+    class="nav-wrapper fixed inset-x-0 top-full z-40 flex h-full flex-col justify-center bg-(--bg) pb-16 duration-200 select-none lg:static lg:h-auto lg:flex-row lg:bg-transparent! lg:pb-0 lg:transition-none"
+  ><nav
+      class="lg:ml-12 lg:flex lg:flex-row lg:items-center lg:space-x-10 rtl:space-x-reverse"
+    ><a
+        class="block text-center text-xl leading-[5rem] lg:text-base lg:font-normal"
         href="/about/"
         >关 于</a
-      >
-      
-      <a
-        class="block text-center text-2xl leading-[5rem] lg:text-base lg:font-normal"
+      ><a
+        class="block text-center text-xl leading-[5rem] lg:text-base lg:font-normal"
         href="/link/"
         >友 链</a
-      >
-      
-    </nav>
-    
-
-    
-    <nav
-      class="mt-12 flex justify-center space-x-10 dark:invert lg:ml-12 lg:mt-0 lg:items-center lg:space-x-6"
+      ></nav><nav
+      class="mt-12 flex justify-center space-x-10 lg:mt-0 lg:items-center ltr:lg:ml-14 rtl:space-x-reverse rtl:lg:mr-14 dark:invert"
     >
-      
       <a
-        class="h-8 w-8 text-[0] [background:var(--url)_center_center/cover_no-repeat] lg:h-6 lg:w-6"
+        class="h-7 w-7 text-[0px] [background:var(--url)_center_center/cover_no-repeat] lg:h-6 lg:w-6"
         style="--url: url(./github.svg)"
         href="https://github.com/aecra"
         target="_blank"
         rel="me"
-      >
-        github
-      </a>
-      
+      >github</a>
     </nav>
-    
   </div>
 </header>
-
-
-    <main
-      class="prose prose-neutral relative mx-auto min-h-[calc(100%-9rem)] max-w-3xl px-8 pb-16 pt-12 dark:prose-invert"
-    >
-      
-
-<article>
-  <header class="mb-16">
-    <h1 class="!my-0 pb-2.5">C&#43;&#43; 面向对象</h1>
-
-    
-    <div class="text-sm antialiased opacity-60">
-      
-      <time>Feb 16, 2021</time>
-      
-      
-      
-      
-    </div>
-    
-  </header>
+<main
+      class="prose prose-neutral dark:prose-invert relative mx-auto min-h-[calc(100vh-9rem)] max-w-(--w) px-8 pt-14 pb-16"
+    ><article>
+  <header class="mb-14">
+    <h1 class="my-0! pb-2.5">C&#43;&#43; 面向对象</h1><div class="text-xs antialiased opacity-60"><time>Feb 16, 2021</time></div></header>
 
   <section><h2 id="引用">引用</h2>
 <p><strong>引用：</strong></p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-c++" data-lang="c++"><span style="display:flex;"><span><span style="color:#66d9ef">int</span> n <span style="color:#f92672">=</span> <span style="color:#ae81ff">4</span>;
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-c++" data-lang="c++"><span style="display:flex;"><span><span style="color:#66d9ef">int</span> n <span style="color:#f92672">=</span> <span style="color:#ae81ff">4</span>;
 </span></span><span style="display:flex;"><span><span style="color:#66d9ef">int</span> <span style="color:#f92672">&amp;</span> r <span style="color:#f92672">=</span> n; <span style="color:#75715e">// r引用了n,r的类型是int &amp;
 </span></span></span></code></pre></div><p>某个变量的引用，等价与这个变量，相当于这个变量的别名</p>
 <p><strong>常引用：</strong></p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-c++" data-lang="c++"><span style="display:flex;"><span><span style="color:#66d9ef">int</span> n<span style="color:#f92672">=</span><span style="color:#ae81ff">4</span>;
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-c++" data-lang="c++"><span style="display:flex;"><span><span style="color:#66d9ef">int</span> n<span style="color:#f92672">=</span><span style="color:#ae81ff">4</span>;
 </span></span><span style="display:flex;"><span><span style="color:#66d9ef">const</span> <span style="color:#66d9ef">int</span> <span style="color:#f92672">&amp;</span> r <span style="color:#f92672">=</span> n; <span style="color:#75715e">// r的类型是const int &amp;
-</span></span></span><span style="display:flex;"><span><span style="color:#75715e"></span>r <span style="color:#f92672">=</span> <span style="color:#ae81ff">200</span>; <span style="color:#75715e">// 编译错误
-</span></span></span><span style="display:flex;"><span><span style="color:#75715e"></span>n <span style="color:#f92672">=</span> <span style="color:#ae81ff">300</span>; <span style="color:#75715e">// 编译正确
+</span></span></span><span style="display:flex;"><span>r <span style="color:#f92672">=</span> <span style="color:#ae81ff">200</span>; <span style="color:#75715e">// 编译错误
+</span></span></span><span style="display:flex;"><span>n <span style="color:#f92672">=</span> <span style="color:#ae81ff">300</span>; <span style="color:#75715e">// 编译正确
 </span></span></span></code></pre></div><p>不能通过常引用去修改引用的内容</p>
 <p><strong>常引用和非常引用的转换：</strong></p>
 <p>const T &amp;和 T &amp;是不同的类型！！！</p>
@@ -356,61 +250,61 @@
 <p>const T &amp;类型的常变量和 const T &amp;类型的引用则不能用来初始化 T &amp;类型的引用，除非进行强制类型转换。</p>
 <h2 id="const-关键字">const 关键字</h2>
 <p><strong>定义常量：</strong></p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-c++" data-lang="c++"><span style="display:flex;"><span><span style="color:#66d9ef">const</span> <span style="color:#66d9ef">int</span> ML <span style="color:#f92672">=</span> <span style="color:#ae81ff">100</span>;
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-c++" data-lang="c++"><span style="display:flex;"><span><span style="color:#66d9ef">const</span> <span style="color:#66d9ef">int</span> ML <span style="color:#f92672">=</span> <span style="color:#ae81ff">100</span>;
 </span></span><span style="display:flex;"><span><span style="color:#66d9ef">const</span> string NAME <span style="color:#f92672">=</span> <span style="color:#e6db74">&#34;Tom&#34;</span>;
 </span></span></code></pre></div><p><strong>定义常量指针：</strong></p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-c++" data-lang="c++"><span style="display:flex;"><span><span style="color:#75715e">// 不可通过常量指针修改其指向的内容
-</span></span></span><span style="display:flex;"><span><span style="color:#75715e"></span><span style="color:#66d9ef">int</span> n, m;
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-c++" data-lang="c++"><span style="display:flex;"><span><span style="color:#75715e">// 不可通过常量指针修改其指向的内容
+</span></span></span><span style="display:flex;"><span><span style="color:#66d9ef">int</span> n, m;
 </span></span><span style="display:flex;"><span><span style="color:#66d9ef">const</span> <span style="color:#66d9ef">int</span> <span style="color:#f92672">*</span>p <span style="color:#f92672">=</span> <span style="color:#f92672">&amp;</span>n;
 </span></span><span style="display:flex;"><span><span style="color:#f92672">*</span>p <span style="color:#f92672">=</span> <span style="color:#ae81ff">5</span>; <span style="color:#75715e">// 编译错误
-</span></span></span><span style="display:flex;"><span><span style="color:#75715e"></span>n <span style="color:#f92672">=</span> <span style="color:#ae81ff">4</span>; <span style="color:#75715e">// OK
-</span></span></span><span style="display:flex;"><span><span style="color:#75715e"></span>p <span style="color:#f92672">=</span> <span style="color:#f92672">&amp;</span>m; <span style="color:#75715e">// ok,常量指针的指向可以变化
+</span></span></span><span style="display:flex;"><span>n <span style="color:#f92672">=</span> <span style="color:#ae81ff">4</span>; <span style="color:#75715e">// OK
+</span></span></span><span style="display:flex;"><span>p <span style="color:#f92672">=</span> <span style="color:#f92672">&amp;</span>m; <span style="color:#75715e">// ok,常量指针的指向可以变化
 </span></span></span></code></pre></div><p>常量指针不能赋值给非常量指针，反过来可以</p>
 <p>通过强制类型转换(int *)可以将常量指针赋值给非常量指针</p>
 <p>应用：</p>
 <p>函数参数为常量指针，可避免内部不小心改变参数指针所指地方的内容</p>
 <p><strong>定义常引用：</strong></p>
 <p>不能通过常引用去修改引用的变量</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-c++" data-lang="c++"><span style="display:flex;"><span><span style="color:#66d9ef">int</span> n;
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-c++" data-lang="c++"><span style="display:flex;"><span><span style="color:#66d9ef">int</span> n;
 </span></span><span style="display:flex;"><span><span style="color:#66d9ef">const</span> <span style="color:#66d9ef">int</span> <span style="color:#f92672">&amp;</span> r <span style="color:#f92672">=</span> n;
 </span></span><span style="display:flex;"><span>r <span style="color:#f92672">=</span> <span style="color:#ae81ff">5</span>;<span style="color:#75715e">// 错误
-</span></span></span><span style="display:flex;"><span><span style="color:#75715e"></span>n <span style="color:#f92672">=</span> <span style="color:#ae81ff">4</span>;<span style="color:#75715e">// 正确
+</span></span></span><span style="display:flex;"><span>n <span style="color:#f92672">=</span> <span style="color:#ae81ff">4</span>;<span style="color:#75715e">// 正确
 </span></span></span></code></pre></div><h2 id="动态内存分配">动态内存分配</h2>
 <h3 id="使用-new-运算符分配存储空间">使用 new 运算符分配存储空间</h3>
 <p>1.分配一个变量</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-c++" data-lang="c++"><span style="display:flex;"><span>P <span style="color:#f92672">=</span> <span style="color:#66d9ef">new</span> T;
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-c++" data-lang="c++"><span style="display:flex;"><span>P <span style="color:#f92672">=</span> <span style="color:#66d9ef">new</span> T;
 </span></span></code></pre></div><p>T 是任意类型名，P 是类型为 T*的指针</p>
 <p>动态分配出一片大小为 sizeof(T)字节的内存空间，并且将该内存空间的起始地址赋值给 P。例：</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-c++" data-lang="c++"><span style="display:flex;"><span><span style="color:#66d9ef">int</span> <span style="color:#f92672">*</span>pn;
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-c++" data-lang="c++"><span style="display:flex;"><span><span style="color:#66d9ef">int</span> <span style="color:#f92672">*</span>pn;
 </span></span><span style="display:flex;"><span>pn <span style="color:#f92672">=</span> <span style="color:#66d9ef">new</span> <span style="color:#66d9ef">int</span>;
 </span></span><span style="display:flex;"><span><span style="color:#f92672">*</span>pn <span style="color:#f92672">=</span> <span style="color:#ae81ff">5</span>;
 </span></span></code></pre></div><p>2.分配一个数组</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-c++" data-lang="c++"><span style="display:flex;"><span>P <span style="color:#f92672">=</span> <span style="color:#66d9ef">new</span> T[N];
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-c++" data-lang="c++"><span style="display:flex;"><span>P <span style="color:#f92672">=</span> <span style="color:#66d9ef">new</span> T[N];
 </span></span></code></pre></div><p>T：任意类型名</p>
 <p>P：类型为 T*的指针</p>
 <p>N：要分配的数组元素的个数，可以是整形表达式</p>
 <p>动态分配出一片大小为 sizeof(T)*N 字节的内存空间，并且将该内存空间的起始地址赋值给 P。</p>
 <h3 id="使用-delete-释放分配出的空间">使用 delete 释放分配出的空间</h3>
 <p>1.释放一个变量</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-c++" data-lang="c++"><span style="display:flex;"><span><span style="color:#66d9ef">int</span> <span style="color:#f92672">*</span>p <span style="color:#f92672">=</span> <span style="color:#66d9ef">new</span> <span style="color:#66d9ef">int</span>;
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-c++" data-lang="c++"><span style="display:flex;"><span><span style="color:#66d9ef">int</span> <span style="color:#f92672">*</span>p <span style="color:#f92672">=</span> <span style="color:#66d9ef">new</span> <span style="color:#66d9ef">int</span>;
 </span></span><span style="display:flex;"><span><span style="color:#f92672">*</span>p <span style="color:#f92672">=</span> <span style="color:#ae81ff">5</span>;
 </span></span><span style="display:flex;"><span><span style="color:#66d9ef">delete</span> p;
 </span></span><span style="display:flex;"><span><span style="color:#66d9ef">delete</span> p; <span style="color:#75715e">// 异常，一片空间不能被delete多次
 </span></span></span></code></pre></div><p>2.释放一个数组</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-c++" data-lang="c++"><span style="display:flex;"><span><span style="color:#66d9ef">int</span> <span style="color:#f92672">*</span>p <span style="color:#f92672">=</span> now <span style="color:#66d9ef">int</span>[<span style="color:#ae81ff">10</span>];
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-c++" data-lang="c++"><span style="display:flex;"><span><span style="color:#66d9ef">int</span> <span style="color:#f92672">*</span>p <span style="color:#f92672">=</span> now <span style="color:#66d9ef">int</span>[<span style="color:#ae81ff">10</span>];
 </span></span><span style="display:flex;"><span>p[<span style="color:#ae81ff">0</span>] <span style="color:#f92672">=</span> <span style="color:#ae81ff">1</span>;
 </span></span><span style="display:flex;"><span><span style="color:#66d9ef">delete</span> []p; <span style="color:#75715e">// 该指针必须指向分配出来的数组，[]必须加，否则只释放一个变量的空间，而其余的将无法释放进而形成内存碎片
 </span></span></span></code></pre></div><h2 id="内联函数">内联函数</h2>
 <p>1.函数调用是有时间开销的。如果函数本身只有几条语句，执行非常块，而且函数被反复执行很多次，相比 之下调用函教所产生的这个开销就会显得比较大。</p>
 <p>2.为了减少函数调用的开销，引入了<strong>内联函数机制</strong>。编 译器处理对内朕函数的调用语句时，是将整个函数的 代玛插入到调用语句处，而不会产生调用函数的语句。</p>
 <p>例：</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-c++" data-lang="c++"><span style="display:flex;"><span><span style="color:#66d9ef">inline</span> <span style="color:#a6e22e">MAX</span>(<span style="color:#66d9ef">int</span> a, <span style="color:#66d9ef">int</span> b){
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-c++" data-lang="c++"><span style="display:flex;"><span><span style="color:#66d9ef">inline</span> <span style="color:#a6e22e">MAX</span>(<span style="color:#66d9ef">int</span> a, <span style="color:#66d9ef">int</span> b){
 </span></span><span style="display:flex;"><span>   <span style="color:#66d9ef">if</span>(a <span style="color:#f92672">&gt;</span> b) <span style="color:#66d9ef">return</span> a;
 </span></span><span style="display:flex;"><span>   <span style="color:#66d9ef">return</span> b;
 </span></span><span style="display:flex;"><span>}
 </span></span></code></pre></div><h2 id="函数重载">函数重载</h2>
 <p>一个或多个函数，名字相同，然而参数个数或参数类型不同，这叫作函数的重载。</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-c++" data-lang="c++"><span style="display:flex;"><span><span style="color:#66d9ef">int</span> <span style="color:#a6e22e">MAX</span>(<span style="color:#66d9ef">int</span> n1, <span style="color:#66d9ef">int</span> n2){  }
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-c++" data-lang="c++"><span style="display:flex;"><span><span style="color:#66d9ef">int</span> <span style="color:#a6e22e">MAX</span>(<span style="color:#66d9ef">int</span> n1, <span style="color:#66d9ef">int</span> n2){  }
 </span></span><span style="display:flex;"><span><span style="color:#66d9ef">int</span> <span style="color:#a6e22e">MAX</span>(<span style="color:#66d9ef">double</span> f1, <span style="color:#66d9ef">double</span> f2){  }
 </span></span><span style="display:flex;"><span><span style="color:#66d9ef">int</span> <span style="color:#a6e22e">MAX</span>(<span style="color:#66d9ef">int</span> n1, <span style="color:#66d9ef">int</span> n2, <span style="color:#66d9ef">int</span> n3){  }
 </span></span></code></pre></div><p>函数重载使函数命名简单</p>
@@ -418,11 +312,11 @@
 <p>使用时应避免函数的二义性</p>
 <h2 id="函数的缺省参数">函数的缺省参数</h2>
 <p>C++中，定义函数的时候可以让最右边的连续若干个参数有缺省值，那么调用函数的时候．若相应位置不写参 数，参数就是缺省值。</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-c++" data-lang="c++"><span style="display:flex;"><span><span style="color:#66d9ef">void</span> <span style="color:#a6e22e">func</span>(<span style="color:#66d9ef">int</span> a, <span style="color:#66d9ef">int</span> b <span style="color:#f92672">=</span> <span style="color:#ae81ff">1</span>, <span style="color:#66d9ef">int</span> c <span style="color:#f92672">=</span> <span style="color:#ae81ff">1</span>){  }
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-c++" data-lang="c++"><span style="display:flex;"><span><span style="color:#66d9ef">void</span> <span style="color:#a6e22e">func</span>(<span style="color:#66d9ef">int</span> a, <span style="color:#66d9ef">int</span> b <span style="color:#f92672">=</span> <span style="color:#ae81ff">1</span>, <span style="color:#66d9ef">int</span> c <span style="color:#f92672">=</span> <span style="color:#ae81ff">1</span>){  }
 </span></span><span style="display:flex;"><span>
 </span></span><span style="display:flex;"><span>func(<span style="color:#ae81ff">10</span>); <span style="color:#75715e">// 等效于func(10,1,1)
-</span></span></span><span style="display:flex;"><span><span style="color:#75715e"></span>func(<span style="color:#ae81ff">10</span>,<span style="color:#ae81ff">4</span>); <span style="color:#75715e">// 等效于func(10,4,1)
-</span></span></span><span style="display:flex;"><span><span style="color:#75715e"></span>func(<span style="color:#ae81ff">10</span>,<span style="color:#ae81ff">4</span>,<span style="color:#ae81ff">7</span>);
+</span></span></span><span style="display:flex;"><span>func(<span style="color:#ae81ff">10</span>,<span style="color:#ae81ff">4</span>); <span style="color:#75715e">// 等效于func(10,4,1)
+</span></span></span><span style="display:flex;"><span>func(<span style="color:#ae81ff">10</span>,<span style="color:#ae81ff">4</span>,<span style="color:#ae81ff">7</span>);
 </span></span><span style="display:flex;"><span>func(<span style="color:#ae81ff">10</span>, ,<span style="color:#ae81ff">7</span>); <span style="color:#75715e">// 不行，只能最右边的连续若干个参数缺省
 </span></span></span></code></pre></div><p>函数参数可缺省的目的在于提高程序的可扩充性</p>
 <p>在函数拓展时，只需增设缺省函数，原程序就不必修改</p>
@@ -436,7 +330,7 @@
 </li>
 <li>
 <p>实例</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-c++" data-lang="c++"><span style="display:flex;"><span><span style="color:#66d9ef">class</span> <span style="color:#a6e22e">student</span>{
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-c++" data-lang="c++"><span style="display:flex;"><span><span style="color:#66d9ef">class</span> <span style="color:#a6e22e">student</span>{
 </span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">public</span><span style="color:#f92672">:</span>
 </span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">int</span> age;
 </span></span><span style="display:flex;"><span>    string name;
@@ -448,10 +342,10 @@
 </span></span><span style="display:flex;"><span>      name <span style="color:#f92672">=</span> name_;
 </span></span><span style="display:flex;"><span>    }
 </span></span><span style="display:flex;"><span>}; <span style="color:#75715e">// 必须有分号
-</span></span></span><span style="display:flex;"><span><span style="color:#75715e"></span>
+</span></span></span><span style="display:flex;"><span>
 </span></span><span style="display:flex;"><span><span style="color:#66d9ef">int</span> <span style="color:#a6e22e">main</span>(){
 </span></span><span style="display:flex;"><span>  student A;<span style="color:#75715e">// A是一个对象
-</span></span></span><span style="display:flex;"><span><span style="color:#75715e"></span>  <span style="color:#66d9ef">return</span> <span style="color:#ae81ff">0</span>;
+</span></span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">return</span> <span style="color:#ae81ff">0</span>;
 </span></span><span style="display:flex;"><span>}
 </span></span></code></pre></div></li>
 <li>
@@ -466,14 +360,14 @@
 <li>
 <p>使用类的成员变量和成员函数</p>
 <p>用法一:对象.成员名</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-c++" data-lang="c++"><span style="display:flex;"><span>student A;
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-c++" data-lang="c++"><span style="display:flex;"><span>student A;
 </span></span><span style="display:flex;"><span>A.init(<span style="color:#ae81ff">10</span>, <span style="color:#e6db74">&#34;Tom,1&#34;</span>);
 </span></span><span style="display:flex;"><span>A.name <span style="color:#f92672">=</span> <span style="color:#e6db74">&#34;Jack&#34;</span>;
 </span></span></code></pre></div><p>用法二:指针-&gt;成员名</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-c++" data-lang="c++"><span style="display:flex;"><span>student A;
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-c++" data-lang="c++"><span style="display:flex;"><span>student A;
 </span></span><span style="display:flex;"><span>shudent <span style="color:#f92672">*</span>p <span style="color:#f92672">=</span> <span style="color:#f92672">&amp;</span>A;
 </span></span><span style="display:flex;"><span>p<span style="color:#f92672">-&gt;</span>init(<span style="color:#ae81ff">10</span>, <span style="color:#e6db74">&#34;Tom,1&#34;</span>); <span style="color:#75715e">// init()作用在p指向的对象上
-</span></span></span><span style="display:flex;"><span><span style="color:#75715e"></span>p<span style="color:#f92672">-&gt;</span>name <span style="color:#f92672">=</span> <span style="color:#e6db74">&#34;Tom&#34;</span>;
+</span></span></span><span style="display:flex;"><span>p<span style="color:#f92672">-&gt;</span>name <span style="color:#f92672">=</span> <span style="color:#e6db74">&#34;Tom&#34;</span>;
 </span></span></code></pre></div><p>用法三:引用.成员名</p>
 </li>
 </ol>
@@ -483,7 +377,7 @@
 <p>public：公有成员，可以在任意地方访问</p>
 <p>protected：保护成员</p>
 <p>以上三种关键字出现的次数和先后次序都没有限制。</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-c++" data-lang="c++"><span style="display:flex;"><span><span style="color:#66d9ef">class</span> <span style="color:#a6e22e">className</span>{
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-c++" data-lang="c++"><span style="display:flex;"><span><span style="color:#66d9ef">class</span> <span style="color:#a6e22e">className</span>{
 </span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">private</span><span style="color:#f92672">:</span>
 </span></span><span style="display:flex;"><span>     <span style="color:#960050;background-color:#1e0010">私有成员和属性</span>
 </span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">public</span><span style="color:#960050;background-color:#1e0010">：</span>
@@ -515,7 +409,7 @@
 </li>
 <li>
 <p>例：</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-c++" data-lang="c++"><span style="display:flex;"><span><span style="color:#66d9ef">class</span> <span style="color:#a6e22e">student</span>{
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-c++" data-lang="c++"><span style="display:flex;"><span><span style="color:#66d9ef">class</span> <span style="color:#a6e22e">student</span>{
 </span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">public</span><span style="color:#f92672">:</span>
 </span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">int</span> age;
 </span></span><span style="display:flex;"><span>    string name;
@@ -540,7 +434,7 @@
 <p>不允许有形如 X::X(X)的构造函数</p>
 <p>如果没有定义复制构造函数，那么编译器生成默认复制构造函数。默认的复制构造函数完成复制功能</p>
 <p>例：</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-c++" data-lang="c++"><span style="display:flex;"><span><span style="color:#66d9ef">class</span> <span style="color:#a6e22e">Complex</span>{
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-c++" data-lang="c++"><span style="display:flex;"><span><span style="color:#66d9ef">class</span> <span style="color:#a6e22e">Complex</span>{
 </span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">private</span><span style="color:#f92672">:</span>
 </span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">double</span> real,imag;
 </span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">public</span><span style="color:#f92672">:</span>
@@ -554,7 +448,7 @@
 <ol>
 <li>
 <p>当用一个对象去初始化同类的一个对象时</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-c++" data-lang="c++"><span style="display:flex;"><span>Complex <span style="color:#a6e22e">c2</span>(c1);
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-c++" data-lang="c++"><span style="display:flex;"><span>Complex <span style="color:#a6e22e">c2</span>(c1);
 </span></span><span style="display:flex;"><span>Complex c2 <span style="color:#f92672">=</span> c1; <span style="color:#75715e">// 初始化语句，非赋值语句
 </span></span></span></code></pre></div></li>
 <li>
@@ -572,7 +466,7 @@
 <p>只有一个参数，而且不是复制构造函数的构造函数，一般就可以看作是转换构造函数</p>
 <p>当需要的时候，编译系统会自动调用转换构造函数，建立一个无名的临时对象（或临时变量）</p>
 <p>例：</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-c++" data-lang="c++"><span style="display:flex;"><span><span style="color:#66d9ef">class</span> <span style="color:#a6e22e">Complex</span>{
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-c++" data-lang="c++"><span style="display:flex;"><span><span style="color:#66d9ef">class</span> <span style="color:#a6e22e">Complex</span>{
 </span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">private</span><span style="color:#f92672">:</span>
 </span></span><span style="display:flex;"><span>     <span style="color:#66d9ef">double</span> real, imag;
 </span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">public</span><span style="color:#f92672">:</span>
@@ -581,7 +475,7 @@
 </span></span><span style="display:flex;"><span>     }
 </span></span><span style="display:flex;"><span>};
 </span></span><span style="display:flex;"><span><span style="color:#75715e">// 显式类型转换构造函数：
-</span></span></span><span style="display:flex;"><span><span style="color:#75715e"></span><span style="color:#66d9ef">class</span> <span style="color:#a6e22e">Complex</span>{
+</span></span></span><span style="display:flex;"><span><span style="color:#66d9ef">class</span> <span style="color:#a6e22e">Complex</span>{
 </span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">private</span><span style="color:#f92672">:</span>
 </span></span><span style="display:flex;"><span>     <span style="color:#66d9ef">double</span> real, imag;
 </span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">public</span><span style="color:#f92672">:</span>
@@ -591,14 +485,14 @@
 </span></span><span style="display:flex;"><span>};
 </span></span><span style="display:flex;"><span>Complex c1;
 </span></span><span style="display:flex;"><span>c1 <span style="color:#f92672">=</span> <span style="color:#ae81ff">9</span><span style="color:#f92672">:</span><span style="color:#75715e">// error 9不能被自动转换成一个临时Complex对象
-</span></span></span><span style="display:flex;"><span><span style="color:#75715e"></span>c1 <span style="color:#f92672">=</span> Complex(p);<span style="color:#75715e">// OK
+</span></span></span><span style="display:flex;"><span>c1 <span style="color:#f92672">=</span> Complex(p);<span style="color:#75715e">// OK
 </span></span></span></code></pre></div><h2 id="析构函数">析构函数</h2>
 <p>名字与类名相同，在前面加“~”，没有参数和返回值，一个类<strong>最多只能有一个析构函数</strong></p>
 <p>析构函数<strong>对象消亡时即自动被调用</strong>。可以定义析构函数来在对象消亡前做善后工作，比如释放分配的空间等。</p>
 <p>如果定义类时没写析构函数，则编译器生成缺省析构函数。缺省析构函数什么也不做</p>
 <p>如果定义了析构函数，则编译器不生成缺省的析构函数</p>
 <p>例：</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-c++" data-lang="c++"><span style="display:flex;"><span><span style="color:#66d9ef">class</span> <span style="color:#a6e22e">String</span>{
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-c++" data-lang="c++"><span style="display:flex;"><span><span style="color:#66d9ef">class</span> <span style="color:#a6e22e">String</span>{
 </span></span><span style="display:flex;"><span>  priviate:
 </span></span><span style="display:flex;"><span>     <span style="color:#66d9ef">char</span> <span style="color:#f92672">*</span>p;
 </span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">public</span><span style="color:#f92672">:</span>
@@ -636,29 +530,29 @@
 <p>6.在静态成员函数中，不能访问非静态成员变量，也不能调用非静态成员函数</p>
 <p>7.sizeof 运算符不会计算静态成员变量</p>
 <p>例：</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-c++" data-lang="c++"><span style="display:flex;"><span><span style="color:#66d9ef">class</span> <span style="color:#a6e22e">CRectangle</span>{
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-c++" data-lang="c++"><span style="display:flex;"><span><span style="color:#66d9ef">class</span> <span style="color:#a6e22e">CRectangle</span>{
 </span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">private</span><span style="color:#f92672">:</span>
 </span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">int</span> w, h;
 </span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">static</span> <span style="color:#66d9ef">int</span> nTotalArea; <span style="color:#75715e">// 静态成员变量
-</span></span></span><span style="display:flex;"><span><span style="color:#75715e"></span>    <span style="color:#66d9ef">static</span> <span style="color:#66d9ef">int</span> NtotalNumber; <span style="color:#75715e">// 静态成员变量
-</span></span></span><span style="display:flex;"><span><span style="color:#75715e"></span>  <span style="color:#66d9ef">public</span><span style="color:#f92672">:</span>
+</span></span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">static</span> <span style="color:#66d9ef">int</span> NtotalNumber; <span style="color:#75715e">// 静态成员变量
+</span></span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">public</span><span style="color:#f92672">:</span>
 </span></span><span style="display:flex;"><span>    CRectangle(<span style="color:#66d9ef">int</span> w, <span style="color:#66d9ef">int</span> h);
 </span></span><span style="display:flex;"><span>    <span style="color:#f92672">~</span>CRectangle();
 </span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">static</span> <span style="color:#66d9ef">void</span> <span style="color:#a6e22e">PrintTotal</span>(); <span style="color:#75715e">// 静态成员函数
-</span></span></span><span style="display:flex;"><span><span style="color:#75715e"></span>};
+</span></span></span><span style="display:flex;"><span>};
 </span></span></code></pre></div></li>
 <li>
 <p>访问方法</p>
 <p>1.类名::成员名</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-c++" data-lang="c++"><span style="display:flex;"><span>CRectangle<span style="color:#f92672">::</span>PrintTotal();
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-c++" data-lang="c++"><span style="display:flex;"><span>CRectangle<span style="color:#f92672">::</span>PrintTotal();
 </span></span></code></pre></div><p>2.对象名.成员名</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-c++" data-lang="c++"><span style="display:flex;"><span>CRectangle r;
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-c++" data-lang="c++"><span style="display:flex;"><span>CRectangle r;
 </span></span><span style="display:flex;"><span>r.PrintTotal();
 </span></span></code></pre></div><p>3.指针-&gt;成员名</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-c++" data-lang="c++"><span style="display:flex;"><span>CRectangle <span style="color:#f92672">*</span>p <span style="color:#f92672">=</span> <span style="color:#f92672">&amp;</span>r;
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-c++" data-lang="c++"><span style="display:flex;"><span>CRectangle <span style="color:#f92672">*</span>p <span style="color:#f92672">=</span> <span style="color:#f92672">&amp;</span>r;
 </span></span><span style="display:flex;"><span>p<span style="color:#f92672">-&gt;</span>PrintTotal();
 </span></span></code></pre></div><p>4.引用.成员名</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-c++" data-lang="c++"><span style="display:flex;"><span>CRectangle <span style="color:#f92672">&amp;</span>ref<span style="color:#f92672">=</span>r;
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-c++" data-lang="c++"><span style="display:flex;"><span>CRectangle <span style="color:#f92672">&amp;</span>ref<span style="color:#f92672">=</span>r;
 </span></span><span style="display:flex;"><span><span style="color:#66d9ef">int</span> n <span style="color:#f92672">=</span>ref.nTotalNumber;
 </span></span></code></pre></div></li>
 <li>
@@ -669,7 +563,7 @@
 </li>
 </ol>
 <h2 id="初始化链表">初始化链表</h2>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-c++" data-lang="c++"><span style="display:flex;"><span><span style="color:#66d9ef">class</span> <span style="color:#a6e22e">CTyre</span>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-c++" data-lang="c++"><span style="display:flex;"><span><span style="color:#66d9ef">class</span> <span style="color:#a6e22e">CTyre</span>
 </span></span><span style="display:flex;"><span>{
 </span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">private</span><span style="color:#f92672">:</span>
 </span></span><span style="display:flex;"><span>     <span style="color:#66d9ef">int</span> radius;
@@ -688,7 +582,7 @@
 </li>
 <li>
 <p>实例</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-c++" data-lang="c++"><span style="display:flex;"><span><span style="color:#66d9ef">class</span> <span style="color:#a6e22e">CTyre</span>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-c++" data-lang="c++"><span style="display:flex;"><span><span style="color:#66d9ef">class</span> <span style="color:#a6e22e">CTyre</span>
 </span></span><span style="display:flex;"><span>{
 </span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">private</span><span style="color:#f92672">:</span>
 </span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">int</span> radius;
@@ -709,7 +603,7 @@
 </span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">public</span><span style="color:#f92672">:</span>
 </span></span><span style="display:flex;"><span>    CCar(<span style="color:#66d9ef">int</span> p,<span style="color:#66d9ef">int</span> tr,<span style="color:#66d9ef">int</span> tw)<span style="color:#f92672">:</span>price(p),tyre(tr,w){ }
 </span></span><span style="display:flex;"><span>    <span style="color:#75715e">// tyre使用构造函数初始化，engine使用自动生成的无参构造函数初始化
-</span></span></span><span style="display:flex;"><span><span style="color:#75715e"></span>};
+</span></span></span><span style="display:flex;"><span>};
 </span></span></code></pre></div><p>上例中，如果 CCar 类不定义构造函数，则下面的语句会编译出错：</p>
 <p>CCar car;</p>
 <p>因为编译器不明白 car.tyre 该如何初始化。 car.engine 的初始化没问题，用自动生成的无参构造函数即可。</p>
@@ -732,14 +626,14 @@
 </li>
 <li>
 <p>实例</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-c++" data-lang="c++"><span style="display:flex;"><span><span style="color:#66d9ef">class</span> <span style="color:#a6e22e">Sample</span>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-c++" data-lang="c++"><span style="display:flex;"><span><span style="color:#66d9ef">class</span> <span style="color:#a6e22e">Sample</span>
 </span></span><span style="display:flex;"><span>{
 </span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">public</span> <span style="color:#66d9ef">int</span> value;
 </span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">void</span> <span style="color:#a6e22e">GetValue</span>() <span style="color:#66d9ef">const</span>
 </span></span><span style="display:flex;"><span>  {
 </span></span><span style="display:flex;"><span>    value <span style="color:#f92672">=</span> <span style="color:#ae81ff">0</span>; <span style="color:#75715e">// wrong
-</span></span></span><span style="display:flex;"><span><span style="color:#75715e"></span>    func(); <span style="color:#75715e">// wrong
-</span></span></span><span style="display:flex;"><span><span style="color:#75715e"></span>  }
+</span></span></span><span style="display:flex;"><span>    func(); <span style="color:#75715e">// wrong
+</span></span></span><span style="display:flex;"><span>  }
 </span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">void</span> <span style="color:#a6e22e">func</span>();
 </span></span><span style="display:flex;"><span>  Sample(){}
 </span></span><span style="display:flex;"><span>};
@@ -781,7 +675,7 @@
 </li>
 <li>
 <p>运算符重载的形式</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-c++" data-lang="c++"><span style="display:flex;"><span><span style="color:#960050;background-color:#1e0010">返回值类型</span> <span style="color:#66d9ef">operator</span> <span style="color:#960050;background-color:#1e0010">运算符</span>(<span style="color:#960050;background-color:#1e0010">形参表</span>)
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-c++" data-lang="c++"><span style="display:flex;"><span><span style="color:#960050;background-color:#1e0010">返回值类型</span> <span style="color:#66d9ef">operator</span> <span style="color:#960050;background-color:#1e0010">运算符</span>(<span style="color:#960050;background-color:#1e0010">形参表</span>)
 </span></span><span style="display:flex;"><span>{
 </span></span><span style="display:flex;"><span>}
 </span></span></code></pre></div><p>重载为成员函数时，参数个数为运算符目数减一</p>
@@ -793,7 +687,7 @@
 <li>
 <p>赋值运算符‘=’重载</p>
 <p>“=”只能重载为成员函数</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-c++" data-lang="c++"><span style="display:flex;"><span><span style="color:#66d9ef">class</span> <span style="color:#a6e22e">String</span>{
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-c++" data-lang="c++"><span style="display:flex;"><span><span style="color:#66d9ef">class</span> <span style="color:#a6e22e">String</span>{
 </span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">private</span><span style="color:#f92672">:</span>
 </span></span><span style="display:flex;"><span>        <span style="color:#66d9ef">char</span> <span style="color:#f92672">*</span>str;
 </span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">public</span><span style="color:#f92672">:</span>
@@ -804,7 +698,7 @@
 </span></span><span style="display:flex;"><span>};
 </span></span><span style="display:flex;"><span>String <span style="color:#f92672">&amp;</span> String<span style="color:#f92672">::</span><span style="color:#66d9ef">operator</span> <span style="color:#f92672">=</span> (<span style="color:#66d9ef">const</span> <span style="color:#66d9ef">char</span> <span style="color:#f92672">*</span>s)
 </span></span><span style="display:flex;"><span>{   <span style="color:#75715e">// 重载“=”以使得obj=“hello”能够成立
-</span></span></span><span style="display:flex;"><span><span style="color:#75715e"></span>    <span style="color:#66d9ef">delete</span>[] str;
+</span></span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">delete</span>[] str;
 </span></span><span style="display:flex;"><span>    str <span style="color:#f92672">=</span> <span style="color:#66d9ef">new</span> <span style="color:#66d9ef">char</span>[strlen(s)<span style="color:#f92672">+</span><span style="color:#ae81ff">1</span>];
 </span></span><span style="display:flex;"><span>    strcpy(str, s);
 </span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">return</span> <span style="color:#f92672">*</span><span style="color:#66d9ef">this</span>;
@@ -818,11 +712,11 @@
 <p>深拷贝：</p>
 <p>重载“=”重新分配内存空间，深度拷贝</p>
 <p>深拷贝的问题：</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-c++" data-lang="c++"><span style="display:flex;"><span>s <span style="color:#f92672">=</span> s;
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-c++" data-lang="c++"><span style="display:flex;"><span>s <span style="color:#f92672">=</span> s;
 </span></span></code></pre></div><p>此时直接 delete[] str; 会导致逻辑错误，因此重载时先判断指针指向的地址是否相同，再行处理</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-c++" data-lang="c++"><span style="display:flex;"><span>String <span style="color:#f92672">&amp;</span> String<span style="color:#f92672">::</span><span style="color:#66d9ef">operator</span> <span style="color:#f92672">=</span> (<span style="color:#66d9ef">const</span> <span style="color:#66d9ef">char</span> <span style="color:#f92672">*</span>s)
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-c++" data-lang="c++"><span style="display:flex;"><span>String <span style="color:#f92672">&amp;</span> String<span style="color:#f92672">::</span><span style="color:#66d9ef">operator</span> <span style="color:#f92672">=</span> (<span style="color:#66d9ef">const</span> <span style="color:#66d9ef">char</span> <span style="color:#f92672">*</span>s)
 </span></span><span style="display:flex;"><span>{   <span style="color:#75715e">// 重载“=”以使得obj=“hello”能够成立
-</span></span></span><span style="display:flex;"><span><span style="color:#75715e"></span>    <span style="color:#66d9ef">if</span>(<span style="color:#66d9ef">this</span> <span style="color:#f92672">=</span> <span style="color:#f92672">&amp;</span> s)
+</span></span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">if</span>(<span style="color:#66d9ef">this</span> <span style="color:#f92672">=</span> <span style="color:#f92672">&amp;</span> s)
 </span></span><span style="display:flex;"><span>        <span style="color:#66d9ef">return</span> <span style="color:#f92672">*</span><span style="color:#66d9ef">this</span>;
 </span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">delete</span>[] str;
 </span></span><span style="display:flex;"><span>    str <span style="color:#f92672">=</span> <span style="color:#66d9ef">new</span> <span style="color:#66d9ef">char</span>[strlen(s)<span style="color:#f92672">+</span><span style="color:#ae81ff">1</span>];
@@ -833,7 +727,7 @@
 <li>
 <p>对 operator=返回值类型的讨论</p>
 <p>对运算符重载时，应尽量保留原运算符的特性</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-c++" data-lang="c++"><span style="display:flex;"><span>a <span style="color:#f92672">=</span> b <span style="color:#f92672">=</span> c;
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-c++" data-lang="c++"><span style="display:flex;"><span>a <span style="color:#f92672">=</span> b <span style="color:#f92672">=</span> c;
 </span></span><span style="display:flex;"><span>(a <span style="color:#f92672">=</span> b) <span style="color:#f92672">=</span> c; <span style="color:#75715e">// 会修改a的值
 </span></span></span></code></pre></div></li>
 </ol>
@@ -848,13 +742,13 @@
 <p>流输入运算符的重载</p>
 <p>cout 是在 iostream 中定义的，ostream 类的对象</p>
 <p>“&laquo;”能用在 cout 上是因为，在 iostream 中对“&laquo;”进行了重载。</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-c++" data-lang="c++"><span style="display:flex;"><span>ostream <span style="color:#f92672">&amp;</span> ostream<span style="color:#f92672">::</span><span style="color:#66d9ef">operator</span><span style="color:#f92672">&lt;&lt;</span>(<span style="color:#66d9ef">int</span> n)
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-c++" data-lang="c++"><span style="display:flex;"><span>ostream <span style="color:#f92672">&amp;</span> ostream<span style="color:#f92672">::</span><span style="color:#66d9ef">operator</span><span style="color:#f92672">&lt;&lt;</span>(<span style="color:#66d9ef">int</span> n)
 </span></span><span style="display:flex;"><span>{
 </span></span><span style="display:flex;"><span>  <span style="color:#960050;background-color:#1e0010">……</span><span style="color:#75715e">// 输出n的代码
-</span></span></span><span style="display:flex;"><span><span style="color:#75715e"></span>  <span style="color:#66d9ef">return</span> <span style="color:#f92672">*</span><span style="color:#66d9ef">this</span>;
+</span></span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">return</span> <span style="color:#f92672">*</span><span style="color:#66d9ef">this</span>;
 </span></span><span style="display:flex;"><span>}
 </span></span></code></pre></div><p>实际应用时使用的是普通函数的重载</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-c++" data-lang="c++"><span style="display:flex;"><span><span style="color:#66d9ef">class</span> <span style="color:#a6e22e">Student</span>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-c++" data-lang="c++"><span style="display:flex;"><span><span style="color:#66d9ef">class</span> <span style="color:#a6e22e">Student</span>
 </span></span><span style="display:flex;"><span>{
 </span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">public</span><span style="color:#f92672">:</span>
 </span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">int</span> age;
@@ -869,25 +763,25 @@
 </span></span></code></pre></div></li>
 <li>
 <p>流输出运算符的重载</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-c++" data-lang="c++"><span style="display:flex;"><span>istream <span style="color:#f92672">&amp;</span> <span style="color:#66d9ef">operator</span><span style="color:#f92672">&gt;&gt;</span>(istream <span style="color:#f92672">&amp;</span> is,Complex <span style="color:#f92672">&amp;</span> c)
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-c++" data-lang="c++"><span style="display:flex;"><span>istream <span style="color:#f92672">&amp;</span> <span style="color:#66d9ef">operator</span><span style="color:#f92672">&gt;&gt;</span>(istream <span style="color:#f92672">&amp;</span> is,Complex <span style="color:#f92672">&amp;</span> c)
 </span></span><span style="display:flex;"><span>{
 </span></span><span style="display:flex;"><span>    string s;
 </span></span><span style="display:flex;"><span>    is<span style="color:#f92672">&gt;&gt;</span>s;
 </span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">int</span> pos <span style="color:#f92672">=</span> s.find(<span style="color:#e6db74">&#34;+&#34;</span>,<span style="color:#ae81ff">0</span>);
 </span></span><span style="display:flex;"><span>    string sTmp <span style="color:#f92672">=</span> s.substr(<span style="color:#ae81ff">0</span>,pos);
 </span></span><span style="display:flex;"><span>    <span style="color:#75715e">// 分离出代表实部的字符串
-</span></span></span><span style="display:flex;"><span><span style="color:#75715e"></span>    c.real <span style="color:#f92672">=</span> atof(sTmo.c_str());
+</span></span></span><span style="display:flex;"><span>    c.real <span style="color:#f92672">=</span> atof(sTmo.c_str());
 </span></span><span style="display:flex;"><span>    <span style="color:#75715e">// atof库函数能将const char*指针指向的内容转换成float
-</span></span></span><span style="display:flex;"><span><span style="color:#75715e"></span>    sTmp <span style="color:#f92672">=</span> s.substr(pos<span style="color:#f92672">+</span><span style="color:#ae81ff">1</span>,s.length()<span style="color:#f92672">-</span>pos<span style="color:#f92672">-</span><span style="color:#ae81ff">2</span>);
+</span></span></span><span style="display:flex;"><span>    sTmp <span style="color:#f92672">=</span> s.substr(pos<span style="color:#f92672">+</span><span style="color:#ae81ff">1</span>,s.length()<span style="color:#f92672">-</span>pos<span style="color:#f92672">-</span><span style="color:#ae81ff">2</span>);
 </span></span><span style="display:flex;"><span>    <span style="color:#75715e">// 分离出代表虚部的字符串
-</span></span></span><span style="display:flex;"><span><span style="color:#75715e"></span>    c.imag <span style="color:#f92672">=</span> stof(sTmp.c_str());
+</span></span></span><span style="display:flex;"><span>    c.imag <span style="color:#f92672">=</span> stof(sTmp.c_str());
 </span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">return</span> is;
 </span></span><span style="display:flex;"><span>}
 </span></span></code></pre></div></li>
 </ol>
 <h3 id="类型转换运算符的重载">类型转换运算符的重载</h3>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-c++" data-lang="c++"><span style="display:flex;"><span><span style="color:#75715e">#include</span> <span style="color:#75715e">&lt;iostream&gt;</span><span style="color:#75715e">
-</span></span></span><span style="display:flex;"><span><span style="color:#75715e"></span><span style="color:#66d9ef">using</span> <span style="color:#66d9ef">namespace</span> std;
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-c++" data-lang="c++"><span style="display:flex;"><span><span style="color:#75715e">#include</span> <span style="color:#75715e">&lt;iostream&gt;</span><span style="color:#75715e">
+</span></span></span><span style="display:flex;"><span><span style="color:#66d9ef">using</span> <span style="color:#66d9ef">namespace</span> std;
 </span></span><span style="display:flex;"><span><span style="color:#66d9ef">class</span> <span style="color:#a6e22e">Complex</span>
 </span></span><span style="display:flex;"><span>{
 </span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">double</span> real,imag;
@@ -895,14 +789,14 @@
 </span></span><span style="display:flex;"><span>        Complex(<span style="color:#66d9ef">double</span> r <span style="color:#f92672">=</span> <span style="color:#ae81ff">0</span>,<span style="color:#66d9ef">double</span> i <span style="color:#f92672">=</span> <span style="color:#ae81ff">0</span>)<span style="color:#f92672">:</span>real(r),imag(i){ };
 </span></span><span style="display:flex;"><span>        <span style="color:#66d9ef">operator</span> <span style="color:#a6e22e">double</span> () { <span style="color:#66d9ef">return</span> real; }
 </span></span><span style="display:flex;"><span>        <span style="color:#75715e">// 重载强制类型转换运算符 double
-</span></span></span><span style="display:flex;"><span><span style="color:#75715e"></span>};
+</span></span></span><span style="display:flex;"><span>};
 </span></span><span style="display:flex;"><span><span style="color:#66d9ef">int</span> <span style="color:#a6e22e">main</span>()
 </span></span><span style="display:flex;"><span>{
 </span></span><span style="display:flex;"><span>    Complex c(<span style="color:#ae81ff">1.2</span>,<span style="color:#ae81ff">3.4</span>);
 </span></span><span style="display:flex;"><span>    cout <span style="color:#f92672">&lt;&lt;</span> (<span style="color:#66d9ef">double</span>)c <span style="color:#f92672">&lt;&lt;</span> endl;<span style="color:#75715e">// 输出1.2
-</span></span></span><span style="display:flex;"><span><span style="color:#75715e"></span>    <span style="color:#66d9ef">double</span> n <span style="color:#f92672">=</span> <span style="color:#ae81ff">2</span> <span style="color:#f92672">+</span> c;<span style="color:#75715e">// 等价于 double n=2+c.operator double()
-</span></span></span><span style="display:flex;"><span><span style="color:#75715e"></span>    cout<span style="color:#f92672">&lt;&lt;</span>n;<span style="color:#75715e">// 输出 3.2
-</span></span></span><span style="display:flex;"><span><span style="color:#75715e"></span>    <span style="color:#66d9ef">return</span> <span style="color:#ae81ff">0</span>;
+</span></span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">double</span> n <span style="color:#f92672">=</span> <span style="color:#ae81ff">2</span> <span style="color:#f92672">+</span> c;<span style="color:#75715e">// 等价于 double n=2+c.operator double()
+</span></span></span><span style="display:flex;"><span>    cout<span style="color:#f92672">&lt;&lt;</span>n;<span style="color:#75715e">// 输出 3.2
+</span></span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">return</span> <span style="color:#ae81ff">0</span>;
 </span></span><span style="display:flex;"><span>}
 </span></span></code></pre></div><h3 id="自增自减运算符的重载">自增自减运算符的重载</h3>
 <p>++、&ndash;有前置/后置之分，为了区分所重载的是前置运算符还是后置运算符，<strong>c++规定</strong></p>
@@ -912,10 +806,10 @@
 <p>重载为成员函数：</p>
 </li>
 </ul>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-c++" data-lang="c++"><span style="display:flex;"><span>T <span style="color:#f92672">&amp;</span> <span style="color:#66d9ef">operator</span><span style="color:#f92672">++</span>();
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-c++" data-lang="c++"><span style="display:flex;"><span>T <span style="color:#f92672">&amp;</span> <span style="color:#66d9ef">operator</span><span style="color:#f92672">++</span>();
 </span></span><span style="display:flex;"><span>T <span style="color:#f92672">&amp;</span> <span style="color:#66d9ef">operator</span><span style="color:#f92672">--</span>();
 </span></span></code></pre></div><p>重载为全局函数：</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-c++" data-lang="c++"><span style="display:flex;"><span>T1 <span style="color:#f92672">&amp;</span> <span style="color:#66d9ef">operator</span><span style="color:#f92672">++</span>(T2);
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-c++" data-lang="c++"><span style="display:flex;"><span>T1 <span style="color:#f92672">&amp;</span> <span style="color:#66d9ef">operator</span><span style="color:#f92672">++</span>(T2);
 </span></span><span style="display:flex;"><span>T1 <span style="color:#f92672">&amp;</span> <span style="color:#66d9ef">operator</span><span style="color:#f92672">--</span>(T2);
 </span></span></code></pre></div><ul>
 <li>
@@ -923,10 +817,10 @@
 <p>重载为成员函数：</p>
 </li>
 </ul>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-c++" data-lang="c++"><span style="display:flex;"><span>T <span style="color:#f92672">&amp;</span> <span style="color:#66d9ef">operator</span><span style="color:#f92672">++</span>(<span style="color:#66d9ef">int</span>);
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-c++" data-lang="c++"><span style="display:flex;"><span>T <span style="color:#f92672">&amp;</span> <span style="color:#66d9ef">operator</span><span style="color:#f92672">++</span>(<span style="color:#66d9ef">int</span>);
 </span></span><span style="display:flex;"><span>T <span style="color:#f92672">&amp;</span> <span style="color:#66d9ef">operator</span><span style="color:#f92672">--</span>(<span style="color:#66d9ef">int</span>);
 </span></span></code></pre></div><p>重载为全局函数：</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-c++" data-lang="c++"><span style="display:flex;"><span>T1 <span style="color:#f92672">&amp;</span> <span style="color:#66d9ef">operator</span><span style="color:#f92672">++</span>(T2,<span style="color:#66d9ef">int</span>);
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-c++" data-lang="c++"><span style="display:flex;"><span>T1 <span style="color:#f92672">&amp;</span> <span style="color:#66d9ef">operator</span><span style="color:#f92672">++</span>(T2,<span style="color:#66d9ef">int</span>);
 </span></span><span style="display:flex;"><span>T1 <span style="color:#f92672">&amp;</span> <span style="color:#66d9ef">operator</span><span style="color:#f92672">--</span>(T2,<span style="color:#66d9ef">int</span>);
 </span></span></code></pre></div><p>但是在没有后置运算符重载而有前置重载的情况下，</p>
 <p>在 vs 中，obj++ 也调用前置重载，而 dev 则令 obj++ 编译出错</p>
@@ -946,7 +840,7 @@
 <p>派生类拥有基类的全部成员函数和成员变量，不论是 private、protected、public。</p>
 <p>在派生类的各个成员函数中，<strong>不能访问基类中的 private 成员。</strong></p>
 <p>派生类的写法：</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-c++" data-lang="c++"><span style="display:flex;"><span><span style="color:#66d9ef">class</span> <span style="color:#960050;background-color:#1e0010">派生类名:</span><span style="color:#a6e22e">public</span> <span style="color:#960050;background-color:#1e0010">基类名</span>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-c++" data-lang="c++"><span style="display:flex;"><span><span style="color:#66d9ef">class</span> <span style="color:#960050;background-color:#1e0010">派生类名:</span><span style="color:#a6e22e">public</span> <span style="color:#960050;background-color:#1e0010">基类名</span>
 </span></span><span style="display:flex;"><span>{
 </span></span><span style="display:flex;"><span>
 </span></span><span style="display:flex;"><span>};
@@ -979,7 +873,7 @@
 <p>​ - 基类的友元函数</p>
 <p>​ - 派生类的成员函数可以访问当前对象的基类的保护成员</p>
 <h2 id="派生类的构造函数">派生类的构造函数</h2>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-c++" data-lang="c++"><span style="display:flex;"><span><span style="color:#66d9ef">class</span> <span style="color:#a6e22e">Bug</span>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-c++" data-lang="c++"><span style="display:flex;"><span><span style="color:#66d9ef">class</span> <span style="color:#a6e22e">Bug</span>
 </span></span><span style="display:flex;"><span>{
 </span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">private</span><span style="color:#f92672">:</span>
 </span></span><span style="display:flex;"><span>        <span style="color:#66d9ef">int</span> nLegs;
@@ -1004,16 +898,16 @@
 </span></span><span style="display:flex;"><span>}
 </span></span><span style="display:flex;"><span>
 </span></span><span style="display:flex;"><span><span style="color:#75715e">// 错误的FlyBug构造函数
-</span></span></span><span style="display:flex;"><span><span style="color:#75715e"></span>FlyBug<span style="color:#f92672">::</span>FlyBug(<span style="color:#66d9ef">int</span> legs, <span style="color:#66d9ef">int</span> color, <span style="color:#66d9ef">int</span> wings)
+</span></span></span><span style="display:flex;"><span>FlyBug<span style="color:#f92672">::</span>FlyBug(<span style="color:#66d9ef">int</span> legs, <span style="color:#66d9ef">int</span> color, <span style="color:#66d9ef">int</span> wings)
 </span></span><span style="display:flex;"><span>{
 </span></span><span style="display:flex;"><span>    nlegs <span style="color:#f92672">=</span> legs;<span style="color:#75715e">// 不能访问
-</span></span></span><span style="display:flex;"><span><span style="color:#75715e"></span>    nColor <span style="color:#f92672">=</span> color;<span style="color:#75715e">// 不能访问
-</span></span></span><span style="display:flex;"><span><span style="color:#75715e"></span>    nType <span style="color:#f92672">=</span> <span style="color:#ae81ff">1</span>;<span style="color:#75715e">// OK
-</span></span></span><span style="display:flex;"><span><span style="color:#75715e"></span>    nWings <span style="color:#f92672">=</span> wings;
+</span></span></span><span style="display:flex;"><span>    nColor <span style="color:#f92672">=</span> color;<span style="color:#75715e">// 不能访问
+</span></span></span><span style="display:flex;"><span>    nType <span style="color:#f92672">=</span> <span style="color:#ae81ff">1</span>;<span style="color:#75715e">// OK
+</span></span></span><span style="display:flex;"><span>    nWings <span style="color:#f92672">=</span> wings;
 </span></span><span style="display:flex;"><span>}
 </span></span><span style="display:flex;"><span>
 </span></span><span style="display:flex;"><span><span style="color:#75715e">// 正确的FlyBug构造函数
-</span></span></span><span style="display:flex;"><span><span style="color:#75715e"></span>FlyBug<span style="color:#f92672">::</span>FlyBug(<span style="color:#66d9ef">int</span> legs, <span style="color:#66d9ef">int</span> color, <span style="color:#66d9ef">int</span> wings)<span style="color:#f92672">:</span>Bug(legs,color)
+</span></span></span><span style="display:flex;"><span>FlyBug<span style="color:#f92672">::</span>FlyBug(<span style="color:#66d9ef">int</span> legs, <span style="color:#66d9ef">int</span> color, <span style="color:#66d9ef">int</span> wings)<span style="color:#f92672">:</span>Bug(legs,color)
 </span></span><span style="display:flex;"><span>{
 </span></span><span style="display:flex;"><span>    nWing <span style="color:#f92672">=</span> wings;
 </span></span><span style="display:flex;"><span>}
@@ -1035,75 +929,33 @@
 <p>可以连续继承</p>
 </section>
 
-  
-  
-  <footer class="mt-12 flex flex-wrap">
-     
-    <a
-      class="mb-1.5 mr-1.5 rounded-lg bg-black/[3%] px-5 py-1.5 no-underline dark:bg-white/[8%]"
+  <footer class="mt-12 flex flex-wrap"><a
+      class="mb-1.5 rounded-lg bg-black/[3%] px-5 py-1 no-underline hover:bg-black/[6%] ltr:mr-1.5 rtl:ml-1.5 dark:bg-white/[8%] dark:hover:bg-white/[12%]"
       href="/tags/c&#43;&#43;"
       >c&#43;&#43;</a
-    >
-    
-  </footer>
-  
-
-  
-  
-  
-  
-  <nav class="mt-24 flex rounded-lg bg-black/[3%] text-lg dark:bg-white/[8%]">
-    
-    <a
-      class="flex w-1/2 items-center rounded-l-md p-6 pr-3 font-semibold no-underline hover:bg-black/[2%] dark:hover:bg-white/[3%]"
-      href="/article/using-javascript-to-achieve-typewriter-effect/"
-      ><span class="mr-1.5">←</span><span>使用 JavaScript 实现打字机效果</span></a
-    >
-    
-    
-    <a
-      class="ml-auto flex w-1/2 items-center justify-end rounded-r-md p-6 pl-3 font-semibold no-underline hover:bg-black/[2%] dark:hover:bg-white/[3%]"
+    ></footer><nav
+    class="mt-24 flex overflow-hidden rounded-xl bg-black/[3%] text-lg leading-[1.2]! *:flex *:w-1/2 *:items-center *:p-5 *:font-medium *:no-underline dark:bg-white/[8%] [&>*:hover]:bg-black/[2%] dark:[&>*:hover]:bg-white/[3%]"
+  ><a class="ltr:pr-3 rtl:pl-3" href="/article/using-javascript-to-achieve-typewriter-effect/"
+      ><span class="ltr:mr-1.5 rtl:ml-1.5">←</span><span>使用 JavaScript 实现打字机效果</span></a
+    ><a
+      class="justify-end pl-3 ltr:ml-auto rtl:mr-auto"
       href="/article/manipulating-tables-with-python/"
-      ><span>用 python 操作表格</span><span class="ml-1.5">→</span></a
-    >
-    
-  </nav>
-  
-  
-
-  
-  
-
-  
-  
-
-  
-
-
-  
-</article>
-
-
-    </main>
-
-    <footer
-  class="opaco mx-auto flex h-[4.5rem] max-w-3xl items-center px-8 text-[0.9em] opacity-60"
+      ><span>用 python 操作表格</span><span class="ltr:ml-1.5 rtl:mr-1.5">→</span></a
+    ></nav></article></main><footer
+  class="mx-auto flex h-[4.5rem] max-w-(--w) items-center px-8 text-xs tracking-wider uppercase opacity-60"
 >
-  <div class="mr-auto">
-    &copy; 2024
-    <a class="link" href="/">Tian Jiale&#39;s Blog</a>
-  </div>
+  <div class="mr-auto">&copy;2026
+    <a class="link" href="/">Tian Jiale&#39;s Blog</a></div>
   <a class="link mx-6" href="https://gohugo.io/" rel="noopener" target="_blank"
-    >Powered by Hugo️️</a
+    >powered by hugo️️</a
   >️
   <a
     class="link"
     href="https://github.com/nanxiaobei/hugo-paper"
     rel="noopener"
     target="_blank"
-    >✎ Paper</a
+    >hugo-paper</a
   >
 </footer>
-
-  </body>
+</body>
 </html>

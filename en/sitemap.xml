@@ -6,104 +6,104 @@
     <lastmod>2023-02-03T16:52:08+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
-                hreflang="zh-cn"
-                href="/article/brief-instructions-for-using-gdb/"
+                hreflang="en"
+                href="/en/article/brief-instructions-for-using-gdb/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en"
-                href="/en/article/brief-instructions-for-using-gdb/"
+                hreflang="zh-cn"
+                href="/article/brief-instructions-for-using-gdb/"
                 />
   </url><url>
     <loc>/en/tags/gdb/</loc>
     <lastmod>2023-02-03T16:52:08+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
-                hreflang="zh-cn"
-                href="/tags/gdb/"
+                hreflang="en"
+                href="/en/tags/gdb/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en"
-                href="/en/tags/gdb/"
+                hreflang="zh-cn"
+                href="/tags/gdb/"
                 />
   </url><url>
     <loc>/en/post/</loc>
     <lastmod>2023-02-03T16:52:08+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
-                hreflang="zh-cn"
-                href="/post/"
+                hreflang="en"
+                href="/en/post/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en"
-                href="/en/post/"
+                hreflang="zh-cn"
+                href="/post/"
                 />
   </url><url>
     <loc>/en/tags/</loc>
     <lastmod>2023-02-03T16:52:08+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
-                hreflang="zh-cn"
-                href="/tags/"
+                hreflang="en"
+                href="/en/tags/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en"
-                href="/en/tags/"
+                hreflang="zh-cn"
+                href="/tags/"
                 />
   </url><url>
     <loc>/en/</loc>
     <lastmod>2023-02-03T16:52:08+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
-                hreflang="zh-cn"
-                href="/"
+                hreflang="en"
+                href="/en/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en"
-                href="/en/"
+                hreflang="zh-cn"
+                href="/"
                 />
   </url><url>
     <loc>/en/tags/podman/</loc>
     <lastmod>2022-08-16T10:43:50+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
-                hreflang="zh-cn"
-                href="/tags/podman/"
+                hreflang="en"
+                href="/en/tags/podman/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en"
-                href="/en/tags/podman/"
+                hreflang="zh-cn"
+                href="/tags/podman/"
                 />
   </url><url>
     <loc>/en/article/podman-build-container-residual-problem-when-the-build-process-is-forced-to-terminate/</loc>
     <lastmod>2022-08-16T10:43:50+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
-                hreflang="zh-cn"
-                href="/article/podman-build-container-residual-problem-when-the-build-process-is-forced-to-terminate/"
+                hreflang="en"
+                href="/en/article/podman-build-container-residual-problem-when-the-build-process-is-forced-to-terminate/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en"
-                href="/en/article/podman-build-container-residual-problem-when-the-build-process-is-forced-to-terminate/"
+                hreflang="zh-cn"
+                href="/article/podman-build-container-residual-problem-when-the-build-process-is-forced-to-terminate/"
                 />
   </url><url>
     <loc>/en/article/build-a-gateway-by-kong/</loc>
     <lastmod>2022-05-26T17:30:35+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
-                hreflang="zh-cn"
-                href="/article/build-a-gateway-by-kong/"
+                hreflang="en"
+                href="/en/article/build-a-gateway-by-kong/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en"
-                href="/en/article/build-a-gateway-by-kong/"
+                hreflang="zh-cn"
+                href="/article/build-a-gateway-by-kong/"
                 />
   </url><url>
     <loc>/en/tags/gateway/</loc>
@@ -113,26 +113,26 @@
     <lastmod>2022-02-13T20:19:13+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
-                hreflang="zh-cn"
-                href="/tags/vmware/"
+                hreflang="en"
+                href="/en/tags/vmware/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en"
-                href="/en/tags/vmware/"
+                hreflang="zh-cn"
+                href="/tags/vmware/"
                 />
   </url><url>
     <loc>/en/article/vmware-development-virtual-machine-starts-and-shuts-down-with-the-system/</loc>
     <lastmod>2022-02-13T20:19:13+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
-                hreflang="zh-cn"
-                href="/article/vmware-development-virtual-machine-starts-and-shuts-down-with-the-system/"
+                hreflang="en"
+                href="/en/article/vmware-development-virtual-machine-starts-and-shuts-down-with-the-system/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en"
-                href="/en/article/vmware-development-virtual-machine-starts-and-shuts-down-with-the-system/"
+                hreflang="zh-cn"
+                href="/article/vmware-development-virtual-machine-starts-and-shuts-down-with-the-system/"
                 />
   </url><url>
     <loc>/en/tags/dev/</loc>
@@ -145,13 +145,13 @@
     <lastmod>2021-10-01T19:55:34+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
-                hreflang="zh-cn"
-                href="/article/nginx-getting-started-guide/"
+                hreflang="en"
+                href="/en/article/nginx-getting-started-guide/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en"
-                href="/en/article/nginx-getting-started-guide/"
+                hreflang="zh-cn"
+                href="/article/nginx-getting-started-guide/"
                 />
   </url><url>
     <loc>/en/tags/software/</loc>
@@ -161,13 +161,13 @@
     <lastmod>2021-04-20T10:35:12+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
-                hreflang="zh-cn"
-                href="/tags/docker/"
+                hreflang="en"
+                href="/en/tags/docker/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en"
-                href="/en/tags/docker/"
+                hreflang="zh-cn"
+                href="/tags/docker/"
                 />
   </url><url>
     <loc>/en/article/docker-tutorial/</loc>
@@ -177,13 +177,13 @@
     <lastmod>2021-02-14T14:26:56+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
-                hreflang="zh-cn"
-                href="/tags/mysql/"
+                hreflang="en"
+                href="/en/tags/mysql/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en"
-                href="/en/tags/mysql/"
+                hreflang="zh-cn"
+                href="/tags/mysql/"
                 />
   </url><url>
     <loc>/en/tags/pdo/</loc>
@@ -198,13 +198,13 @@
     <loc>/en/categories/</loc>
     <xhtml:link
                 rel="alternate"
-                hreflang="zh-cn"
-                href="/categories/"
+                hreflang="en"
+                href="/en/categories/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en"
-                href="/en/categories/"
+                hreflang="zh-cn"
+                href="/categories/"
                 />
   </url>
 </urlset>

@@ -1,19 +1,24 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>网络编码 on Tian Jiale&#39;s Blog</title>
-    <link>/tags/%E7%BD%91%E7%BB%9C%E7%BC%96%E7%A0%81/</link>
-    <description>Recent content in 网络编码 on Tian Jiale&#39;s Blog</description>
-    <generator>Hugo</generator>
-    <language>zh-cn</language>
-    <lastBuildDate>Tue, 15 Aug 2023 20:46:43 +0000</lastBuildDate>
-    <atom:link href="/tags/%E7%BD%91%E7%BB%9C%E7%BC%96%E7%A0%81/index.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>P2P文件共享系统中网络编码译码算法</title>
-      <link>/article/network-encoding-and-decoding-algorithm-in-p2p-file-sharing-system/</link>
-      <pubDate>Tue, 15 Aug 2023 20:46:43 +0000</pubDate>
-      <guid>/article/network-encoding-and-decoding-algorithm-in-p2p-file-sharing-system/</guid>
-      <description>摘要 P2P 文件共享在互联网上越来越受欢迎，其中基于 P2P 技术的内容分发系统 BitTorrent 是最广泛应用的一种。然而，该系统存在一些限制，包括对种子节点的依赖性过强</description>
-    </item>
-  </channel>
+	<channel>
+		<title>网络编码 on Tian Jiale&#39;s Blog</title>
+		<link>/tags/%E7%BD%91%E7%BB%9C%E7%BC%96%E7%A0%81/</link>
+		<description>Recent content in 网络编码 on Tian Jiale&#39;s Blog</description>
+		<generator>Hugo</generator>
+		<language>zh-cn</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 15 Aug 2023 20:46:43 +0000</lastBuildDate>
+		
+			<atom:link href="/tags/%E7%BD%91%E7%BB%9C%E7%BC%96%E7%A0%81/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>P2P文件共享系统中网络编码译码算法</title>
+				<link>/article/network-encoding-and-decoding-algorithm-in-p2p-file-sharing-system/</link>
+				<pubDate>Tue, 15 Aug 2023 20:46:43 +0000</pubDate>
+				<guid>/article/network-encoding-and-decoding-algorithm-in-p2p-file-sharing-system/</guid>
+				<description>&lt;h2 id=&#34;摘要&#34;&gt;摘要&lt;/h2&gt;&#xA;&lt;p&gt;P2P 文件共享在互联网上越来越受欢迎，其中基于 P2P 技术的内容分发系统 BitTorrent 是最广泛应用的一种。然而，该系统存在一些限制，包括对种子节点的依赖性过强、文件块选择算法不够优化以及网络带宽利用率较低等问题。因此，本论文着重研究了 P2P 文件共享系统中网络编码译码算法的设计与优化，并探讨了这些算法在改进型 BitTorrent 内容分发系统设计中的应用。&lt;/p&gt;</description>
+			</item>
+	</channel>
 </rss>

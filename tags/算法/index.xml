@@ -1,96 +1,101 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>算法 on Tian Jiale&#39;s Blog</title>
-    <link>/tags/%E7%AE%97%E6%B3%95/</link>
-    <description>Recent content in 算法 on Tian Jiale&#39;s Blog</description>
-    <generator>Hugo</generator>
-    <language>zh-cn</language>
-    <lastBuildDate>Tue, 13 Sep 2022 23:41:00 +0000</lastBuildDate>
-    <atom:link href="/tags/%E7%AE%97%E6%B3%95/index.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>在 Golang 中使用优先队列</title>
-      <link>/article/use-priority-queue-in-golang/</link>
-      <pubDate>Tue, 13 Sep 2022 23:41:00 +0000</pubDate>
-      <guid>/article/use-priority-queue-in-golang/</guid>
-      <description>在 Golang 中我们可以找到 heap 的实现，但是，基于 heap 的优先队列没有提供支持，只在 heap 文档中提供了优先队列的一个示例，Go 团队是在是太狗了，这对于我们这些要</description>
-    </item>
-    <item>
-      <title>排序算法</title>
-      <link>/article/sorting-algorithm/</link>
-      <pubDate>Sun, 13 Feb 2022 11:58:25 +0000</pubDate>
-      <guid>/article/sorting-algorithm/</guid>
-      <description>插入排序 Java public class Insertion { private Insertion() { } public static void sort(Comparable[] a) { int n = a.length; for (int i = 1; i &amp;lt; n; i++) { for (int j = i; j &amp;gt; 0 &amp;amp;&amp;amp; less(a[j], a[j-1]); j--) { exch(a, j, j-1); } } } private static boolean less(Comparable v, Comparable w) { return v.compareTo(w) &amp;lt; 0; } private static void exch(Object[] a,</description>
-    </item>
-    <item>
-      <title>KMP 字符串匹配算法</title>
-      <link>/article/kmp-string-matching-algorithm/</link>
-      <pubDate>Mon, 24 May 2021 19:41:22 +0000</pubDate>
-      <guid>/article/kmp-string-matching-algorithm/</guid>
-      <description>暴力算法低效在哪？ 字符串匹配如果使用暴力写法的话，我们需要不断移动匹配字符串的位置，同时一一对比此时字符串是否相同。这个过程中有没有浪费时间</description>
-    </item>
-    <item>
-      <title>最小生成树（kruskal 算法）</title>
-      <link>/article/minimum-spanning-tree-kruskal-algorithm/</link>
-      <pubDate>Sat, 27 Mar 2021 22:47:46 +0000</pubDate>
-      <guid>/article/minimum-spanning-tree-kruskal-algorithm/</guid>
-      <description>说明 此算法可以称为“加边法”，初始最小生成树边数为 0，每迭代一次就选择一条满足条件的最小代价边，加入到最小生成树的边集合里。 实现思路 把图中的</description>
-    </item>
-    <item>
-      <title>最近公共祖先lca</title>
-      <link>/article/last-common-ancestor-lca/</link>
-      <pubDate>Wed, 17 Mar 2021 23:50:14 +0000</pubDate>
-      <guid>/article/last-common-ancestor-lca/</guid>
-      <description>含义 对于有根树 T 的两个结点 u、v，最近公共祖先 LCA(T,u,v)表示一个结点 x，满足 x 是 u 和 v 的祖先且 x 的深度尽可能大。在这里，一个节点也</description>
-    </item>
-    <item>
-      <title>拓展欧几里得定理</title>
-      <link>/article/extended-euclidean-theorem/</link>
-      <pubDate>Mon, 08 Mar 2021 19:02:08 +0000</pubDate>
-      <guid>/article/extended-euclidean-theorem/</guid>
-      <description>简述 拓展欧几里得定理也称辗转相除法 公示表述：gcd(a,b)=gcd(b,a mod b)； 具体解释在代码里。 （沙雕一下：终极版本为求组合数） 补充知</description>
-    </item>
-    <item>
-      <title>快速幂和快速幂取模</title>
-      <link>/article/fast-power-and-fast-power-modulus/</link>
-      <pubDate>Thu, 04 Mar 2021 10:43:14 +0000</pubDate>
-      <guid>/article/fast-power-and-fast-power-modulus/</guid>
-      <description>首先，快速幂的目的就是做到快速求幂，假设我们要求 a^b，按照朴素算法就是把 a 连乘 b 次，这样一来时间复杂度是 O(b)也即是 O(n)级别，快速幂</description>
-    </item>
-    <item>
-      <title>拓扑排序</title>
-      <link>/article/topological-sorting/</link>
-      <pubDate>Sun, 28 Feb 2021 13:14:08 +0000</pubDate>
-      <guid>/article/topological-sorting/</guid>
-      <description>百度百科 对一个有向无环图(Directed Acyclic Graph 简称 DAG)G 进行拓扑排序，是将 G 中所有顶点排成一个线性序列，使得图中任意一对顶点 u 和 v，若边(u,v</description>
-    </item>
-    <item>
-      <title>链式前向星</title>
-      <link>/article/chain-forward-star/</link>
-      <pubDate>Fri, 26 Feb 2021 18:59:07 +0000</pubDate>
-      <guid>/article/chain-forward-star/</guid>
-      <description>介绍 有权边的图的存储一般有两种：邻接矩阵、前向星。 若图是稀疏图，边很少，开二维数组 a[][]很浪费;若点很多(如 10000 个点)a[10000][1</description>
-    </item>
-    <item>
-      <title>Floyd 最小环算法</title>
-      <link>/article/floyd-minimum-ring/</link>
-      <pubDate>Sat, 20 Feb 2021 16:38:46 +0000</pubDate>
-      <guid>/article/floyd-minimum-ring/</guid>
-      <description>思路一 首先，理解 Floyd 算法是按照点的编号增加的顺序更新最短路径的。 因为 Floyd 算法基于动态规划思想，动态规划过程必定存在一个顺序，这里的顺序就是节点编</description>
-    </item>
-    <item>
-      <title>Tarjan 强连通算法</title>
-      <link>/article/tarjan-strong-connectivity-algorithm/</link>
-      <pubDate>Fri, 19 Feb 2021 14:42:09 +0000</pubDate>
-      <guid>/article/tarjan-strong-connectivity-algorithm/</guid>
-      <description>定义 1、有向图 G 中，以顶点 v 为起点的弧的数目称为 v 的出度，记做 deg+（v）；以顶点 v 为终点的弧的数目称为 v 的入度，记做 deg-（v）。 2、</description>
-    </item>
-    <item>
-      <title>最短路问题</title>
-      <link>/article/shortest-path-problem/</link>
-      <pubDate>Thu, 18 Feb 2021 20:52:34 +0000</pubDate>
-      <guid>/article/shortest-path-problem/</guid>
-      <description>弗洛伊德算法 通过中间节点 k 来实现 i 和 j 的距离缩短，空间和时间复杂度都为 n3，一般数据在 400 以内可以使用。 for (int i = 0; i &amp;lt; n; i++) for (int j = 0; j &amp;lt; n; j++) for</description>
-    </item>
-  </channel>
+	<channel>
+		<title>算法 on Tian Jiale&#39;s Blog</title>
+		<link>/tags/%E7%AE%97%E6%B3%95/</link>
+		<description>Recent content in 算法 on Tian Jiale&#39;s Blog</description>
+		<generator>Hugo</generator>
+		<language>zh-cn</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 13 Sep 2022 23:41:00 +0000</lastBuildDate>
+		
+			<atom:link href="/tags/%E7%AE%97%E6%B3%95/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>在 Golang 中使用优先队列</title>
+				<link>/article/use-priority-queue-in-golang/</link>
+				<pubDate>Tue, 13 Sep 2022 23:41:00 +0000</pubDate>
+				<guid>/article/use-priority-queue-in-golang/</guid>
+				<description>&lt;p&gt;在 Golang 中我们可以找到 heap 的实现，但是，基于 heap 的优先队列没有提供支持，只在 heap 文档中提供了优先队列的一个示例，Go 团队是在是太狗了，这对于我们这些要刷算法题，参加算法竞赛的同志们非常的不友好，而且在示例里面展示的优先队列还是 string 类型的，如果我们使用肯定是要修改的，和 C++ 相比，Go 没有 template 的特性和运算符重载的支持实在是很不方便（终于体会到什么是 &amp;ldquo;less is more&amp;quot;了）。&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>排序算法</title>
+				<link>/article/sorting-algorithm/</link>
+				<pubDate>Sun, 13 Feb 2022 11:58:25 +0000</pubDate>
+				<guid>/article/sorting-algorithm/</guid>
+				<description>&lt;h2 id=&#34;插入排序&#34;&gt;插入排序&lt;/h2&gt;&#xA;&lt;p&gt;Java&lt;/p&gt;&#xA;&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-java&#34; data-lang=&#34;java&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;public&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;class&lt;/span&gt; &lt;span style=&#34;color:#a6e22e&#34;&gt;Insertion&lt;/span&gt; {&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    &lt;span style=&#34;color:#66d9ef&#34;&gt;private&lt;/span&gt; &lt;span style=&#34;color:#a6e22e&#34;&gt;Insertion&lt;/span&gt;() { }&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    &lt;span style=&#34;color:#66d9ef&#34;&gt;public&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;static&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;void&lt;/span&gt; &lt;span style=&#34;color:#a6e22e&#34;&gt;sort&lt;/span&gt;(Comparable&lt;span style=&#34;color:#f92672&#34;&gt;[]&lt;/span&gt; a) {&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;        &lt;span style=&#34;color:#66d9ef&#34;&gt;int&lt;/span&gt; n &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; a.&lt;span style=&#34;color:#a6e22e&#34;&gt;length&lt;/span&gt;;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;        &lt;span style=&#34;color:#66d9ef&#34;&gt;for&lt;/span&gt; (&lt;span style=&#34;color:#66d9ef&#34;&gt;int&lt;/span&gt; i &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; 1; i &lt;span style=&#34;color:#f92672&#34;&gt;&amp;lt;&lt;/span&gt; n; i&lt;span style=&#34;color:#f92672&#34;&gt;++&lt;/span&gt;) {&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;            &lt;span style=&#34;color:#66d9ef&#34;&gt;for&lt;/span&gt; (&lt;span style=&#34;color:#66d9ef&#34;&gt;int&lt;/span&gt; j &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; i; j &lt;span style=&#34;color:#f92672&#34;&gt;&amp;gt;&lt;/span&gt; 0 &lt;span style=&#34;color:#f92672&#34;&gt;&amp;amp;&amp;amp;&lt;/span&gt; less(a&lt;span style=&#34;color:#f92672&#34;&gt;[&lt;/span&gt;j&lt;span style=&#34;color:#f92672&#34;&gt;]&lt;/span&gt;, a&lt;span style=&#34;color:#f92672&#34;&gt;[&lt;/span&gt;j&lt;span style=&#34;color:#f92672&#34;&gt;-&lt;/span&gt;1&lt;span style=&#34;color:#f92672&#34;&gt;]&lt;/span&gt;); j&lt;span style=&#34;color:#f92672&#34;&gt;--&lt;/span&gt;) {&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;                exch(a, j, j&lt;span style=&#34;color:#f92672&#34;&gt;-&lt;/span&gt;1);&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;            }&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;        }&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    }&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    &lt;span style=&#34;color:#66d9ef&#34;&gt;private&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;static&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;boolean&lt;/span&gt; &lt;span style=&#34;color:#a6e22e&#34;&gt;less&lt;/span&gt;(Comparable v, Comparable w) {&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;        &lt;span style=&#34;color:#66d9ef&#34;&gt;return&lt;/span&gt; v.&lt;span style=&#34;color:#a6e22e&#34;&gt;compareTo&lt;/span&gt;(w) &lt;span style=&#34;color:#f92672&#34;&gt;&amp;lt;&lt;/span&gt; 0;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    }&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    &lt;span style=&#34;color:#66d9ef&#34;&gt;private&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;static&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;void&lt;/span&gt; &lt;span style=&#34;color:#a6e22e&#34;&gt;exch&lt;/span&gt;(Object&lt;span style=&#34;color:#f92672&#34;&gt;[]&lt;/span&gt; a, &lt;span style=&#34;color:#66d9ef&#34;&gt;int&lt;/span&gt; i, &lt;span style=&#34;color:#66d9ef&#34;&gt;int&lt;/span&gt; j) {&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;        Object swap &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; a&lt;span style=&#34;color:#f92672&#34;&gt;[&lt;/span&gt;i&lt;span style=&#34;color:#f92672&#34;&gt;]&lt;/span&gt;;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;        a&lt;span style=&#34;color:#f92672&#34;&gt;[&lt;/span&gt;i&lt;span style=&#34;color:#f92672&#34;&gt;]&lt;/span&gt; &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; a&lt;span style=&#34;color:#f92672&#34;&gt;[&lt;/span&gt;j&lt;span style=&#34;color:#f92672&#34;&gt;]&lt;/span&gt;;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;        a&lt;span style=&#34;color:#f92672&#34;&gt;[&lt;/span&gt;j&lt;span style=&#34;color:#f92672&#34;&gt;]&lt;/span&gt; &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; swap;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    }&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;}&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;Go&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>KMP 字符串匹配算法</title>
+				<link>/article/kmp-string-matching-algorithm/</link>
+				<pubDate>Mon, 24 May 2021 19:41:22 +0000</pubDate>
+				<guid>/article/kmp-string-matching-algorithm/</guid>
+				<description>&lt;h2 id=&#34;暴力算法低效在哪&#34;&gt;暴力算法低效在哪？&lt;/h2&gt;&#xA;&lt;p&gt;字符串匹配如果使用暴力写法的话，我们需要不断移动匹配字符串的位置，同时一一对比此时字符串是否相同。这个过程中有没有浪费时间呢？答案是肯定的。&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>最小生成树（kruskal 算法）</title>
+				<link>/article/minimum-spanning-tree-kruskal-algorithm/</link>
+				<pubDate>Sat, 27 Mar 2021 22:47:46 +0000</pubDate>
+				<guid>/article/minimum-spanning-tree-kruskal-algorithm/</guid>
+				<description>&lt;h2 id=&#34;说明&#34;&gt;说明&lt;/h2&gt;&#xA;&lt;p&gt;此算法可以称为“加边法”，初始最小生成树边数为 0，每迭代一次就选择一条满足条件的最小代价边，加入到最小生成树的边集合里。&lt;/p&gt;&#xA;&lt;h2 id=&#34;实现思路&#34;&gt;实现思路&lt;/h2&gt;&#xA;&lt;ol&gt;&#xA;&lt;li&gt;把图中的所有边按代价从小到大排序；&lt;/li&gt;&#xA;&lt;li&gt;把图中的 n 个顶点看成独立的 n 棵树组成的森林；&lt;/li&gt;&#xA;&lt;li&gt;按权值从小到大选择边，所选的边连接的两个顶点 ui,viui,vi,应属于两颗不同的树，则成为最小生成树的一条边，并将这两颗树合并作为一颗树。&lt;/li&gt;&#xA;&lt;li&gt;重复(3),直到所有顶点都在一颗树内或者有 n-1 条边为止。&lt;/li&gt;&#xA;&lt;/ol&gt;&#xA;&lt;h2 id=&#34;代码示例&#34;&gt;代码示例&lt;/h2&gt;&#xA;&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-c++&#34; data-lang=&#34;c++&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#75715e&#34;&gt;#include&lt;/span&gt; &lt;span style=&#34;color:#75715e&#34;&gt;&amp;lt;bits/stdc++.h&amp;gt;&lt;/span&gt;&lt;span style=&#34;color:#75715e&#34;&gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;using&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;namespace&lt;/span&gt; std;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;struct&lt;/span&gt; &lt;span style=&#34;color:#a6e22e&#34;&gt;Edge&lt;/span&gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;{&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;  &lt;span style=&#34;color:#66d9ef&#34;&gt;int&lt;/span&gt; u, v, w;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;} edge[&lt;span style=&#34;color:#ae81ff&#34;&gt;200005&lt;/span&gt;];&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;int&lt;/span&gt; fa[&lt;span style=&#34;color:#ae81ff&#34;&gt;5005&lt;/span&gt;], n, m, ans, eu, ev, cnt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;inline&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;bool&lt;/span&gt; &lt;span style=&#34;color:#a6e22e&#34;&gt;cmp&lt;/span&gt;(Edge a, Edge b)&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;{&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;  &lt;span style=&#34;color:#66d9ef&#34;&gt;return&lt;/span&gt; a.w &lt;span style=&#34;color:#f92672&#34;&gt;&amp;lt;&lt;/span&gt; b.w; &lt;span style=&#34;color:#75715e&#34;&gt;//快排的依据&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;}&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;inline&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;int&lt;/span&gt; &lt;span style=&#34;color:#a6e22e&#34;&gt;find&lt;/span&gt;(&lt;span style=&#34;color:#66d9ef&#34;&gt;int&lt;/span&gt; x)&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;{&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;  &lt;span style=&#34;color:#66d9ef&#34;&gt;while&lt;/span&gt; (x &lt;span style=&#34;color:#f92672&#34;&gt;!=&lt;/span&gt; fa[x])&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    x &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; fa[x] &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; fa[fa[x]];&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;  &lt;span style=&#34;color:#66d9ef&#34;&gt;return&lt;/span&gt; x;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;} &lt;span style=&#34;color:#75715e&#34;&gt;//并查集模板，用while循环比递归版快&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;inline&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;void&lt;/span&gt; &lt;span style=&#34;color:#a6e22e&#34;&gt;kruskal&lt;/span&gt;()&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;{&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;  sort(edge, edge &lt;span style=&#34;color:#f92672&#34;&gt;+&lt;/span&gt; m, cmp); &lt;span style=&#34;color:#75715e&#34;&gt;//将边的权值排序&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;  &lt;span style=&#34;color:#66d9ef&#34;&gt;for&lt;/span&gt; (&lt;span style=&#34;color:#66d9ef&#34;&gt;int&lt;/span&gt; i &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; &lt;span style=&#34;color:#ae81ff&#34;&gt;0&lt;/span&gt;; i &lt;span style=&#34;color:#f92672&#34;&gt;&amp;lt;&lt;/span&gt; m; i&lt;span style=&#34;color:#f92672&#34;&gt;++&lt;/span&gt;)&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;  {&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    eu &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; find(edge[i].u), ev &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; find(edge[i].v);&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    &lt;span style=&#34;color:#66d9ef&#34;&gt;if&lt;/span&gt; (euev)&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;      &lt;span style=&#34;color:#66d9ef&#34;&gt;continue&lt;/span&gt;; &lt;span style=&#34;color:#75715e&#34;&gt;//若出现环，则continue&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    ans &lt;span style=&#34;color:#f92672&#34;&gt;+=&lt;/span&gt; edge[i].w; &lt;span style=&#34;color:#75715e&#34;&gt;//更新答案&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    fa[ev] &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; eu;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    cnt&lt;span style=&#34;color:#f92672&#34;&gt;++&lt;/span&gt;;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    &lt;span style=&#34;color:#66d9ef&#34;&gt;if&lt;/span&gt; (cntn &lt;span style=&#34;color:#f92672&#34;&gt;-&lt;/span&gt; &lt;span style=&#34;color:#ae81ff&#34;&gt;1&lt;/span&gt;)&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;      &lt;span style=&#34;color:#66d9ef&#34;&gt;break&lt;/span&gt;; &lt;span style=&#34;color:#75715e&#34;&gt;//循环结束条件&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;  }&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;}&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;int&lt;/span&gt; &lt;span style=&#34;color:#a6e22e&#34;&gt;main&lt;/span&gt;()&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;{&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;  scanf(&lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#34;%d%d&amp;#34;&lt;/span&gt;, &lt;span style=&#34;color:#f92672&#34;&gt;&amp;amp;&lt;/span&gt;n, &lt;span style=&#34;color:#f92672&#34;&gt;&amp;amp;&lt;/span&gt;m);&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;  &lt;span style=&#34;color:#66d9ef&#34;&gt;for&lt;/span&gt; (&lt;span style=&#34;color:#66d9ef&#34;&gt;int&lt;/span&gt; i &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; &lt;span style=&#34;color:#ae81ff&#34;&gt;1&lt;/span&gt;; i &lt;span style=&#34;color:#f92672&#34;&gt;&amp;lt;=&lt;/span&gt; n; i&lt;span style=&#34;color:#f92672&#34;&gt;++&lt;/span&gt;)&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    fa[i] &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; i; &lt;span style=&#34;color:#75715e&#34;&gt;//初始化并查集&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;  &lt;span style=&#34;color:#66d9ef&#34;&gt;for&lt;/span&gt; (&lt;span style=&#34;color:#66d9ef&#34;&gt;int&lt;/span&gt; i &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; &lt;span style=&#34;color:#ae81ff&#34;&gt;0&lt;/span&gt;; i &lt;span style=&#34;color:#f92672&#34;&gt;&amp;lt;&lt;/span&gt; m; i&lt;span style=&#34;color:#f92672&#34;&gt;++&lt;/span&gt;)&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    scanf(&lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#34;%d%d%d&amp;#34;&lt;/span&gt;, &lt;span style=&#34;color:#f92672&#34;&gt;&amp;amp;&lt;/span&gt;edge[i].u, &lt;span style=&#34;color:#f92672&#34;&gt;&amp;amp;&lt;/span&gt;edge[i].v, &lt;span style=&#34;color:#f92672&#34;&gt;&amp;amp;&lt;/span&gt;edge[i].w);&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;  kruskal();&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;  printf(&lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#34;%d&amp;#34;&lt;/span&gt;, ans);&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;  &lt;span style=&#34;color:#66d9ef&#34;&gt;return&lt;/span&gt; &lt;span style=&#34;color:#ae81ff&#34;&gt;0&lt;/span&gt;;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;}&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;</description>
+			</item>
+			<item>
+				<title>最近公共祖先lca</title>
+				<link>/article/last-common-ancestor-lca/</link>
+				<pubDate>Wed, 17 Mar 2021 23:50:14 +0000</pubDate>
+				<guid>/article/last-common-ancestor-lca/</guid>
+				<description>&lt;h2 id=&#34;含义&#34;&gt;含义&lt;/h2&gt;&#xA;&lt;p&gt;对于有根树 T 的两个结点 u、v，最近公共祖先 LCA(T,u,v)表示一个结点 x，满足 x 是 u 和 v 的&lt;a href=&#34;https://baike.baidu.com/item/%E7%A5%96%E5%85%88/5631369&#34;&gt;祖先&lt;/a&gt;且 x 的深度尽&lt;a href=&#34;https://baike.baidu.com/item/%E5%8F%AF%E8%83%BD/62866&#34;&gt;可能&lt;/a&gt;大。在这里，一个节点也可以是它自己的祖先。&lt;/p&gt;&#xA;&lt;h2 id=&#34;算法思路&#34;&gt;算法思路&lt;/h2&gt;&#xA;&lt;p&gt;下图所示:&lt;/p&gt;&#xA;&lt;p&gt;&lt;img src=&#34;https://static.aecra.cn/markdown/202102/4c5ed6b25c4b555414050b43986d401b.png&#34; alt=&#34;bb73de32-56db-416f-85e7-adf0128baf75&#34;&gt;&lt;/p&gt;&#xA;&lt;p&gt;4 和 5 的 LCA 就是 2，那怎么求呢？&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>拓展欧几里得定理</title>
+				<link>/article/extended-euclidean-theorem/</link>
+				<pubDate>Mon, 08 Mar 2021 19:02:08 +0000</pubDate>
+				<guid>/article/extended-euclidean-theorem/</guid>
+				<description>&lt;h2 id=&#34;简述&#34;&gt;简述&lt;/h2&gt;&#xA;&lt;p&gt;拓展欧几里得定理也称辗转相除法&lt;/p&gt;&#xA;&lt;p&gt;公示表述：gcd(a,b)=gcd(b,a mod b)；&lt;/p&gt;&#xA;&lt;p&gt;具体解释在代码里。&lt;/p&gt;&#xA;&lt;p&gt;（沙雕一下：终极版本为求组合数）&lt;/p&gt;&#xA;&lt;p&gt;补充知识点：&lt;/p&gt;&#xA;&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-c++&#34; data-lang=&#34;c++&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;a &lt;span style=&#34;color:#f92672&#34;&gt;/&lt;/span&gt; b &lt;span style=&#34;color:#f92672&#34;&gt;%&lt;/span&gt; c &lt;span style=&#34;color:#f92672&#34;&gt;!=&lt;/span&gt; ((a &lt;span style=&#34;color:#f92672&#34;&gt;%&lt;/span&gt; c) &lt;span style=&#34;color:#f92672&#34;&gt;/&lt;/span&gt; (b &lt;span style=&#34;color:#f92672&#34;&gt;%&lt;/span&gt; c)) &lt;span style=&#34;color:#f92672&#34;&gt;%&lt;/span&gt; c&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;为了解决这个问题，出现了乘法逆元，若 b*x mod c=1,则 x 为 b 模 c 的乘法逆元&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>快速幂和快速幂取模</title>
+				<link>/article/fast-power-and-fast-power-modulus/</link>
+				<pubDate>Thu, 04 Mar 2021 10:43:14 +0000</pubDate>
+				<guid>/article/fast-power-and-fast-power-modulus/</guid>
+				<description>&lt;p&gt;首先，快速幂的目的就是做到快速求幂，假设我们要求 a^b，按照朴素算法就是把 a 连乘 b 次，这样一来时间复杂度是 O(b)也即是 O(n)级别，快速幂能做到 O(logn)，快了好多好多。它的原理如下：&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>拓扑排序</title>
+				<link>/article/topological-sorting/</link>
+				<pubDate>Sun, 28 Feb 2021 13:14:08 +0000</pubDate>
+				<guid>/article/topological-sorting/</guid>
+				<description>&lt;h2 id=&#34;百度百科&#34;&gt;百度百科&lt;/h2&gt;&#xA;&lt;p&gt;对一个有向无环图(Directed Acyclic Graph 简称 DAG)G 进行拓扑排序，是将 G 中所有顶点排成一个线性序列，使得图中任意一对顶点 u 和 v，若边(u,v)∈E(G)，则 u 在线性序列中出现在 v 之前。通常，这样的线性序列称为满足拓扑次序(Topological Order)的序列，简称拓扑序列。简单的说，由某个集合上的一个偏序得到该集合上的一个全序，这个操作称之为拓扑排序。&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>链式前向星</title>
+				<link>/article/chain-forward-star/</link>
+				<pubDate>Fri, 26 Feb 2021 18:59:07 +0000</pubDate>
+				<guid>/article/chain-forward-star/</guid>
+				<description>&lt;h2 id=&#34;介绍&#34;&gt;介绍&lt;/h2&gt;&#xA;&lt;p&gt;有权边的图的存储一般有两种：邻接矩阵、前向星。&lt;/p&gt;&#xA;&lt;p&gt;若图是稀疏图，边很少，开二维数组 a[][]很浪费;若点很多(如 10000 个点)a[10000][10000]又会爆.只能用前向星做。&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Floyd 最小环算法</title>
+				<link>/article/floyd-minimum-ring/</link>
+				<pubDate>Sat, 20 Feb 2021 16:38:46 +0000</pubDate>
+				<guid>/article/floyd-minimum-ring/</guid>
+				<description>&lt;h2 id=&#34;思路一&#34;&gt;思路一&lt;/h2&gt;&#xA;&lt;p&gt;首先，理解 Floyd 算法是按照点的编号增加的顺序更新最短路径的。&lt;/p&gt;&#xA;&lt;p&gt;因为 Floyd 算法基于动态规划思想，动态规划过程必定存在一个顺序，这里的顺序就是节点编号增加的顺序。那么如果存在这个最小环，会在这个环中的编号最大的那个点 u 更新之前发现这个环。&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Tarjan 强连通算法</title>
+				<link>/article/tarjan-strong-connectivity-algorithm/</link>
+				<pubDate>Fri, 19 Feb 2021 14:42:09 +0000</pubDate>
+				<guid>/article/tarjan-strong-connectivity-algorithm/</guid>
+				<description>&lt;h2 id=&#34;定义&#34;&gt;定义&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;1、有向图 G 中，以顶点 v 为起点的弧的数目称为 v 的出度，记做 deg+（v）；以顶点 v 为终点的弧的数目称为 v 的入度，记做 deg-（v）。&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;2、如果在有向图 G 中，有一条&amp;lt;u，v&amp;gt;有向道路，则 v 称为 u 可达的，或者说，从 u 可达 v。&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;3、如果有向图 G 的任意两个顶点都互相可达，则称图 G 是强连通图，如果有向图 G 存在两顶点 u 和 v 使得 u 不能到 v，或者 v 不能到 u，则称图 G 是强非连通图。&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;4、如果有向图 G 不是强连通图，他的子图 G2 是强连通图，点 v 属于 G2，任意包含 v 的强连通子图也是 G2 的子图，则乘 G2 是有向图 G 的极大强连通子图，也称强连通分量。&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;5、什么是强连通？强连通其实就是指图中有两点 u，v。使得能够找到有向路径从 u 到 v 并且也能够找到有向路径从 v 到 u，则称 u，v 是强连通的。&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+			</item>
+			<item>
+				<title>最短路问题</title>
+				<link>/article/shortest-path-problem/</link>
+				<pubDate>Thu, 18 Feb 2021 20:52:34 +0000</pubDate>
+				<guid>/article/shortest-path-problem/</guid>
+				<description>&lt;h2 id=&#34;弗洛伊德算法&#34;&gt;弗洛伊德算法&lt;/h2&gt;&#xA;&lt;p&gt;通过中间节点 k 来实现 i 和 j 的距离缩短，空间和时间复杂度都为 n3，一般数据在 400 以内可以使用。&lt;/p&gt;&#xA;&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-c++&#34; data-lang=&#34;c++&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;for&lt;/span&gt; (&lt;span style=&#34;color:#66d9ef&#34;&gt;int&lt;/span&gt; i &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; &lt;span style=&#34;color:#ae81ff&#34;&gt;0&lt;/span&gt;; i &lt;span style=&#34;color:#f92672&#34;&gt;&amp;lt;&lt;/span&gt; n; i&lt;span style=&#34;color:#f92672&#34;&gt;++&lt;/span&gt;)&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;  &lt;span style=&#34;color:#66d9ef&#34;&gt;for&lt;/span&gt; (&lt;span style=&#34;color:#66d9ef&#34;&gt;int&lt;/span&gt; j &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; &lt;span style=&#34;color:#ae81ff&#34;&gt;0&lt;/span&gt;; j &lt;span style=&#34;color:#f92672&#34;&gt;&amp;lt;&lt;/span&gt; n; j&lt;span style=&#34;color:#f92672&#34;&gt;++&lt;/span&gt;)&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    &lt;span style=&#34;color:#66d9ef&#34;&gt;for&lt;/span&gt; (&lt;span style=&#34;color:#66d9ef&#34;&gt;int&lt;/span&gt; k &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; &lt;span style=&#34;color:#ae81ff&#34;&gt;0&lt;/span&gt;; k &lt;span style=&#34;color:#f92672&#34;&gt;&amp;lt;&lt;/span&gt; n; k&lt;span style=&#34;color:#f92672&#34;&gt;++&lt;/span&gt;)&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;      &lt;span style=&#34;color:#66d9ef&#34;&gt;if&lt;/span&gt; (ai &lt;span style=&#34;color:#f92672&#34;&gt;&amp;lt;&lt;/span&gt; inf &lt;span style=&#34;color:#f92672&#34;&gt;&amp;amp;&amp;amp;&lt;/span&gt; ak &lt;span style=&#34;color:#f92672&#34;&gt;&amp;lt;&lt;/span&gt; inf)&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;      {&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;        &lt;span style=&#34;color:#66d9ef&#34;&gt;if&lt;/span&gt; (ai &lt;span style=&#34;color:#f92672&#34;&gt;+&lt;/span&gt; ak &lt;span style=&#34;color:#f92672&#34;&gt;&amp;lt;&lt;/span&gt; ai)&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;        {&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;          ai &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; ai &lt;span style=&#34;color:#f92672&#34;&gt;+&lt;/span&gt; ak;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;        }&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;      }&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h2 id=&#34;迪杰斯特拉算法&#34;&gt;迪杰斯特拉算法&lt;/h2&gt;&#xA;&lt;p&gt;指定一个点到其余各个顶点的最短路径，也叫“单源最短路径”。&lt;/p&gt;</description>
+			</item>
+	</channel>
 </rss>

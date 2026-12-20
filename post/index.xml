@@ -1,432 +1,437 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>Posts on Tian Jiale&#39;s Blog</title>
-    <link>/post/</link>
-    <description>Recent content in Posts on Tian Jiale&#39;s Blog</description>
-    <generator>Hugo</generator>
-    <language>zh-cn</language>
-    <lastBuildDate>Sat, 22 Jun 2024 10:15:45 +0000</lastBuildDate>
-    <atom:link href="/post/index.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>汽车续航的NEDC、WLTC、CLTC工况是什么？</title>
-      <link>/article/what-are-nedc-wltc-cltc-driving-cycles-for-automobiles/</link>
-      <pubDate>Sat, 22 Jun 2024 10:15:45 +0000</pubDate>
-      <guid>/article/what-are-nedc-wltc-cltc-driving-cycles-for-automobiles/</guid>
-      <description>为什么需要测试工况？ 汽车续航是电动汽车的重要指标之一，它直接影响了电动汽车的使用体验。在实际使用中，电动汽车的续航里程受到很多因素的影响，例</description>
-    </item>
-    <item>
-      <title>P2P文件共享系统中网络编码译码算法</title>
-      <link>/article/network-encoding-and-decoding-algorithm-in-p2p-file-sharing-system/</link>
-      <pubDate>Tue, 15 Aug 2023 20:46:43 +0000</pubDate>
-      <guid>/article/network-encoding-and-decoding-algorithm-in-p2p-file-sharing-system/</guid>
-      <description>摘要 P2P 文件共享在互联网上越来越受欢迎，其中基于 P2P 技术的内容分发系统 BitTorrent 是最广泛应用的一种。然而，该系统存在一些限制，包括对种子节点的依赖性过强</description>
-    </item>
-    <item>
-      <title>使用 ClashForWindows 时的一些问题</title>
-      <link>/article/problems-in-using-clashforwindows/</link>
-      <pubDate>Thu, 26 Jan 2023 21:34:00 +0000</pubDate>
-      <guid>/article/problems-in-using-clashforwindows/</guid>
-      <description>什么是 ClashForWindows ClashForWindows 是一个开源的 Clash 的图形化界面，可以在 Windows 上使用。既然看了这篇文章，那就意味着你已经知道 Clash 是什么了，所以这里就不再赘述了。 安装 我选择的是</description>
-    </item>
-    <item>
-      <title>GDB 简要使用说明</title>
-      <link>/article/brief-instructions-for-using-gdb/</link>
-      <pubDate>Mon, 31 Oct 2022 20:27:48 +0000</pubDate>
-      <guid>/article/brief-instructions-for-using-gdb/</guid>
-      <description>什么是 GDB？ GDB 是 GNU Project 调试器，它允许您查看另一个程序在执行时“内部”发生了什么——或者在它崩溃时另一个程序正在做什么。 GDB 可以做四种主要的事情</description>
-    </item>
-    <item>
-      <title>Golang 中的 GC 算法：三色标记与混合写屏障</title>
-      <link>/article/gc-algorithm-in-golang-tri-color-marking-and-hybrid-write-barrier/</link>
-      <pubDate>Thu, 20 Oct 2022 20:07:32 +0000</pubDate>
-      <guid>/article/gc-algorithm-in-golang-tri-color-marking-and-hybrid-write-barrier/</guid>
-      <description>标记清除法 在 v1.0~v1.3 版本中都是用的是标记清除算法。首先我们需要了解 STW（Stop The World）是什么，顾名思义，STW 是将当前程序完全暂停，不执</description>
-    </item>
-    <item>
-      <title>在 Golang 中使用优先队列</title>
-      <link>/article/use-priority-queue-in-golang/</link>
-      <pubDate>Tue, 13 Sep 2022 23:41:00 +0000</pubDate>
-      <guid>/article/use-priority-queue-in-golang/</guid>
-      <description>在 Golang 中我们可以找到 heap 的实现，但是，基于 heap 的优先队列没有提供支持，只在 heap 文档中提供了优先队列的一个示例，Go 团队是在是太狗了，这对于我们这些要</description>
-    </item>
-    <item>
-      <title>Podman 构建过程强制终止时构建容器残留问题</title>
-      <link>/article/podman-build-container-residual-problem-when-the-build-process-is-forced-to-terminate/</link>
-      <pubDate>Tue, 16 Aug 2022 10:43:50 +0000</pubDate>
-      <guid>/article/podman-build-container-residual-problem-when-the-build-process-is-forced-to-terminate/</guid>
-      <description>问题描述 先简要描述一下，在构建 Podman 过程中，如果使用 Ctrl + C 强制终止，会使构建中的容器残留在 Podman 中，不仅占用空间还影响无用镜像的删除。 之前多次构建时</description>
-    </item>
-    <item>
-      <title>wsl 中构建 Golang 项目时网络代理引起构建卡壳的问题</title>
-      <link>/article/web-proxy-causes-build-jam-when-building-golang-projects-in-wsl/</link>
-      <pubDate>Sat, 13 Aug 2022 21:09:21 +0000</pubDate>
-      <guid>/article/web-proxy-causes-build-jam-when-building-golang-projects-in-wsl/</guid>
-      <description>问题背景和描述 Windows 系统中使用 Clash-for-Windows 作为代理应用，同时 wsl 中设置了系统代理，配置如下： export http_proxy=&amp;#34;http://192.168.1.3:7890/&amp;#34; export https_proxy=&amp;#34;http://192.168.1.3:7890/&amp;#34; export ftp_proxy=&amp;#34;http://192.168.1.3:7890/&amp;#34; export no_proxy=&amp;#34;127.0.0.1,localhost&amp;#34; export HTTP_PROXY=&amp;#34;http://192.168.1.3:7890/&amp;#34; export HTTPS_PROXY=&amp;#34;http://192.168.1.3:7890/&amp;#34; export FTP_PROXY=&amp;#34;http://192.168.1.3:7890/&amp;#34; export NO_PROXY=&amp;#34;127.0.0.1,localhost&amp;#34; 我的目标是构建 Golang 应用，涉及到的 Dockerfile</description>
-    </item>
-    <item>
-      <title>NGINX 问题集锦</title>
-      <link>/article/collection-of-nginx-issues/</link>
-      <pubDate>Thu, 14 Jul 2022 11:25:54 +0000</pubDate>
-      <guid>/article/collection-of-nginx-issues/</guid>
-      <description>NGINX 安装 NGINX 入门指导 网站强制使用 HTTPS 监听 80 端口上的所有请求，将其重定向到 443 端口，之后每个服务只需要监听 443 端口上对应的域名即可。 server { listen 80 default_server; server_name _; return 301 https://$host$request_uri;</description>
-    </item>
-    <item>
-      <title>为服务器配置畅通的网络环境</title>
-      <link>/article/configure-a-smooth-network-environment-for-the-server/</link>
-      <pubDate>Thu, 26 May 2022 19:00:25 +0000</pubDate>
-      <guid>/article/configure-a-smooth-network-environment-for-the-server/</guid>
-      <description>简述 因为国内网络不能畅通，在配置服务器和更新资源时常常需要更换成国内的镜像源，过多的配置实在是繁杂，倒不如直接将本机流量转发到处于正常的网络</description>
-    </item>
-    <item>
-      <title>使用 Kong 搭建网关</title>
-      <link>/article/build-a-gateway-by-kong/</link>
-      <pubDate>Fri, 20 May 2022 19:31:35 +0000</pubDate>
-      <guid>/article/build-a-gateway-by-kong/</guid>
-      <description>为什么要自己搭建网关？ 首先明确网关的用途，我使用网关完全是统一管理自己的各种后台接口。在搭建自己的网关前我的后台接口十分散乱，有的部署在云函</description>
-    </item>
-    <item>
-      <title>GO 中哈希表的实现</title>
-      <link>/article/hash-table-implementation-in-go/</link>
-      <pubDate>Wed, 20 Apr 2022 19:51:21 +0000</pubDate>
-      <guid>/article/hash-table-implementation-in-go/</guid>
-      <description>什么是哈希表 哈希表是键值对映射的数据结构，可以通过键对数据进行存取，其中实现的关键是哈希函数和哈希冲突。 哈希函数提供了对键的散列编码，可以将</description>
-    </item>
-    <item>
-      <title>Vim 命令速查表</title>
-      <link>/article/vim-command-manual/</link>
-      <pubDate>Mon, 04 Apr 2022 15:51:45 +0000</pubDate>
-      <guid>/article/vim-command-manual/</guid>
-      <description>光标移动 注：一般模式下，任意一个动作都可以重复。 h # 光标左移，同 &amp;lt;Left&amp;gt; 键 j # 光标下移，同 &amp;lt;Down&amp;gt; 键 k # 光标上移，同 &amp;lt;Up&amp;gt; 键 l # 光标右移，同 &amp;lt;Right&amp;gt; 键 Ctrl+e # 向上滚动</description>
-    </item>
-    <item>
-      <title>RFC6749 | OAuth 2.0 授权框架 中文版</title>
-      <link>/article/the-oauth-2.0-authorization-framework-in-chinese/</link>
-      <pubDate>Mon, 21 Feb 2022 22:44:13 +0000</pubDate>
-      <guid>/article/the-oauth-2.0-authorization-framework-in-chinese/</guid>
-      <description>前言 摘要 OAuth2.0 授权框架允许第三方应用获取对 HTTP 服务的有限的访问权限，既可以以资源所有者名义在资源所有者和 HTTP 服务之间进行允许的交互，也可以允许第三方</description>
-    </item>
-    <item>
-      <title>Vmware 开发虚拟机随系统启动与关闭</title>
-      <link>/article/vmware-development-virtual-machine-starts-and-shuts-down-with-the-system/</link>
-      <pubDate>Sun, 13 Feb 2022 20:19:13 +0000</pubDate>
-      <guid>/article/vmware-development-virtual-machine-starts-and-shuts-down-with-the-system/</guid>
-      <description>Vmware 虚拟机开发的缘由 Windows 开发有时总是那么地不尽人意，尤其是当开发的服务需要在 Linux 中运行时，如果使用 Windows 开发，总是会出现一些莫名其妙的问题，所以使用 Linux</description>
-    </item>
-    <item>
-      <title>排序算法</title>
-      <link>/article/sorting-algorithm/</link>
-      <pubDate>Sun, 13 Feb 2022 11:58:25 +0000</pubDate>
-      <guid>/article/sorting-algorithm/</guid>
-      <description>插入排序 Java public class Insertion { private Insertion() { } public static void sort(Comparable[] a) { int n = a.length; for (int i = 1; i &amp;lt; n; i++) { for (int j = i; j &amp;gt; 0 &amp;amp;&amp;amp; less(a[j], a[j-1]); j--) { exch(a, j, j-1); } } } private static boolean less(Comparable v, Comparable w) { return v.compareTo(w) &amp;lt; 0; } private static void exch(Object[] a,</description>
-    </item>
-    <item>
-      <title>Nginx 中按域名转发 TCP 连接</title>
-      <link>/article/forwarding-tcp-connections-by-domain-name-in-nginx/</link>
-      <pubDate>Fri, 11 Feb 2022 17:08:45 +0000</pubDate>
-      <guid>/article/forwarding-tcp-connections-by-domain-name-in-nginx/</guid>
-      <description>编译安装 Nginx 上接 NGINX 入门指导,由于安装版本号为 1.20.1 所以不考虑旧版适配问题，其中编译选项增加的模块 --with-stream 和 --with-stream_ssl_preread_module 就是本次需要的功能模块。 配置 Nginx 由于是转发的 TCP</description>
-    </item>
-    <item>
-      <title>PowerShell 美化之 ys 主题</title>
-      <link>/article/powershell-beautification-for-ys-themes/</link>
-      <pubDate>Sun, 12 Dec 2021 17:06:38 +0000</pubDate>
-      <guid>/article/powershell-beautification-for-ys-themes/</guid>
-      <description>简要说明 这篇文章本来是没有的，但之前突发奇想在 Windows上整了一个 Oh My Zsh，见文章Windows 中使用 Oh My Zsh 的各种方式，可 TMD 第二天就卡</description>
-    </item>
-    <item>
-      <title>Windows 中使用 Oh My Zsh 的各种方式</title>
-      <link>/article/use-oh-my-zsh-in-windows/</link>
-      <pubDate>Fri, 10 Dec 2021 16:00:28 +0000</pubDate>
-      <guid>/article/use-oh-my-zsh-in-windows/</guid>
-      <description>方式介绍 首先需要明确的是 zsh 不存在 Windows 版本的命令工具。所以在实现上都需要我们有一个 Linux 系统。在 Windows 中既有 WSL2 这种 Windows 支持的 Linux 子系统，也可以使用 cygwin 和 MSYS2 这类</description>
-    </item>
-    <item>
-      <title>修改 Git 记录中的作者信息</title>
-      <link>/article/change-author-in-git-commit/</link>
-      <pubDate>Thu, 09 Dec 2021 21:01:46 +0000</pubDate>
-      <guid>/article/change-author-in-git-commit/</guid>
-      <description>Git 设置用户名和邮箱 既然要做多人开发，那么必然要设置不同的用户名和邮箱，下面是设置的命令。 # 全局设置 git config --global user.name &amp;lt;username&amp;gt; git config --global user.email &amp;lt;email&amp;gt; # 分支设置 git config user.name &amp;lt;username&amp;gt; git config</description>
-    </item>
-    <item>
-      <title>JavaScript 实现发布订阅</title>
-      <link>/article/implementation-publish-and-subscription-by-javascript/</link>
-      <pubDate>Sun, 05 Dec 2021 21:38:25 +0000</pubDate>
-      <guid>/article/implementation-publish-and-subscription-by-javascript/</guid>
-      <description>事由 在开发微信小程序的过程中，因为要维护全局用户数据，所以各个页面都要从 app.js 同步用户数据；另外在一些其他的全局数据中也需要使用此功能。 在微信开</description>
-    </item>
-    <item>
-      <title>Go 中的面向对象</title>
-      <link>/article/object-oriented-in-go/</link>
-      <pubDate>Mon, 22 Nov 2021 18:11:40 +0000</pubDate>
-      <guid>/article/object-oriented-in-go/</guid>
-      <description>结构体 Golang 中没有类，但可以定义类型上的方法，同时有接口，可以通过接口定义对象的要求。也可以通过类型定义对象的构造方法及行为。 什么是结构体？在 Go</description>
-    </item>
-    <item>
-      <title>Windows &amp; Linux 双系统启动引导问题</title>
-      <link>/article/windows-linux-dual-system-boot-problem/</link>
-      <pubDate>Thu, 28 Oct 2021 18:52:34 +0000</pubDate>
-      <guid>/article/windows-linux-dual-system-boot-problem/</guid>
-      <description>问题描述 该问题是 Windows 和 Linux 双系统中，因先安装 Windows 后安装 Linux 而导致 Linux 引导 Windows。该情况下系统可以正常启动，无论启动 Windows 还是 Linux 都是没问题的，至于为</description>
-    </item>
-    <item>
-      <title>如何优雅地实现 async/await 的错误处理</title>
-      <link>/article/how-to-gracefully-implement-async-await-error-handing/</link>
-      <pubDate>Mon, 18 Oct 2021 16:53:59 +0000</pubDate>
-      <guid>/article/how-to-gracefully-implement-async-await-error-handing/</guid>
-      <description>异步编程 该部分可以参考 JavaScript 中的异步编程，其中较为详细地介绍了各种异步编程的实现方案的优缺点，为了方便开发我使用了 async/await 方式去解决异步编程的问题。 错</description>
-    </item>
-    <item>
-      <title>Go 的异常处理</title>
-      <link>/article/go-exception-handling/</link>
-      <pubDate>Tue, 12 Oct 2021 20:44:50 +0000</pubDate>
-      <guid>/article/go-exception-handling/</guid>
-      <description>前言 Go 语言追求简洁优雅，所以，Go 语言不支持传统的 try … catch … finally 这种异常，因为 Go 语言的设计者们认为，将异常与控制结构混在一起会很容易使得代码变得</description>
-    </item>
-    <item>
-      <title>记 SSL 证书使用一大坑</title>
-      <link>/article/remember-a-bug-in-use-ssl-certificates/</link>
-      <pubDate>Fri, 17 Sep 2021 15:37:09 +0000</pubDate>
-      <guid>/article/remember-a-bug-in-use-ssl-certificates/</guid>
-      <description>SSL 是什么？ SSL(Secure Sockets Layer 安全套接字协议),及其继任者传输层安全（Transport Layer Security，TLS）是为网络通信提供安全及数据完整性的一种</description>
-    </item>
-    <item>
-      <title>docker 镜像的创建</title>
-      <link>/article/create-docker-image/</link>
-      <pubDate>Sun, 04 Jul 2021 10:23:09 +0000</pubDate>
-      <guid>/article/create-docker-image/</guid>
-      <description>docker 镜像是什么？ Docker 镜像 是一个特殊的文件系统，除了提供容器运行时所需的程序、库、资源、配置等文件外，还包含了一些为运行时准备的一些配置参数（如匿</description>
-    </item>
-    <item>
-      <title>NGINX 入门指导</title>
-      <link>/article/nginx-getting-started-guide/</link>
-      <pubDate>Sat, 03 Jul 2021 08:50:45 +0000</pubDate>
-      <guid>/article/nginx-getting-started-guide/</guid>
-      <description>简介 Nginx 是一款轻量级的 HTTP 服务器，采用事件驱动的异步非阻塞处理方式框架，这让其具有极好的 IO 性能，时常用于服务端的反向代理和负载均衡。 快速入门 安装</description>
-    </item>
-    <item>
-      <title>KMP 字符串匹配算法</title>
-      <link>/article/kmp-string-matching-algorithm/</link>
-      <pubDate>Mon, 24 May 2021 19:41:22 +0000</pubDate>
-      <guid>/article/kmp-string-matching-algorithm/</guid>
-      <description>暴力算法低效在哪？ 字符串匹配如果使用暴力写法的话，我们需要不断移动匹配字符串的位置，同时一一对比此时字符串是否相同。这个过程中有没有浪费时间</description>
-    </item>
-    <item>
-      <title>axios 入门和源码分析</title>
-      <link>/article/introduction-to-axios-and-source-code-analysis/</link>
-      <pubDate>Sat, 17 Apr 2021 00:26:25 +0000</pubDate>
-      <guid>/article/introduction-to-axios-and-source-code-analysis/</guid>
-      <description>http 介绍 概述 HTTP 是一种能够获取如 HTML 这样的网络资源的 protocol(通讯协议)。它是在 Web 上进行数据交换的基础，是一种 client-server 协议，也就是说，请求通常是</description>
-    </item>
-    <item>
-      <title>webpack 学习笔记</title>
-      <link>/article/webpack-learning-notes/</link>
-      <pubDate>Sat, 27 Mar 2021 22:55:10 +0000</pubDate>
-      <guid>/article/webpack-learning-notes/</guid>
-      <description>webpack 简介 webpack 是什么 webpack 是一种前端资源构建工具，一个静态模块打包器(module bundler)。 在 webpack 看来, 前端的所有资源文件(js/json/cs</description>
-    </item>
-    <item>
-      <title>最小生成树（kruskal 算法）</title>
-      <link>/article/minimum-spanning-tree-kruskal-algorithm/</link>
-      <pubDate>Sat, 27 Mar 2021 22:47:46 +0000</pubDate>
-      <guid>/article/minimum-spanning-tree-kruskal-algorithm/</guid>
-      <description>说明 此算法可以称为“加边法”，初始最小生成树边数为 0，每迭代一次就选择一条满足条件的最小代价边，加入到最小生成树的边集合里。 实现思路 把图中的</description>
-    </item>
-    <item>
-      <title>更换国内源</title>
-      <link>/article/replace-domestic-source/</link>
-      <pubDate>Wed, 24 Mar 2021 16:44:54 +0000</pubDate>
-      <guid>/article/replace-domestic-source/</guid>
-      <description>pip 国内源 豆瓣 http://pypi.douban.com/simple/ 清华大学 https://pypi.tuna.tsinghua.edu.cn/simple/ 阿里云 https://mirrors.aliyun.com/pypi/simple/ 中国科技大学 https://pypi.mirrors.ustc.edu.cn/simple/ 临时更换 pip install pythonModuleName -i https://mirrors.aliyun.com/pypi/simple 永久更换 windows 直接在 user 目录中创建一个 pip 目录，如：C:\Users\xx\pip，</description>
-    </item>
-    <item>
-      <title>最近公共祖先lca</title>
-      <link>/article/last-common-ancestor-lca/</link>
-      <pubDate>Wed, 17 Mar 2021 23:50:14 +0000</pubDate>
-      <guid>/article/last-common-ancestor-lca/</guid>
-      <description>含义 对于有根树 T 的两个结点 u、v，最近公共祖先 LCA(T,u,v)表示一个结点 x，满足 x 是 u 和 v 的祖先且 x 的深度尽可能大。在这里，一个节点也</description>
-    </item>
-    <item>
-      <title>Promise 深入 &#43; 自定义 Promise</title>
-      <link>/article/promise-deep-custom-promise/</link>
-      <pubDate>Mon, 15 Mar 2021 16:06:58 +0000</pubDate>
-      <guid>/article/promise-deep-custom-promise/</guid>
-      <description>前置知识准备 函数对象与实例对象 函数对象：将函数作为对象使用时, 简称为函数对象。 实例对象：new 函数产生的对象, 简称为实例对象。 function Fn() { // Fn函</description>
-    </item>
-    <item>
-      <title>JavaScript 中 call()、apply()、bind() 的用法差异</title>
-      <link>/article/differences-in-the-usage-of-call-apply-and-bind-in-javascript/</link>
-      <pubDate>Sun, 14 Mar 2021 23:47:57 +0000</pubDate>
-      <guid>/article/differences-in-the-usage-of-call-apply-and-bind-in-javascript/</guid>
-      <description>对象中 this 指向问题 var name = &amp;#39;小王&amp;#39;, age = 17; var persion = { name: &amp;#39;小王&amp;#39;, myAge: this.age, introduce() { console.log(&amp;#39;我叫&amp;#</description>
-    </item>
-    <item>
-      <title>Ubuntu、Deepin 安装软件</title>
-      <link>/article/ubuntu-deepin-installation-software/</link>
-      <pubDate>Fri, 12 Mar 2021 19:47:32 +0000</pubDate>
-      <guid>/article/ubuntu-deepin-installation-software/</guid>
-      <description>apt-get 安装 apt-get，是一条 linux 命令，适用于 deb 包管理式的操作系统，主要用于自动从互联网的软件仓库中搜索、安装、升级、卸载软件或操作系统。如果下</description>
-    </item>
-    <item>
-      <title>拓展欧几里得定理</title>
-      <link>/article/extended-euclidean-theorem/</link>
-      <pubDate>Mon, 08 Mar 2021 19:02:08 +0000</pubDate>
-      <guid>/article/extended-euclidean-theorem/</guid>
-      <description>简述 拓展欧几里得定理也称辗转相除法 公示表述：gcd(a,b)=gcd(b,a mod b)； 具体解释在代码里。 （沙雕一下：终极版本为求组合数） 补充知</description>
-    </item>
-    <item>
-      <title>JavaScript 中的异步编程</title>
-      <link>/article/asynchronous-programming-in-javascript/</link>
-      <pubDate>Fri, 05 Mar 2021 20:54:11 +0000</pubDate>
-      <guid>/article/asynchronous-programming-in-javascript/</guid>
-      <description>什么是异步编程 在谈论异步编程概念之提前，先了解什么是同步编程。同步编程是指程序的执行是按着代码顺序执行的，若一段代码因任何原因而卡住（htt</description>
-    </item>
-    <item>
-      <title>快速幂和快速幂取模</title>
-      <link>/article/fast-power-and-fast-power-modulus/</link>
-      <pubDate>Thu, 04 Mar 2021 10:43:14 +0000</pubDate>
-      <guid>/article/fast-power-and-fast-power-modulus/</guid>
-      <description>首先，快速幂的目的就是做到快速求幂，假设我们要求 a^b，按照朴素算法就是把 a 连乘 b 次，这样一来时间复杂度是 O(b)也即是 O(n)级别，快速幂</description>
-    </item>
-    <item>
-      <title>计算机视觉-目标检测</title>
-      <link>/article/computer-vision-target-detection/</link>
-      <pubDate>Wed, 03 Mar 2021 20:06:10 +0000</pubDate>
-      <guid>/article/computer-vision-target-detection/</guid>
-      <description>图像预处理 空间域处理 点运算 HE 直方图均衡 AHE 自适应直方图均衡（局部均衡、模板滑动） CLAHE 限制对比度自适应直方图均衡（裁剪均衡直方图、线性插值） 形态学</description>
-    </item>
-    <item>
-      <title>拓扑排序</title>
-      <link>/article/topological-sorting/</link>
-      <pubDate>Sun, 28 Feb 2021 13:14:08 +0000</pubDate>
-      <guid>/article/topological-sorting/</guid>
-      <description>百度百科 对一个有向无环图(Directed Acyclic Graph 简称 DAG)G 进行拓扑排序，是将 G 中所有顶点排成一个线性序列，使得图中任意一对顶点 u 和 v，若边(u,v</description>
-    </item>
-    <item>
-      <title>链式前向星</title>
-      <link>/article/chain-forward-star/</link>
-      <pubDate>Fri, 26 Feb 2021 18:59:07 +0000</pubDate>
-      <guid>/article/chain-forward-star/</guid>
-      <description>介绍 有权边的图的存储一般有两种：邻接矩阵、前向星。 若图是稀疏图，边很少，开二维数组 a[][]很浪费;若点很多(如 10000 个点)a[10000][1</description>
-    </item>
-    <item>
-      <title>巴什（Bash）博弈和尼姆（Nimm）博弈</title>
-      <link>/article/bash-game-and-nimm-game/</link>
-      <pubDate>Thu, 25 Feb 2021 14:35:42 +0000</pubDate>
-      <guid>/article/bash-game-and-nimm-game/</guid>
-      <description>巴什（Bash）博弈 题目： 只有一堆 n 个物品，两个人轮流从这堆物品中取物， 规定每次至少取一个，最多取 m 个。最后取光者得胜。问是否存在先手必胜的</description>
-    </item>
-    <item>
-      <title>使用 Hexo 之后原有博客怎么办？</title>
-      <link>/article/what-about-the-original-blog-after-using-hexo/</link>
-      <pubDate>Mon, 22 Feb 2021 18:57:38 +0000</pubDate>
-      <guid>/article/what-about-the-original-blog-after-using-hexo/</guid>
-      <description>想法与思路 在一月底二月初写了一份博客代码，然后在两天前接触了 Hexo 这个静态博客生成器，悲剧地发现还是这个简单快捷。转为 Hexo 之后原博客代码要想不荒废</description>
-    </item>
-    <item>
-      <title>Vercel 使用之部署博客</title>
-      <link>/article/deployment-blog-used-by-vercel/</link>
-      <pubDate>Mon, 22 Feb 2021 00:08:23 +0000</pubDate>
-      <guid>/article/deployment-blog-used-by-vercel/</guid>
-      <description>Vercel 是什么 如果你曾听说过 ZEIT Now，是的，它是 Vercel 的前身。在去年早些时候，ZEIT Now 进行了「品牌升级」，成为了现在的 Vercel。 注册与安装 首先，</description>
-    </item>
-    <item>
-      <title>快速搭建 Hexo 个人博客并部署至 GitHub</title>
-      <link>/article/quickly-build-hexo-personal-blog-and-deploy-it-to-github/</link>
-      <pubDate>Sun, 21 Feb 2021 23:51:38 +0000</pubDate>
-      <guid>/article/quickly-build-hexo-personal-blog-and-deploy-it-to-github/</guid>
-      <description>准备环境 安装 Git sudo apt install git-core -y 安装 Node.js 使用以下命令安装 Node.js wget -qO- https://raw.github.com/creationix/nvm/master/install.sh | sh 更新一下 source ~/.profile 安装 Node.js nvm install stable 安装 Hexo 安装 cnpm 使用以下命令安装 cnpm npm install -g cnpm --registry=https://registry.npm.taobao.org 安装 hexo-cli 用命令创建 hexo</description>
-    </item>
-    <item>
-      <title>JavaScript 笔记</title>
-      <link>/article/javascript-notes/</link>
-      <pubDate>Sun, 21 Feb 2021 15:27:32 +0000</pubDate>
-      <guid>/article/javascript-notes/</guid>
-      <description>JavaScript 负责页面中的的行为。 它是一门运行在浏览器端的脚本语言。 基础内容 JS 的编写的位置 1.可以编写到标签的指定属性中 &amp;lt;button onclick=&amp;#34;al</description>
-    </item>
-    <item>
-      <title>Floyd 最小环算法</title>
-      <link>/article/floyd-minimum-ring/</link>
-      <pubDate>Sat, 20 Feb 2021 16:38:46 +0000</pubDate>
-      <guid>/article/floyd-minimum-ring/</guid>
-      <description>思路一 首先，理解 Floyd 算法是按照点的编号增加的顺序更新最短路径的。 因为 Floyd 算法基于动态规划思想，动态规划过程必定存在一个顺序，这里的顺序就是节点编</description>
-    </item>
-    <item>
-      <title>Tarjan 强连通算法</title>
-      <link>/article/tarjan-strong-connectivity-algorithm/</link>
-      <pubDate>Fri, 19 Feb 2021 14:42:09 +0000</pubDate>
-      <guid>/article/tarjan-strong-connectivity-algorithm/</guid>
-      <description>定义 1、有向图 G 中，以顶点 v 为起点的弧的数目称为 v 的出度，记做 deg+（v）；以顶点 v 为终点的弧的数目称为 v 的入度，记做 deg-（v）。 2、</description>
-    </item>
-    <item>
-      <title>最短路问题</title>
-      <link>/article/shortest-path-problem/</link>
-      <pubDate>Thu, 18 Feb 2021 20:52:34 +0000</pubDate>
-      <guid>/article/shortest-path-problem/</guid>
-      <description>弗洛伊德算法 通过中间节点 k 来实现 i 和 j 的距离缩短，空间和时间复杂度都为 n3，一般数据在 400 以内可以使用。 for (int i = 0; i &amp;lt; n; i++) for (int j = 0; j &amp;lt; n; j++) for</description>
-    </item>
-    <item>
-      <title>MySQL 数据库</title>
-      <link>/article/mysql-database/</link>
-      <pubDate>Wed, 17 Feb 2021 13:22:57 +0000</pubDate>
-      <guid>/article/mysql-database/</guid>
-      <description>数据库的好处 持久化数据到本地 可以实现结构化查询，方便管理 数据库相关概念 DB：数据库，保存一组有组织的数据的容器 DBMS：数据库管理系统，又称</description>
-    </item>
-    <item>
-      <title>使用 JavaScript 实现打字机效果</title>
-      <link>/article/using-javascript-to-achieve-typewriter-effect/</link>
-      <pubDate>Wed, 17 Feb 2021 13:22:57 +0000</pubDate>
-      <guid>/article/using-javascript-to-achieve-typewriter-effect/</guid>
-      <description>功能：打字机效果、切换光标、设置打字时间间隔和光标闪烁时间间隔 拓展：可以自行修改参数，实现自定义内容 &amp;lt;!DOCTYPE html&amp;gt; &amp;lt;html lang=&amp;#34;en&amp;#34;&amp;gt; &amp;lt;head&amp;gt; &amp;lt;meta name=&amp;#34;viewport&amp;#34; content=&amp;#34;width=device-width&amp;#34; /&amp;gt; &amp;lt;meta charset=&amp;#34;UTF-8&amp;#34; /&amp;gt; &amp;lt;titl</description>
-    </item>
-    <item>
-      <title>C&#43;&#43; 面向对象</title>
-      <link>/article/cpp-object-oriented/</link>
-      <pubDate>Tue, 16 Feb 2021 20:01:41 +0000</pubDate>
-      <guid>/article/cpp-object-oriented/</guid>
-      <description>引用 引用： int n = 4; int &amp;amp; r = n; // r引用了n,r的类型是int &amp;amp; 某个变量的引用，等价与这个变量，相当于这个变量的别名 常引用： int n=4; const int &amp;amp; r = n; // r</description>
-    </item>
-    <item>
-      <title>用 python 操作表格</title>
-      <link>/article/manipulating-tables-with-python/</link>
-      <pubDate>Fri, 12 Feb 2021 13:23:47 +0000</pubDate>
-      <guid>/article/manipulating-tables-with-python/</guid>
-      <description>一、xlrd 和 xlwt 需要先执行 pip3 install xlrd 和 pip3 install xlwt 安装模块 对于 excel 来说，整个 excel 文件称为工作簿，工作簿中的每个页称为工作表，工作表又由单元格组成。 对于 xlrd 和</description>
-    </item>
-    <item>
-      <title>jQuery 笔记</title>
-      <link>/article/jquery-notes/</link>
-      <pubDate>Wed, 10 Feb 2021 10:44:52 +0000</pubDate>
-      <guid>/article/jquery-notes/</guid>
-      <description>jQuery 简介 JavaScript 库的概念 JavaScript 开发的过程中，处理浏览器的兼容很复杂而且很耗时，于是一些封装了这些操作的库应运而生。这些库还会把一些常用的代码进行封装。 把</description>
-    </item>
-    <item>
-      <title>Less 笔记</title>
-      <link>/article/less-notes/</link>
-      <pubDate>Sun, 07 Feb 2021 11:13:35 +0000</pubDate>
-      <guid>/article/less-notes/</guid>
-      <description>less 是一种动态样式语言，属于 css 预处理器的范畴，它扩展了 CSS 语言， 增加了变量、Mixin、函数等特性，使 CSS 更易维护和扩展 LESS 既可以在 客户端 上运行 ，也</description>
-    </item>
-    <item>
-      <title>vue 基础入门</title>
-      <link>/article/introduction-to-vue-basics/</link>
-      <pubDate>Sat, 06 Feb 2021 12:09:14 +0000</pubDate>
-      <guid>/article/introduction-to-vue-basics/</guid>
-      <description>官网 前置知识 完整的学习 vue：html + css、JavaScript、css3、HTML5、第三方库、网络通信、ES6+、webpack、模</description>
-    </item>
-    <item>
-      <title>JavaScript 中 AJAX 的使用</title>
-      <link>/article/use-of-ajax-in-javascript/</link>
-      <pubDate>Fri, 05 Feb 2021 10:17:04 +0000</pubDate>
-      <guid>/article/use-of-ajax-in-javascript/</guid>
-      <description>AJAX = Asynchronous JavaScript and XML（异步的 JavaScript 和 XML）。 AJAX 不是新的编程语言，而是一种使用现有标准的新方法。 AJAX 最大的优点是在不重新加载整个页面的情况下，可以与服</description>
-    </item>
-    <item>
-      <title>HTML &#43; CSS</title>
-      <link>/article/html-css/</link>
-      <pubDate>Sun, 31 Jan 2021 13:18:45 +0000</pubDate>
-      <guid>/article/html-css/</guid>
-      <description>HTML 基础 文档声明 文档声明用来告诉浏览器当前网页的版本 &amp;lt;!DOCTYPE html&amp;gt; 语言声明 声明在 html 根标签中 &amp;lt;html lang=&amp;#34;en&amp;#34;&amp;gt; &amp;lt;html lang=&amp;#34;zh&amp;#34;&amp;gt;&amp;lt;/html&amp;gt; &amp;lt;/html&amp;gt; 实体 html 实体用来呈现特殊字符 &amp;amp;nbsp; 空格 &amp;amp;gt; 大于号 &amp;amp;lt; 小于号 &amp;amp;copy; 版</description>
-    </item>
-  </channel>
+	<channel>
+		<title>Posts on Tian Jiale&#39;s Blog</title>
+		<link>/post/</link>
+		<description>Recent content in Posts on Tian Jiale&#39;s Blog</description>
+		<generator>Hugo</generator>
+		<language>zh-cn</language>
+		
+		
+		
+		
+			<lastBuildDate>Sat, 22 Jun 2024 10:15:45 +0000</lastBuildDate>
+		
+			<atom:link href="/post/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>汽车续航的NEDC、WLTC、CLTC工况是什么？</title>
+				<link>/article/what-are-nedc-wltc-cltc-driving-cycles-for-automobiles/</link>
+				<pubDate>Sat, 22 Jun 2024 10:15:45 +0000</pubDate>
+				<guid>/article/what-are-nedc-wltc-cltc-driving-cycles-for-automobiles/</guid>
+				<description>&lt;h2 id=&#34;为什么需要测试工况&#34;&gt;为什么需要测试工况？&lt;/h2&gt;&#xA;&lt;p&gt;汽车续航是电动汽车的重要指标之一，它直接影响了电动汽车的使用体验。在实际使用中，电动汽车的续航里程受到很多因素的影响，例如驾驶习惯、环境温度、载重等。为了能够更好地评估电动汽车的续航性能，汽车制造商通常会对电动汽车的续航性能进行测试。在测试中，汽车制造商通常会使用一些标准化的工况来模拟实际使用中的驾驶情况，以便更好地评估电动汽车的续航性能。&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>P2P文件共享系统中网络编码译码算法</title>
+				<link>/article/network-encoding-and-decoding-algorithm-in-p2p-file-sharing-system/</link>
+				<pubDate>Tue, 15 Aug 2023 20:46:43 +0000</pubDate>
+				<guid>/article/network-encoding-and-decoding-algorithm-in-p2p-file-sharing-system/</guid>
+				<description>&lt;h2 id=&#34;摘要&#34;&gt;摘要&lt;/h2&gt;&#xA;&lt;p&gt;P2P 文件共享在互联网上越来越受欢迎，其中基于 P2P 技术的内容分发系统 BitTorrent 是最广泛应用的一种。然而，该系统存在一些限制，包括对种子节点的依赖性过强、文件块选择算法不够优化以及网络带宽利用率较低等问题。因此，本论文着重研究了 P2P 文件共享系统中网络编码译码算法的设计与优化，并探讨了这些算法在改进型 BitTorrent 内容分发系统设计中的应用。&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>使用 ClashForWindows 时的一些问题</title>
+				<link>/article/problems-in-using-clashforwindows/</link>
+				<pubDate>Thu, 26 Jan 2023 21:34:00 +0000</pubDate>
+				<guid>/article/problems-in-using-clashforwindows/</guid>
+				<description>&lt;h2 id=&#34;什么是-clashforwindows&#34;&gt;什么是 ClashForWindows&lt;/h2&gt;&#xA;&lt;p&gt;ClashForWindows 是一个开源的 Clash 的图形化界面，可以在 Windows 上使用。既然看了这篇文章，那就意味着你已经知道 Clash 是什么了，所以这里就不再赘述了。&lt;/p&gt;&#xA;&lt;h2 id=&#34;安装&#34;&gt;安装&lt;/h2&gt;&#xA;&lt;p&gt;我选择的是使用 scoop 安装，因为我觉得这样比较方便。scoop 是 Windows 平台的软件管理工具，可以看看查看官网 &lt;a href=&#34;https://scoop.sh/&#34;&gt;scoop.sh&lt;/a&gt;。&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>GDB 简要使用说明</title>
+				<link>/article/brief-instructions-for-using-gdb/</link>
+				<pubDate>Mon, 31 Oct 2022 20:27:48 +0000</pubDate>
+				<guid>/article/brief-instructions-for-using-gdb/</guid>
+				<description>&lt;h2 id=&#34;什么是-gdb&#34;&gt;什么是 GDB？&lt;/h2&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://www.sourceware.org/gdb/&#34;&gt;GDB&lt;/a&gt; 是 GNU Project 调试器，它允许您查看另一个程序在执行时“内部”发生了什么——或者在它崩溃时另一个程序正在做什么。&lt;/p&gt;&#xA;&lt;p&gt;GDB 可以做四种主要的事情(加上支持这些事情的其他事情)来帮助你在行动中捕捉错误:&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Golang 中的 GC 算法：三色标记与混合写屏障</title>
+				<link>/article/gc-algorithm-in-golang-tri-color-marking-and-hybrid-write-barrier/</link>
+				<pubDate>Thu, 20 Oct 2022 20:07:32 +0000</pubDate>
+				<guid>/article/gc-algorithm-in-golang-tri-color-marking-and-hybrid-write-barrier/</guid>
+				<description>&lt;h2 id=&#34;标记清除法&#34;&gt;标记清除法&lt;/h2&gt;&#xA;&lt;p&gt;在 v1.0~v1.3 版本中都是用的是标记清除算法。首先我们需要了解 STW（Stop The World）是什么，顾名思义，STW 是将当前程序完全暂停，不执行用户程序并开始垃圾回收。标记清除算法的流程如下：&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>在 Golang 中使用优先队列</title>
+				<link>/article/use-priority-queue-in-golang/</link>
+				<pubDate>Tue, 13 Sep 2022 23:41:00 +0000</pubDate>
+				<guid>/article/use-priority-queue-in-golang/</guid>
+				<description>&lt;p&gt;在 Golang 中我们可以找到 heap 的实现，但是，基于 heap 的优先队列没有提供支持，只在 heap 文档中提供了优先队列的一个示例，Go 团队是在是太狗了，这对于我们这些要刷算法题，参加算法竞赛的同志们非常的不友好，而且在示例里面展示的优先队列还是 string 类型的，如果我们使用肯定是要修改的，和 C++ 相比，Go 没有 template 的特性和运算符重载的支持实在是很不方便（终于体会到什么是 &amp;ldquo;less is more&amp;quot;了）。&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Podman 构建过程强制终止时构建容器残留问题</title>
+				<link>/article/podman-build-container-residual-problem-when-the-build-process-is-forced-to-terminate/</link>
+				<pubDate>Tue, 16 Aug 2022 10:43:50 +0000</pubDate>
+				<guid>/article/podman-build-container-residual-problem-when-the-build-process-is-forced-to-terminate/</guid>
+				<description>&lt;h2 id=&#34;问题描述&#34;&gt;问题描述&lt;/h2&gt;&#xA;&lt;p&gt;先简要描述一下，在构建 &lt;code&gt;Podman&lt;/code&gt; 过程中，如果使用 &lt;code&gt;Ctrl + C&lt;/code&gt; 强制终止，会使构建中的容器残留在 &lt;code&gt;Podman&lt;/code&gt; 中，不仅占用空间还影响无用镜像的删除。&lt;/p&gt;&#xA;&lt;p&gt;之前多次构建时有强制中断的情况，所以我的问题比较严重才发现，要不然一个两个无法删除的镜像还引不起重视。&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>wsl 中构建 Golang 项目时网络代理引起构建卡壳的问题</title>
+				<link>/article/web-proxy-causes-build-jam-when-building-golang-projects-in-wsl/</link>
+				<pubDate>Sat, 13 Aug 2022 21:09:21 +0000</pubDate>
+				<guid>/article/web-proxy-causes-build-jam-when-building-golang-projects-in-wsl/</guid>
+				<description>&lt;h2 id=&#34;问题背景和描述&#34;&gt;问题背景和描述&lt;/h2&gt;&#xA;&lt;p&gt;&lt;code&gt;Windows&lt;/code&gt; 系统中使用 &lt;code&gt;Clash-for-Windows&lt;/code&gt; 作为代理应用，同时 &lt;code&gt;wsl&lt;/code&gt;  中设置了系统代理，配置如下：&lt;/p&gt;&#xA;&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-bash&#34; data-lang=&#34;bash&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;export http_proxy&lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt;&lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#34;http://192.168.1.3:7890/&amp;#34;&lt;/span&gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;export https_proxy&lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt;&lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#34;http://192.168.1.3:7890/&amp;#34;&lt;/span&gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;export ftp_proxy&lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt;&lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#34;http://192.168.1.3:7890/&amp;#34;&lt;/span&gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;export no_proxy&lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt;&lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#34;127.0.0.1,localhost&amp;#34;&lt;/span&gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;export HTTP_PROXY&lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt;&lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#34;http://192.168.1.3:7890/&amp;#34;&lt;/span&gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;export HTTPS_PROXY&lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt;&lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#34;http://192.168.1.3:7890/&amp;#34;&lt;/span&gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;export FTP_PROXY&lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt;&lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#34;http://192.168.1.3:7890/&amp;#34;&lt;/span&gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;export NO_PROXY&lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt;&lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#34;127.0.0.1,localhost&amp;#34;&lt;/span&gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;我的目标是构建 &lt;code&gt;Golang&lt;/code&gt; 应用，涉及到的 &lt;code&gt;Dockerfile&lt;/code&gt; 如下：&lt;/p&gt;&#xA;&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-bash&#34; data-lang=&#34;bash&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;FROM golang:1.18.4 AS BACK&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;WORKDIR /go/src/bus&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;COPY . .&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;RUN ./build.sh&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;其中 &lt;code&gt;build.sh&lt;/code&gt; 内容如下：&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>NGINX 问题集锦</title>
+				<link>/article/collection-of-nginx-issues/</link>
+				<pubDate>Thu, 14 Jul 2022 11:25:54 +0000</pubDate>
+				<guid>/article/collection-of-nginx-issues/</guid>
+				<description>&lt;h2 id=&#34;nginx-安装&#34;&gt;NGINX 安装&lt;/h2&gt;&#xA;&lt;p&gt;&lt;a href=&#34;/article/nginx-getting-started-guide/&#34;&gt;NGINX 入门指导&lt;/a&gt;&lt;/p&gt;&#xA;&lt;h2 id=&#34;网站强制使用-https&#34;&gt;网站强制使用 HTTPS&lt;/h2&gt;&#xA;&lt;p&gt;监听 80 端口上的所有请求，将其重定向到 443 端口，之后每个服务只需要监听 443 端口上对应的域名即可。&lt;/p&gt;&#xA;&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-nginx&#34; data-lang=&#34;nginx&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;server&lt;/span&gt; {&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    &lt;span style=&#34;color:#f92672&#34;&gt;listen&lt;/span&gt; &lt;span style=&#34;color:#ae81ff&#34;&gt;80&lt;/span&gt; &lt;span style=&#34;color:#e6db74&#34;&gt;default_server&lt;/span&gt;;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    &lt;span style=&#34;color:#f92672&#34;&gt;server_name&lt;/span&gt; &lt;span style=&#34;color:#e6db74&#34;&gt;_&lt;/span&gt;;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    &lt;span style=&#34;color:#f92672&#34;&gt;return&lt;/span&gt; &lt;span style=&#34;color:#ae81ff&#34;&gt;301&lt;/span&gt; &lt;span style=&#34;color:#e6db74&#34;&gt;https://&lt;/span&gt;$host$request_uri;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;}&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;</description>
+			</item>
+			<item>
+				<title>为服务器配置畅通的网络环境</title>
+				<link>/article/configure-a-smooth-network-environment-for-the-server/</link>
+				<pubDate>Thu, 26 May 2022 19:00:25 +0000</pubDate>
+				<guid>/article/configure-a-smooth-network-environment-for-the-server/</guid>
+				<description>&lt;h2 id=&#34;简述&#34;&gt;简述&lt;/h2&gt;&#xA;&lt;p&gt;因为国内网络不能畅通，在配置服务器和更新资源时常常需要更换成国内的镜像源，过多的配置实在是繁杂，倒不如直接将本机流量转发到处于正常的网络环境的机器中。&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>使用 Kong 搭建网关</title>
+				<link>/article/build-a-gateway-by-kong/</link>
+				<pubDate>Fri, 20 May 2022 19:31:35 +0000</pubDate>
+				<guid>/article/build-a-gateway-by-kong/</guid>
+				<description>&lt;h2 id=&#34;为什么要自己搭建网关&#34;&gt;为什么要自己搭建网关？&lt;/h2&gt;&#xA;&lt;p&gt;首先明确网关的用途，我使用网关完全是统一管理自己的各种后台接口。在搭建自己的网关前我的后台接口十分散乱，有的部署在云函数的 &lt;code&gt;HTTP&lt;/code&gt; 事件触发器上，有的部署在云函数的 &lt;code&gt;Web&lt;/code&gt; 云函数上，有的在腾讯云的 &lt;code&gt;API&lt;/code&gt; 网关上，有的在 &lt;code&gt;nginx&lt;/code&gt; 代理上，这次自己搭建网关主要是整理提供的接口，同时清理不必要的配置。&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>GO 中哈希表的实现</title>
+				<link>/article/hash-table-implementation-in-go/</link>
+				<pubDate>Wed, 20 Apr 2022 19:51:21 +0000</pubDate>
+				<guid>/article/hash-table-implementation-in-go/</guid>
+				<description>&lt;h2 id=&#34;什么是哈希表&#34;&gt;什么是哈希表&lt;/h2&gt;&#xA;&lt;p&gt;哈希表是键值对映射的数据结构，可以通过键对数据进行存取，其中实现的关键是哈希函数和哈希冲突。&lt;/p&gt;&#xA;&lt;p&gt;哈希函数提供了对键的散列编码，可以将存取的数据分散到底层的数据空间中，所以哈希函数的均匀分布可以提高哈希表的读写性能。&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Vim 命令速查表</title>
+				<link>/article/vim-command-manual/</link>
+				<pubDate>Mon, 04 Apr 2022 15:51:45 +0000</pubDate>
+				<guid>/article/vim-command-manual/</guid>
+				<description>&lt;h2 id=&#34;光标移动&#34;&gt;光标移动&lt;/h2&gt;&#xA;&lt;blockquote&gt;&#xA;&lt;p&gt;注：一般模式下，任意一个动作都可以重复。&lt;/p&gt;&#xA;&lt;/blockquote&gt;&#xA;&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-text&#34; data-lang=&#34;text&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;h                   # 光标左移，同 &amp;lt;Left&amp;gt; 键&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;j                   # 光标下移，同 &amp;lt;Down&amp;gt; 键&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;k                   # 光标上移，同 &amp;lt;Up&amp;gt; 键&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;l                   # 光标右移，同 &amp;lt;Right&amp;gt; 键&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;Ctrl+e              # 向上滚动一行&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;Ctrl+y              # 向下滚动一行&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;Ctrl+u              # 向上滚动半屏 --&amp;gt; move up 1/2 a screen&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;Ctrl+d              # 向下滚动半屏 --&amp;gt; move down 1/2 a screen&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;Ctrl+f              # 向下滚动一屏 --&amp;gt; move forward one full screen&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;Ctrl+b              # 向上滚动一屏 --&amp;gt; move back one full screen&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;0                   # 跳到行首（是数字零，不是字母O），效用等同于 &amp;lt;Home&amp;gt; 键&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;^                   # 跳到从行首开始第一个非空白字符&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;$                   # 跳到行尾，效用等同于 &amp;lt;End&amp;gt; 键&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;gg                  # 跳到第一行，效用等同于 Ctrl+&amp;lt;Home&amp;gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;G                   # 跳到最后一行，效用等同于 Ctrl+&amp;lt;End&amp;gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;nG                  # 跳到第n行，比如 10G 是移动到第十行&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;:n                  # 跳到第n行，比如 :10&amp;lt;回车&amp;gt; 是移动到第十行&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;10%                 # 移动到文件 10% 处&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;15|                 # 移动到当前行的 15列&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;w                   # 跳到下一个单词开头 (word: 标点或空格分隔的单词)&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;W                   # 跳到下一个单词开头 (WORD: 空格分隔的单词)&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;e                   # 跳到下一个单词尾部 (word: 标点或空格分隔的单词)&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;E                   # 跳到下一个单词尾部 (WORD: 空格分隔的单词)&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;b                   # 跳到上一个单词开头 (word: 标点或空格分隔的单词)&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;B                   # 跳到上一个单词开头 (WORD: 空格分隔的单词)&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;ge                  # 跳到前一个单词结尾&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;)                   # 向前移动一个句子（句号分隔）&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;(                   # 向后移动一个句子（句号分隔）&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;}                   # 向前移动一个段落（空行分隔）&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;{                   # 向后移动一个段落（空行分隔）&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&amp;lt;enter&amp;gt;             # 移动到下一行首个非空字符&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;n&amp;lt;enter&amp;gt;            # 光标向下移动 n 行&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;+                   # 移动到下一行首个非空字符（同回车键）&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;-                   # 移动到上一行首个非空字符&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;H                   # 移动到屏幕上部&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;M                   # 移动到屏幕中部&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;L                   # 移动到屏幕下部&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&amp;lt;S+Left&amp;gt;            # 按住 SHIFT 按左键，向左移动一个单词&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&amp;lt;S+Right&amp;gt;           # 按住 SHIFT 按右键，向右移动一个单词&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&amp;lt;S+Up&amp;gt;              # 按住 SHIFT 按上键，向上翻页&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&amp;lt;S+Down&amp;gt;            # 按住 SHIFT 按下键，向下翻页&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;gm                  # 移动到行中&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;gj                  # 光标向下移动一个屏幕行（忽略自动换行）&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;gk                  # 光标向上移动一个屏幕行（忽略自动换行）&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;zz                  # 调整光标所在行到屏幕中央&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;zt                  # 调整光标所在行到屏幕上部&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;zb                  # 调整光标所在行到屏幕下部&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h2 id=&#34;插入模式&#34;&gt;插入模式&lt;/h2&gt;&#xA;&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-text&#34; data-lang=&#34;text&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;i                   # 在光标处进入插入模式&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;I                   # 在行首进入插入模式&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;a                   # 在光标后进入插入模式&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;A                   # 在行尾进入插入模式&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;o                   # 在下一行插入新行并进入插入模式&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;O                   # 在上一行插入新行并进入插入模式&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;gi                  # 进入到上一次插入模式的位置&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&amp;lt;esc&amp;gt;               # 退出插入模式&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;Ctrl+[              # 退出插入模式（等价于 esc 键）&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h2 id=&#34;插入模式的命令&#34;&gt;插入模式的命令&lt;/h2&gt;&#xA;&lt;p&gt;注：由 i, I, a, A, o, O 等命令进入插入模式&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>RFC6749 | OAuth 2.0 授权框架 中文版</title>
+				<link>/article/the-oauth-2.0-authorization-framework-in-chinese/</link>
+				<pubDate>Mon, 21 Feb 2022 22:44:13 +0000</pubDate>
+				<guid>/article/the-oauth-2.0-authorization-framework-in-chinese/</guid>
+				<description>&lt;h2 id=&#34;前言&#34;&gt;前言&lt;/h2&gt;&#xA;&lt;h3 id=&#34;摘要&#34;&gt;摘要&lt;/h3&gt;&#xA;&lt;p&gt;OAuth2.0 授权框架允许第三方应用获取对 HTTP 服务的有限的访问权限，既可以以资源所有者名义在资源所有者和 HTTP 服务之间进行允许的交互，也可以允许第三方应用以自己的名义进行访问。本规范取代并淘汰 RFC 5849 中描述的 OAuth 1.0 协议。&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Vmware 开发虚拟机随系统启动与关闭</title>
+				<link>/article/vmware-development-virtual-machine-starts-and-shuts-down-with-the-system/</link>
+				<pubDate>Sun, 13 Feb 2022 20:19:13 +0000</pubDate>
+				<guid>/article/vmware-development-virtual-machine-starts-and-shuts-down-with-the-system/</guid>
+				<description>&lt;h2 id=&#34;vmware-虚拟机开发的缘由&#34;&gt;Vmware 虚拟机开发的缘由&lt;/h2&gt;&#xA;&lt;p&gt;Windows 开发有时总是那么地不尽人意，尤其是当开发的服务需要在 Linux 中运行时，如果使用 Windows 开发，总是会出现一些莫名其妙的问题，所以使用 Linux 开发就很有必要。&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>排序算法</title>
+				<link>/article/sorting-algorithm/</link>
+				<pubDate>Sun, 13 Feb 2022 11:58:25 +0000</pubDate>
+				<guid>/article/sorting-algorithm/</guid>
+				<description>&lt;h2 id=&#34;插入排序&#34;&gt;插入排序&lt;/h2&gt;&#xA;&lt;p&gt;Java&lt;/p&gt;&#xA;&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-java&#34; data-lang=&#34;java&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;public&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;class&lt;/span&gt; &lt;span style=&#34;color:#a6e22e&#34;&gt;Insertion&lt;/span&gt; {&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    &lt;span style=&#34;color:#66d9ef&#34;&gt;private&lt;/span&gt; &lt;span style=&#34;color:#a6e22e&#34;&gt;Insertion&lt;/span&gt;() { }&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    &lt;span style=&#34;color:#66d9ef&#34;&gt;public&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;static&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;void&lt;/span&gt; &lt;span style=&#34;color:#a6e22e&#34;&gt;sort&lt;/span&gt;(Comparable&lt;span style=&#34;color:#f92672&#34;&gt;[]&lt;/span&gt; a) {&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;        &lt;span style=&#34;color:#66d9ef&#34;&gt;int&lt;/span&gt; n &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; a.&lt;span style=&#34;color:#a6e22e&#34;&gt;length&lt;/span&gt;;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;        &lt;span style=&#34;color:#66d9ef&#34;&gt;for&lt;/span&gt; (&lt;span style=&#34;color:#66d9ef&#34;&gt;int&lt;/span&gt; i &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; 1; i &lt;span style=&#34;color:#f92672&#34;&gt;&amp;lt;&lt;/span&gt; n; i&lt;span style=&#34;color:#f92672&#34;&gt;++&lt;/span&gt;) {&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;            &lt;span style=&#34;color:#66d9ef&#34;&gt;for&lt;/span&gt; (&lt;span style=&#34;color:#66d9ef&#34;&gt;int&lt;/span&gt; j &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; i; j &lt;span style=&#34;color:#f92672&#34;&gt;&amp;gt;&lt;/span&gt; 0 &lt;span style=&#34;color:#f92672&#34;&gt;&amp;amp;&amp;amp;&lt;/span&gt; less(a&lt;span style=&#34;color:#f92672&#34;&gt;[&lt;/span&gt;j&lt;span style=&#34;color:#f92672&#34;&gt;]&lt;/span&gt;, a&lt;span style=&#34;color:#f92672&#34;&gt;[&lt;/span&gt;j&lt;span style=&#34;color:#f92672&#34;&gt;-&lt;/span&gt;1&lt;span style=&#34;color:#f92672&#34;&gt;]&lt;/span&gt;); j&lt;span style=&#34;color:#f92672&#34;&gt;--&lt;/span&gt;) {&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;                exch(a, j, j&lt;span style=&#34;color:#f92672&#34;&gt;-&lt;/span&gt;1);&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;            }&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;        }&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    }&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    &lt;span style=&#34;color:#66d9ef&#34;&gt;private&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;static&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;boolean&lt;/span&gt; &lt;span style=&#34;color:#a6e22e&#34;&gt;less&lt;/span&gt;(Comparable v, Comparable w) {&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;        &lt;span style=&#34;color:#66d9ef&#34;&gt;return&lt;/span&gt; v.&lt;span style=&#34;color:#a6e22e&#34;&gt;compareTo&lt;/span&gt;(w) &lt;span style=&#34;color:#f92672&#34;&gt;&amp;lt;&lt;/span&gt; 0;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    }&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    &lt;span style=&#34;color:#66d9ef&#34;&gt;private&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;static&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;void&lt;/span&gt; &lt;span style=&#34;color:#a6e22e&#34;&gt;exch&lt;/span&gt;(Object&lt;span style=&#34;color:#f92672&#34;&gt;[]&lt;/span&gt; a, &lt;span style=&#34;color:#66d9ef&#34;&gt;int&lt;/span&gt; i, &lt;span style=&#34;color:#66d9ef&#34;&gt;int&lt;/span&gt; j) {&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;        Object swap &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; a&lt;span style=&#34;color:#f92672&#34;&gt;[&lt;/span&gt;i&lt;span style=&#34;color:#f92672&#34;&gt;]&lt;/span&gt;;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;        a&lt;span style=&#34;color:#f92672&#34;&gt;[&lt;/span&gt;i&lt;span style=&#34;color:#f92672&#34;&gt;]&lt;/span&gt; &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; a&lt;span style=&#34;color:#f92672&#34;&gt;[&lt;/span&gt;j&lt;span style=&#34;color:#f92672&#34;&gt;]&lt;/span&gt;;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;        a&lt;span style=&#34;color:#f92672&#34;&gt;[&lt;/span&gt;j&lt;span style=&#34;color:#f92672&#34;&gt;]&lt;/span&gt; &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; swap;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    }&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;}&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;Go&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Nginx 中按域名转发 TCP 连接</title>
+				<link>/article/forwarding-tcp-connections-by-domain-name-in-nginx/</link>
+				<pubDate>Fri, 11 Feb 2022 17:08:45 +0000</pubDate>
+				<guid>/article/forwarding-tcp-connections-by-domain-name-in-nginx/</guid>
+				<description>&lt;h2 id=&#34;编译安装-nginx&#34;&gt;编译安装 Nginx&lt;/h2&gt;&#xA;&lt;p&gt;上接 &lt;a href=&#34;/article/nginx-getting-started-guide/&#34;&gt;NGINX 入门指导&lt;/a&gt;,由于安装版本号为 1.20.1 所以不考虑旧版适配问题，其中编译选项增加的模块 &lt;code&gt;--with-stream&lt;/code&gt; 和 &lt;code&gt;--with-stream_ssl_preread_module&lt;/code&gt; 就是本次需要的功能模块。&lt;/p&gt;&#xA;&lt;h2 id=&#34;配置-nginx&#34;&gt;配置 Nginx&lt;/h2&gt;&#xA;&lt;p&gt;由于是转发的 TCP 连接，所以不再使用在 http 模块中添加内容，而是在 stream 中添加，如下是简单的 TCP 连接转发配置：&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>PowerShell 美化之 ys 主题</title>
+				<link>/article/powershell-beautification-for-ys-themes/</link>
+				<pubDate>Sun, 12 Dec 2021 17:06:38 +0000</pubDate>
+				<guid>/article/powershell-beautification-for-ys-themes/</guid>
+				<description>&lt;h2 id=&#34;简要说明&#34;&gt;简要说明&lt;/h2&gt;&#xA;&lt;p&gt;这篇文章本来是没有的，但之前突发奇想在 &lt;code&gt;Windows&lt;/code&gt;上整了一个 &lt;code&gt;Oh My Zsh&lt;/code&gt;，见文章&lt;a href=&#34;/article/use-oh-my-zsh-in-windows/&#34;&gt;Windows 中使用 Oh My Zsh 的各种方式&lt;/a&gt;，可 TMD 第二天就卡的要死，打开稳定耗时八九秒，输入命令真成了打字机，也没找到解决方案，又不甘心放弃 &lt;code&gt;ys&lt;/code&gt; 主题，但还好找到了美化 &lt;code&gt;power shell&lt;/code&gt; 输出提示的方法。&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Windows 中使用 Oh My Zsh 的各种方式</title>
+				<link>/article/use-oh-my-zsh-in-windows/</link>
+				<pubDate>Fri, 10 Dec 2021 16:00:28 +0000</pubDate>
+				<guid>/article/use-oh-my-zsh-in-windows/</guid>
+				<description>&lt;h2 id=&#34;方式介绍&#34;&gt;方式介绍&lt;/h2&gt;&#xA;&lt;p&gt;首先需要明确的是 &lt;code&gt;zsh&lt;/code&gt; 不存在 &lt;code&gt;Windows&lt;/code&gt; 版本的命令工具。所以在实现上都需要我们有一个 &lt;code&gt;Linux&lt;/code&gt; 系统。在 &lt;code&gt;Windows&lt;/code&gt; 中既有 &lt;code&gt;WSL2&lt;/code&gt; 这种 &lt;code&gt;Windows&lt;/code&gt; 支持的 &lt;code&gt;Linux&lt;/code&gt; 子系统，也可以使用 &lt;code&gt;cygwin&lt;/code&gt;  和 &lt;code&gt;MSYS2&lt;/code&gt; 这类对 &lt;code&gt;Linux&lt;/code&gt; 系统的模拟软件，所以我们得解决方案有以下三种，不排除有其他方法。&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>修改 Git 记录中的作者信息</title>
+				<link>/article/change-author-in-git-commit/</link>
+				<pubDate>Thu, 09 Dec 2021 21:01:46 +0000</pubDate>
+				<guid>/article/change-author-in-git-commit/</guid>
+				<description>&lt;h2 id=&#34;git-设置用户名和邮箱&#34;&gt;Git 设置用户名和邮箱&lt;/h2&gt;&#xA;&lt;p&gt;既然要做多人开发，那么必然要设置不同的用户名和邮箱，下面是设置的命令。&lt;/p&gt;&#xA;&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-bash&#34; data-lang=&#34;bash&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#75715e&#34;&gt;# 全局设置&lt;/span&gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;git config --global user.name &amp;lt;username&amp;gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;git config --global user.email &amp;lt;email&amp;gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#75715e&#34;&gt;# 分支设置&lt;/span&gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;git config user.name &amp;lt;username&amp;gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;git config user.email &amp;lt;email&amp;gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;如上，我们可以对每个人设置一个分支，在不同分支中使用不同的用户名和邮箱。&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>JavaScript 实现发布订阅</title>
+				<link>/article/implementation-publish-and-subscription-by-javascript/</link>
+				<pubDate>Sun, 05 Dec 2021 21:38:25 +0000</pubDate>
+				<guid>/article/implementation-publish-and-subscription-by-javascript/</guid>
+				<description>&lt;h2 id=&#34;事由&#34;&gt;事由&lt;/h2&gt;&#xA;&lt;p&gt;在开发微信小程序的过程中，因为要维护全局用户数据，所以各个页面都要从 &lt;code&gt;app.js&lt;/code&gt; 同步用户数据；另外在一些其他的全局数据中也需要使用此功能。&lt;/p&gt;&#xA;&lt;p&gt;在微信开发文档中只有通过 &lt;code&gt;app.globalData&lt;/code&gt; 实现数据获取全局数据的方法。因为全局数据是从后端获取的，所以页面加载过程中不知晓全局数据什么时候准备好，所以在同步数据过程中只能延时获取，但该方法时间长了影响用户体验，时间短了并不能获取到数据；还可以循环调用直到数据完成同步，但这种方法需要检测数据内容，对数据有强依赖。&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Go 中的面向对象</title>
+				<link>/article/object-oriented-in-go/</link>
+				<pubDate>Mon, 22 Nov 2021 18:11:40 +0000</pubDate>
+				<guid>/article/object-oriented-in-go/</guid>
+				<description>&lt;h2 id=&#34;结构体&#34;&gt;结构体&lt;/h2&gt;&#xA;&lt;p&gt;Golang 中没有类，但可以定义类型上的方法，同时有接口，可以通过接口定义对象的要求。也可以通过类型定义对象的构造方法及行为。&lt;/p&gt;&#xA;&lt;p&gt;什么是结构体？在 Go 结构体是字段的集合。&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Windows &amp; Linux 双系统启动引导问题</title>
+				<link>/article/windows-linux-dual-system-boot-problem/</link>
+				<pubDate>Thu, 28 Oct 2021 18:52:34 +0000</pubDate>
+				<guid>/article/windows-linux-dual-system-boot-problem/</guid>
+				<description>&lt;h2 id=&#34;问题描述&#34;&gt;问题描述&lt;/h2&gt;&#xA;&lt;p&gt;该问题是 Windows 和 Linux 双系统中，因先安装 Windows 后安装 Linux 而导致 Linux 引导 Windows。该情况下系统可以正常启动，无论启动 Windows 还是 Linux 都是没问题的，至于为什么说这是问题呢？因为个人觉得 Linux 的启动引导太丑了，和 Windows 的风格差异过于巨大。&#xA;另外，我以为先装 Linux 后装 Windows 可以实现 Windows 引导 Linux，但看过些不知道对不对的资料，说是 Windows 系统无法识别 Linux 的启动项，可能会覆盖，导致无法启动 Linux，该问题留待查究。&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>如何优雅地实现 async/await 的错误处理</title>
+				<link>/article/how-to-gracefully-implement-async-await-error-handing/</link>
+				<pubDate>Mon, 18 Oct 2021 16:53:59 +0000</pubDate>
+				<guid>/article/how-to-gracefully-implement-async-await-error-handing/</guid>
+				<description>&lt;h2 id=&#34;异步编程&#34;&gt;异步编程&lt;/h2&gt;&#xA;&lt;p&gt;该部分可以参考 &lt;a href=&#34;/article/asynchronous-programming-in-javascript/&#34;&gt;JavaScript 中的异步编程&lt;/a&gt;，其中较为详细地介绍了各种异步编程的实现方案的优缺点，为了方便开发我使用了 async/await 方式去解决异步编程的问题。&lt;/p&gt;&#xA;&lt;h2 id=&#34;错误处理&#34;&gt;错误处理&lt;/h2&gt;&#xA;&lt;p&gt;在上面文章中 async/await 的方案中无法实现 Promise 的错误处理，该问题是在处理项目 &lt;a href=&#34;https://github.com/aecra/bookmark&#34;&gt;网络书签&lt;/a&gt; 时遇到的，原始代码如下：&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Go 的异常处理</title>
+				<link>/article/go-exception-handling/</link>
+				<pubDate>Tue, 12 Oct 2021 20:44:50 +0000</pubDate>
+				<guid>/article/go-exception-handling/</guid>
+				<description>&lt;h2 id=&#34;前言&#34;&gt;前言&lt;/h2&gt;&#xA;&lt;p&gt;Go 语言追求简洁优雅，所以，Go 语言不支持传统的 try … catch … finally 这种异常，因为 Go 语言的设计者们认为，将异常与控制结构混在一起会很容易使得代码变得混乱。因为开发者很容易滥用异常，甚至一个小小的错误都抛出一个异常。在 Go 语言中，使用多值返回来返回错误。不要用异常代替错误，更不要用来控制流程。在极个别的情况下，也就是说，遇到真正的异常的情况下（比如除数为 0 了）。才使用 Go 中引入的 Exception 处理：defer, panic, recover。&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>记 SSL 证书使用一大坑</title>
+				<link>/article/remember-a-bug-in-use-ssl-certificates/</link>
+				<pubDate>Fri, 17 Sep 2021 15:37:09 +0000</pubDate>
+				<guid>/article/remember-a-bug-in-use-ssl-certificates/</guid>
+				<description>&lt;h2 id=&#34;ssl-是什么&#34;&gt;SSL 是什么？&lt;/h2&gt;&#xA;&lt;p&gt;SSL(Secure Sockets Layer &lt;a href=&#34;https://baike.baidu.com/item/%E5%AE%89%E5%85%A8%E5%A5%97%E6%8E%A5%E5%AD%97%E5%8D%8F%E8%AE%AE&#34;&gt;安全套接字协议&lt;/a&gt;),及其继任者&lt;a href=&#34;https://baike.baidu.com/item/%E4%BC%A0%E8%BE%93%E5%B1%82%E5%AE%89%E5%85%A8&#34;&gt;传输层安全&lt;/a&gt;（Transport Layer Security，TLS）是为&lt;a href=&#34;https://baike.baidu.com/item/%E7%BD%91%E7%BB%9C%E9%80%9A%E4%BF%A1/9636548&#34;&gt;网络通信&lt;/a&gt;提供安全及&lt;a href=&#34;https://baike.baidu.com/item/%E6%95%B0%E6%8D%AE%E5%AE%8C%E6%95%B4%E6%80%A7/110071&#34;&gt;数据完整性&lt;/a&gt;的一种安全协议。TLS 与 SSL 在&lt;a href=&#34;https://baike.baidu.com/item/%E4%BC%A0%E8%BE%93%E5%B1%82/4329536&#34;&gt;传输层&lt;/a&gt;与&lt;a href=&#34;https://baike.baidu.com/item/%E5%BA%94%E7%94%A8%E5%B1%82/16412033&#34;&gt;应用层&lt;/a&gt;之间对网络连接进行加密。&lt;/p&gt;&#xA;&lt;h2 id=&#34;ssl-证书&#34;&gt;SSL 证书&lt;/h2&gt;&#xA;&lt;p&gt;SSL 证书是一种遵守 SSL 协议的服务器数字证书，由受信任的根证书颁发机构颁发。&lt;/p&gt;&#xA;&lt;h3 id=&#34;证书格式&#34;&gt;证书格式&lt;/h3&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;.DER .CER，文件是二进制格式，只保存证书，不保存私钥。&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;.PEM，一般是文本格式，可保存证书，可保存私钥。&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;.CRT，可以是二进制格式，可以是文本格式，与 .DER 格式相同，不保存私钥。&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;.PFX .P12，二进制格式，同时包含证书和私钥，一般有密码保护。&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;.JKS，二进制格式，同时包含证书和私钥，一般有密码保护。&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+			</item>
+			<item>
+				<title>docker 镜像的创建</title>
+				<link>/article/create-docker-image/</link>
+				<pubDate>Sun, 04 Jul 2021 10:23:09 +0000</pubDate>
+				<guid>/article/create-docker-image/</guid>
+				<description>&lt;h2 id=&#34;docker-镜像是什么&#34;&gt;docker 镜像是什么？&lt;/h2&gt;&#xA;&lt;p&gt;&lt;strong&gt;Docker 镜像&lt;/strong&gt; 是一个特殊的文件系统，除了提供容器运行时所需的程序、库、资源、配置等文件外，还包含了一些为运行时准备的一些配置参数（如匿名卷、环境变量、用户等）。镜像 &lt;strong&gt;不包含&lt;/strong&gt; 任何动态数据，其内容在构建之后也不会被改变。&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>NGINX 入门指导</title>
+				<link>/article/nginx-getting-started-guide/</link>
+				<pubDate>Sat, 03 Jul 2021 08:50:45 +0000</pubDate>
+				<guid>/article/nginx-getting-started-guide/</guid>
+				<description>&lt;h2 id=&#34;简介&#34;&gt;简介&lt;/h2&gt;&#xA;&lt;p&gt;Nginx 是一款轻量级的 HTTP 服务器，采用事件驱动的异步非阻塞处理方式框架，这让其具有极好的 IO 性能，时常用于服务端的&lt;strong&gt;反向代理&lt;/strong&gt;和&lt;strong&gt;负载均衡&lt;/strong&gt;。&lt;/p&gt;&#xA;&lt;h2 id=&#34;快速入门&#34;&gt;快速入门&lt;/h2&gt;&#xA;&lt;p&gt;安装 nginx&lt;/p&gt;&#xA;&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-bash&#34; data-lang=&#34;bash&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;sudo apt-get install nginx&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;卸载 nginx&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>KMP 字符串匹配算法</title>
+				<link>/article/kmp-string-matching-algorithm/</link>
+				<pubDate>Mon, 24 May 2021 19:41:22 +0000</pubDate>
+				<guid>/article/kmp-string-matching-algorithm/</guid>
+				<description>&lt;h2 id=&#34;暴力算法低效在哪&#34;&gt;暴力算法低效在哪？&lt;/h2&gt;&#xA;&lt;p&gt;字符串匹配如果使用暴力写法的话，我们需要不断移动匹配字符串的位置，同时一一对比此时字符串是否相同。这个过程中有没有浪费时间呢？答案是肯定的。&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>axios 入门和源码分析</title>
+				<link>/article/introduction-to-axios-and-source-code-analysis/</link>
+				<pubDate>Sat, 17 Apr 2021 00:26:25 +0000</pubDate>
+				<guid>/article/introduction-to-axios-and-source-code-analysis/</guid>
+				<description>&lt;h2 id=&#34;http-介绍&#34;&gt;http 介绍&lt;/h2&gt;&#xA;&lt;h3 id=&#34;概述&#34;&gt;概述&lt;/h3&gt;&#xA;&lt;p&gt;HTTP 是一种能够获取如 HTML 这样的网络资源的 protocol(通讯协议)。它是在 Web 上进行数据交换的基础，是一种 client-server 协议，也就是说，请求通常是由像浏览器这样的接受方发起的。一个完整的 Web 文档通常是由不同的子文档拼接而成的，像是文本、布局描述、图片、视频、脚本等等。&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>webpack 学习笔记</title>
+				<link>/article/webpack-learning-notes/</link>
+				<pubDate>Sat, 27 Mar 2021 22:55:10 +0000</pubDate>
+				<guid>/article/webpack-learning-notes/</guid>
+				<description>&lt;h2 id=&#34;webpack-简介&#34;&gt;webpack 简介&lt;/h2&gt;&#xA;&lt;h3 id=&#34;webpack-是什么&#34;&gt;webpack 是什么&lt;/h3&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://webpack.docschina.org/&#34;&gt;webpack&lt;/a&gt; 是一种前端资源构建工具，一个静态模块打包器(module bundler)。 在 webpack 看来, 前端的所有资源文件(js/json/css/img/less/&amp;hellip;)都会作为模块处理。 它将根据模块的依赖关系进行静态分析，打包生成对应的静态资源(bundle)。&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>最小生成树（kruskal 算法）</title>
+				<link>/article/minimum-spanning-tree-kruskal-algorithm/</link>
+				<pubDate>Sat, 27 Mar 2021 22:47:46 +0000</pubDate>
+				<guid>/article/minimum-spanning-tree-kruskal-algorithm/</guid>
+				<description>&lt;h2 id=&#34;说明&#34;&gt;说明&lt;/h2&gt;&#xA;&lt;p&gt;此算法可以称为“加边法”，初始最小生成树边数为 0，每迭代一次就选择一条满足条件的最小代价边，加入到最小生成树的边集合里。&lt;/p&gt;&#xA;&lt;h2 id=&#34;实现思路&#34;&gt;实现思路&lt;/h2&gt;&#xA;&lt;ol&gt;&#xA;&lt;li&gt;把图中的所有边按代价从小到大排序；&lt;/li&gt;&#xA;&lt;li&gt;把图中的 n 个顶点看成独立的 n 棵树组成的森林；&lt;/li&gt;&#xA;&lt;li&gt;按权值从小到大选择边，所选的边连接的两个顶点 ui,viui,vi,应属于两颗不同的树，则成为最小生成树的一条边，并将这两颗树合并作为一颗树。&lt;/li&gt;&#xA;&lt;li&gt;重复(3),直到所有顶点都在一颗树内或者有 n-1 条边为止。&lt;/li&gt;&#xA;&lt;/ol&gt;&#xA;&lt;h2 id=&#34;代码示例&#34;&gt;代码示例&lt;/h2&gt;&#xA;&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-c++&#34; data-lang=&#34;c++&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#75715e&#34;&gt;#include&lt;/span&gt; &lt;span style=&#34;color:#75715e&#34;&gt;&amp;lt;bits/stdc++.h&amp;gt;&lt;/span&gt;&lt;span style=&#34;color:#75715e&#34;&gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;using&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;namespace&lt;/span&gt; std;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;struct&lt;/span&gt; &lt;span style=&#34;color:#a6e22e&#34;&gt;Edge&lt;/span&gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;{&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;  &lt;span style=&#34;color:#66d9ef&#34;&gt;int&lt;/span&gt; u, v, w;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;} edge[&lt;span style=&#34;color:#ae81ff&#34;&gt;200005&lt;/span&gt;];&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;int&lt;/span&gt; fa[&lt;span style=&#34;color:#ae81ff&#34;&gt;5005&lt;/span&gt;], n, m, ans, eu, ev, cnt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;inline&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;bool&lt;/span&gt; &lt;span style=&#34;color:#a6e22e&#34;&gt;cmp&lt;/span&gt;(Edge a, Edge b)&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;{&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;  &lt;span style=&#34;color:#66d9ef&#34;&gt;return&lt;/span&gt; a.w &lt;span style=&#34;color:#f92672&#34;&gt;&amp;lt;&lt;/span&gt; b.w; &lt;span style=&#34;color:#75715e&#34;&gt;//快排的依据&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;}&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;inline&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;int&lt;/span&gt; &lt;span style=&#34;color:#a6e22e&#34;&gt;find&lt;/span&gt;(&lt;span style=&#34;color:#66d9ef&#34;&gt;int&lt;/span&gt; x)&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;{&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;  &lt;span style=&#34;color:#66d9ef&#34;&gt;while&lt;/span&gt; (x &lt;span style=&#34;color:#f92672&#34;&gt;!=&lt;/span&gt; fa[x])&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    x &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; fa[x] &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; fa[fa[x]];&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;  &lt;span style=&#34;color:#66d9ef&#34;&gt;return&lt;/span&gt; x;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;} &lt;span style=&#34;color:#75715e&#34;&gt;//并查集模板，用while循环比递归版快&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;inline&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;void&lt;/span&gt; &lt;span style=&#34;color:#a6e22e&#34;&gt;kruskal&lt;/span&gt;()&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;{&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;  sort(edge, edge &lt;span style=&#34;color:#f92672&#34;&gt;+&lt;/span&gt; m, cmp); &lt;span style=&#34;color:#75715e&#34;&gt;//将边的权值排序&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;  &lt;span style=&#34;color:#66d9ef&#34;&gt;for&lt;/span&gt; (&lt;span style=&#34;color:#66d9ef&#34;&gt;int&lt;/span&gt; i &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; &lt;span style=&#34;color:#ae81ff&#34;&gt;0&lt;/span&gt;; i &lt;span style=&#34;color:#f92672&#34;&gt;&amp;lt;&lt;/span&gt; m; i&lt;span style=&#34;color:#f92672&#34;&gt;++&lt;/span&gt;)&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;  {&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    eu &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; find(edge[i].u), ev &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; find(edge[i].v);&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    &lt;span style=&#34;color:#66d9ef&#34;&gt;if&lt;/span&gt; (euev)&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;      &lt;span style=&#34;color:#66d9ef&#34;&gt;continue&lt;/span&gt;; &lt;span style=&#34;color:#75715e&#34;&gt;//若出现环，则continue&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    ans &lt;span style=&#34;color:#f92672&#34;&gt;+=&lt;/span&gt; edge[i].w; &lt;span style=&#34;color:#75715e&#34;&gt;//更新答案&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    fa[ev] &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; eu;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    cnt&lt;span style=&#34;color:#f92672&#34;&gt;++&lt;/span&gt;;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    &lt;span style=&#34;color:#66d9ef&#34;&gt;if&lt;/span&gt; (cntn &lt;span style=&#34;color:#f92672&#34;&gt;-&lt;/span&gt; &lt;span style=&#34;color:#ae81ff&#34;&gt;1&lt;/span&gt;)&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;      &lt;span style=&#34;color:#66d9ef&#34;&gt;break&lt;/span&gt;; &lt;span style=&#34;color:#75715e&#34;&gt;//循环结束条件&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;  }&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;}&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;int&lt;/span&gt; &lt;span style=&#34;color:#a6e22e&#34;&gt;main&lt;/span&gt;()&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;{&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;  scanf(&lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#34;%d%d&amp;#34;&lt;/span&gt;, &lt;span style=&#34;color:#f92672&#34;&gt;&amp;amp;&lt;/span&gt;n, &lt;span style=&#34;color:#f92672&#34;&gt;&amp;amp;&lt;/span&gt;m);&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;  &lt;span style=&#34;color:#66d9ef&#34;&gt;for&lt;/span&gt; (&lt;span style=&#34;color:#66d9ef&#34;&gt;int&lt;/span&gt; i &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; &lt;span style=&#34;color:#ae81ff&#34;&gt;1&lt;/span&gt;; i &lt;span style=&#34;color:#f92672&#34;&gt;&amp;lt;=&lt;/span&gt; n; i&lt;span style=&#34;color:#f92672&#34;&gt;++&lt;/span&gt;)&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    fa[i] &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; i; &lt;span style=&#34;color:#75715e&#34;&gt;//初始化并查集&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;  &lt;span style=&#34;color:#66d9ef&#34;&gt;for&lt;/span&gt; (&lt;span style=&#34;color:#66d9ef&#34;&gt;int&lt;/span&gt; i &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; &lt;span style=&#34;color:#ae81ff&#34;&gt;0&lt;/span&gt;; i &lt;span style=&#34;color:#f92672&#34;&gt;&amp;lt;&lt;/span&gt; m; i&lt;span style=&#34;color:#f92672&#34;&gt;++&lt;/span&gt;)&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    scanf(&lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#34;%d%d%d&amp;#34;&lt;/span&gt;, &lt;span style=&#34;color:#f92672&#34;&gt;&amp;amp;&lt;/span&gt;edge[i].u, &lt;span style=&#34;color:#f92672&#34;&gt;&amp;amp;&lt;/span&gt;edge[i].v, &lt;span style=&#34;color:#f92672&#34;&gt;&amp;amp;&lt;/span&gt;edge[i].w);&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;  kruskal();&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;  printf(&lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#34;%d&amp;#34;&lt;/span&gt;, ans);&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;  &lt;span style=&#34;color:#66d9ef&#34;&gt;return&lt;/span&gt; &lt;span style=&#34;color:#ae81ff&#34;&gt;0&lt;/span&gt;;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;}&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;</description>
+			</item>
+			<item>
+				<title>更换国内源</title>
+				<link>/article/replace-domestic-source/</link>
+				<pubDate>Wed, 24 Mar 2021 16:44:54 +0000</pubDate>
+				<guid>/article/replace-domestic-source/</guid>
+				<description>&lt;h2 id=&#34;pip&#34;&gt;pip&lt;/h2&gt;&#xA;&lt;h3 id=&#34;国内源&#34;&gt;国内源&lt;/h3&gt;&#xA;&lt;p&gt;豆瓣 &lt;code&gt;http://pypi.douban.com/simple/&lt;/code&gt;&lt;/p&gt;&#xA;&lt;p&gt;清华大学 &lt;code&gt;https://pypi.tuna.tsinghua.edu.cn/simple/&lt;/code&gt;&lt;/p&gt;&#xA;&lt;p&gt;阿里云 &lt;code&gt;https://mirrors.aliyun.com/pypi/simple/&lt;/code&gt;&lt;/p&gt;&#xA;&lt;p&gt;中国科技大学 &lt;code&gt;https://pypi.mirrors.ustc.edu.cn/simple/&lt;/code&gt;&lt;/p&gt;&#xA;&lt;h3 id=&#34;临时更换&#34;&gt;临时更换&lt;/h3&gt;&#xA;&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-shell&#34; data-lang=&#34;shell&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;pip install pythonModuleName -i https://mirrors.aliyun.com/pypi/simple&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h3 id=&#34;永久更换&#34;&gt;永久更换&lt;/h3&gt;&#xA;&lt;h4 id=&#34;windows&#34;&gt;windows&lt;/h4&gt;&#xA;&lt;p&gt;直接在 user 目录中创建一个 pip 目录，如：C:\Users\xx\pip，新建文件 pip.ini，内容如下&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>最近公共祖先lca</title>
+				<link>/article/last-common-ancestor-lca/</link>
+				<pubDate>Wed, 17 Mar 2021 23:50:14 +0000</pubDate>
+				<guid>/article/last-common-ancestor-lca/</guid>
+				<description>&lt;h2 id=&#34;含义&#34;&gt;含义&lt;/h2&gt;&#xA;&lt;p&gt;对于有根树 T 的两个结点 u、v，最近公共祖先 LCA(T,u,v)表示一个结点 x，满足 x 是 u 和 v 的&lt;a href=&#34;https://baike.baidu.com/item/%E7%A5%96%E5%85%88/5631369&#34;&gt;祖先&lt;/a&gt;且 x 的深度尽&lt;a href=&#34;https://baike.baidu.com/item/%E5%8F%AF%E8%83%BD/62866&#34;&gt;可能&lt;/a&gt;大。在这里，一个节点也可以是它自己的祖先。&lt;/p&gt;&#xA;&lt;h2 id=&#34;算法思路&#34;&gt;算法思路&lt;/h2&gt;&#xA;&lt;p&gt;下图所示:&lt;/p&gt;&#xA;&lt;p&gt;&lt;img src=&#34;https://static.aecra.cn/markdown/202102/4c5ed6b25c4b555414050b43986d401b.png&#34; alt=&#34;bb73de32-56db-416f-85e7-adf0128baf75&#34;&gt;&lt;/p&gt;&#xA;&lt;p&gt;4 和 5 的 LCA 就是 2，那怎么求呢？&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Promise 深入 &#43; 自定义 Promise</title>
+				<link>/article/promise-deep-custom-promise/</link>
+				<pubDate>Mon, 15 Mar 2021 16:06:58 +0000</pubDate>
+				<guid>/article/promise-deep-custom-promise/</guid>
+				<description>&lt;h2 id=&#34;前置知识准备&#34;&gt;前置知识准备&lt;/h2&gt;&#xA;&lt;h3 id=&#34;函数对象与实例对象&#34;&gt;函数对象与实例对象&lt;/h3&gt;&#xA;&lt;p&gt;函数对象：将函数作为对象使用时, 简称为函数对象。&lt;/p&gt;&#xA;&lt;p&gt;实例对象：new 函数产生的对象, 简称为实例对象。&lt;/p&gt;&#xA;&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-javascript&#34; data-lang=&#34;javascript&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;function&lt;/span&gt; &lt;span style=&#34;color:#a6e22e&#34;&gt;Fn&lt;/span&gt;() {&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;  &lt;span style=&#34;color:#75715e&#34;&gt;// Fn函数&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;}&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;const&lt;/span&gt; &lt;span style=&#34;color:#a6e22e&#34;&gt;fn&lt;/span&gt; &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;new&lt;/span&gt; &lt;span style=&#34;color:#a6e22e&#34;&gt;Fn&lt;/span&gt;(); &lt;span style=&#34;color:#75715e&#34;&gt;// Fn是构造函数  fn是实例对象(简称为对象)&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#a6e22e&#34;&gt;console&lt;/span&gt;.&lt;span style=&#34;color:#a6e22e&#34;&gt;log&lt;/span&gt;(&lt;span style=&#34;color:#a6e22e&#34;&gt;Fn&lt;/span&gt;.&lt;span style=&#34;color:#a6e22e&#34;&gt;prototype&lt;/span&gt;); &lt;span style=&#34;color:#75715e&#34;&gt;// Fn是函数对象&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#a6e22e&#34;&gt;Fn&lt;/span&gt;.&lt;span style=&#34;color:#a6e22e&#34;&gt;call&lt;/span&gt;({}); &lt;span style=&#34;color:#75715e&#34;&gt;// Fn是函数对象&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#a6e22e&#34;&gt;$&lt;/span&gt;(&lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#39;#test&amp;#39;&lt;/span&gt;); &lt;span style=&#34;color:#75715e&#34;&gt;// jQuery函数&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#a6e22e&#34;&gt;$&lt;/span&gt;.&lt;span style=&#34;color:#a6e22e&#34;&gt;get&lt;/span&gt;(&lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#39;/test&amp;#39;&lt;/span&gt;); &lt;span style=&#34;color:#75715e&#34;&gt;// jQuery函数对象&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h3 id=&#34;两种类型的回调函数&#34;&gt;两种类型的回调函数&lt;/h3&gt;&#xA;&lt;h4 id=&#34;同步回调&#34;&gt;同步回调&lt;/h4&gt;&#xA;&lt;p&gt;理解：立即执行, 完全执行完了才结束, 不会放入回调队列中&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>JavaScript 中 call()、apply()、bind() 的用法差异</title>
+				<link>/article/differences-in-the-usage-of-call-apply-and-bind-in-javascript/</link>
+				<pubDate>Sun, 14 Mar 2021 23:47:57 +0000</pubDate>
+				<guid>/article/differences-in-the-usage-of-call-apply-and-bind-in-javascript/</guid>
+				<description>&lt;h2 id=&#34;对象中-this-指向问题&#34;&gt;对象中 this 指向问题&lt;/h2&gt;&#xA;&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-javascript&#34; data-lang=&#34;javascript&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;var&lt;/span&gt; &lt;span style=&#34;color:#a6e22e&#34;&gt;name&lt;/span&gt; &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; &lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#39;小王&amp;#39;&lt;/span&gt;,&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;  &lt;span style=&#34;color:#a6e22e&#34;&gt;age&lt;/span&gt; &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; &lt;span style=&#34;color:#ae81ff&#34;&gt;17&lt;/span&gt;;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;var&lt;/span&gt; &lt;span style=&#34;color:#a6e22e&#34;&gt;persion&lt;/span&gt; &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; {&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;  &lt;span style=&#34;color:#a6e22e&#34;&gt;name&lt;/span&gt;&lt;span style=&#34;color:#f92672&#34;&gt;:&lt;/span&gt; &lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#39;小王&amp;#39;&lt;/span&gt;,&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;  &lt;span style=&#34;color:#a6e22e&#34;&gt;myAge&lt;/span&gt;&lt;span style=&#34;color:#f92672&#34;&gt;:&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;this&lt;/span&gt;.&lt;span style=&#34;color:#a6e22e&#34;&gt;age&lt;/span&gt;,&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;  &lt;span style=&#34;color:#a6e22e&#34;&gt;introduce&lt;/span&gt;() {&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    &lt;span style=&#34;color:#a6e22e&#34;&gt;console&lt;/span&gt;.&lt;span style=&#34;color:#a6e22e&#34;&gt;log&lt;/span&gt;(&lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#39;我叫&amp;#39;&lt;/span&gt; &lt;span style=&#34;color:#f92672&#34;&gt;+&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;this&lt;/span&gt;.&lt;span style=&#34;color:#a6e22e&#34;&gt;name&lt;/span&gt; &lt;span style=&#34;color:#f92672&#34;&gt;+&lt;/span&gt; &lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#39;，我今年&amp;#39;&lt;/span&gt; &lt;span style=&#34;color:#f92672&#34;&gt;+&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;this&lt;/span&gt;.&lt;span style=&#34;color:#a6e22e&#34;&gt;age&lt;/span&gt;);&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;  },&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;};&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#a6e22e&#34;&gt;person&lt;/span&gt;.&lt;span style=&#34;color:#a6e22e&#34;&gt;myAge&lt;/span&gt;;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#75715e&#34;&gt;// 17&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#a6e22e&#34;&gt;persion&lt;/span&gt;.&lt;span style=&#34;color:#a6e22e&#34;&gt;introduce&lt;/span&gt;();&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#75715e&#34;&gt;// 我叫小王，我今年undefined&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;在该样例中，persion 的属性 myAge 设置的时候为 this.age，即将 window.age 赋值给 objAge，此时 this 指向 window。introduce 执行时，this 指向 persion 对象，所以 this.age 为 undefined。&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Ubuntu、Deepin 安装软件</title>
+				<link>/article/ubuntu-deepin-installation-software/</link>
+				<pubDate>Fri, 12 Mar 2021 19:47:32 +0000</pubDate>
+				<guid>/article/ubuntu-deepin-installation-software/</guid>
+				<description>&lt;h2 id=&#34;apt-get-安装&#34;&gt;apt-get 安装&lt;/h2&gt;&#xA;&lt;p&gt;apt-get，是一条 linux 命令，适用于 deb 包管理式的操作系统，主要用于自动从互联网的软件仓库中搜索、安装、升级、卸载软件或操作系统。如果下载慢可更换为国内源。&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>拓展欧几里得定理</title>
+				<link>/article/extended-euclidean-theorem/</link>
+				<pubDate>Mon, 08 Mar 2021 19:02:08 +0000</pubDate>
+				<guid>/article/extended-euclidean-theorem/</guid>
+				<description>&lt;h2 id=&#34;简述&#34;&gt;简述&lt;/h2&gt;&#xA;&lt;p&gt;拓展欧几里得定理也称辗转相除法&lt;/p&gt;&#xA;&lt;p&gt;公示表述：gcd(a,b)=gcd(b,a mod b)；&lt;/p&gt;&#xA;&lt;p&gt;具体解释在代码里。&lt;/p&gt;&#xA;&lt;p&gt;（沙雕一下：终极版本为求组合数）&lt;/p&gt;&#xA;&lt;p&gt;补充知识点：&lt;/p&gt;&#xA;&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-c++&#34; data-lang=&#34;c++&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;a &lt;span style=&#34;color:#f92672&#34;&gt;/&lt;/span&gt; b &lt;span style=&#34;color:#f92672&#34;&gt;%&lt;/span&gt; c &lt;span style=&#34;color:#f92672&#34;&gt;!=&lt;/span&gt; ((a &lt;span style=&#34;color:#f92672&#34;&gt;%&lt;/span&gt; c) &lt;span style=&#34;color:#f92672&#34;&gt;/&lt;/span&gt; (b &lt;span style=&#34;color:#f92672&#34;&gt;%&lt;/span&gt; c)) &lt;span style=&#34;color:#f92672&#34;&gt;%&lt;/span&gt; c&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;为了解决这个问题，出现了乘法逆元，若 b*x mod c=1,则 x 为 b 模 c 的乘法逆元&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>JavaScript 中的异步编程</title>
+				<link>/article/asynchronous-programming-in-javascript/</link>
+				<pubDate>Fri, 05 Mar 2021 20:54:11 +0000</pubDate>
+				<guid>/article/asynchronous-programming-in-javascript/</guid>
+				<description>&lt;h2 id=&#34;什么是异步编程&#34;&gt;什么是异步编程&lt;/h2&gt;&#xA;&lt;p&gt;在谈论异步编程概念之提前，先了解什么是同步编程。同步编程是指程序的执行是按着代码顺序执行的，若一段代码因任何原因而卡住（http 请求或死循环）时，程序将不再往下执行，只有等前面的事件执行完之后，后面的事件才会执行。&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>快速幂和快速幂取模</title>
+				<link>/article/fast-power-and-fast-power-modulus/</link>
+				<pubDate>Thu, 04 Mar 2021 10:43:14 +0000</pubDate>
+				<guid>/article/fast-power-and-fast-power-modulus/</guid>
+				<description>&lt;p&gt;首先，快速幂的目的就是做到快速求幂，假设我们要求 a^b，按照朴素算法就是把 a 连乘 b 次，这样一来时间复杂度是 O(b)也即是 O(n)级别，快速幂能做到 O(logn)，快了好多好多。它的原理如下：&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>计算机视觉-目标检测</title>
+				<link>/article/computer-vision-target-detection/</link>
+				<pubDate>Wed, 03 Mar 2021 20:06:10 +0000</pubDate>
+				<guid>/article/computer-vision-target-detection/</guid>
+				<description>&lt;h2 id=&#34;图像预处理&#34;&gt;图像预处理&lt;/h2&gt;&#xA;&lt;h3 id=&#34;空间域处理&#34;&gt;空间域处理&lt;/h3&gt;&#xA;&lt;h4 id=&#34;点运算&#34;&gt;点运算&lt;/h4&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;HE&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;直方图均衡&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;AHE&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;自适应直方图均衡（局部均衡、模板滑动）&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;CLAHE&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;限制对比度自适应直方图均衡（裁剪均衡直方图、线性插值）&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h4 id=&#34;形态学运算&#34;&gt;形态学运算&lt;/h4&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;膨胀&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;高亮部分进行膨胀，类似于领域扩张&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;腐蚀&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;高亮部分被腐蚀，类似于领域被蚕食&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;开运算&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;先腐蚀再膨胀，去掉目标外部的孤立点&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;闭运算&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;先膨胀再腐蚀，去掉目标内部的孔&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+			</item>
+			<item>
+				<title>拓扑排序</title>
+				<link>/article/topological-sorting/</link>
+				<pubDate>Sun, 28 Feb 2021 13:14:08 +0000</pubDate>
+				<guid>/article/topological-sorting/</guid>
+				<description>&lt;h2 id=&#34;百度百科&#34;&gt;百度百科&lt;/h2&gt;&#xA;&lt;p&gt;对一个有向无环图(Directed Acyclic Graph 简称 DAG)G 进行拓扑排序，是将 G 中所有顶点排成一个线性序列，使得图中任意一对顶点 u 和 v，若边(u,v)∈E(G)，则 u 在线性序列中出现在 v 之前。通常，这样的线性序列称为满足拓扑次序(Topological Order)的序列，简称拓扑序列。简单的说，由某个集合上的一个偏序得到该集合上的一个全序，这个操作称之为拓扑排序。&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>链式前向星</title>
+				<link>/article/chain-forward-star/</link>
+				<pubDate>Fri, 26 Feb 2021 18:59:07 +0000</pubDate>
+				<guid>/article/chain-forward-star/</guid>
+				<description>&lt;h2 id=&#34;介绍&#34;&gt;介绍&lt;/h2&gt;&#xA;&lt;p&gt;有权边的图的存储一般有两种：邻接矩阵、前向星。&lt;/p&gt;&#xA;&lt;p&gt;若图是稀疏图，边很少，开二维数组 a[][]很浪费;若点很多(如 10000 个点)a[10000][10000]又会爆.只能用前向星做。&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>巴什（Bash）博弈和尼姆（Nimm）博弈</title>
+				<link>/article/bash-game-and-nimm-game/</link>
+				<pubDate>Thu, 25 Feb 2021 14:35:42 +0000</pubDate>
+				<guid>/article/bash-game-and-nimm-game/</guid>
+				<description>&lt;h2 id=&#34;巴什bash博弈&#34;&gt;巴什（Bash）博弈&lt;/h2&gt;&#xA;&lt;p&gt;题目： 只有一堆 n 个物品，两个人轮流从这堆物品中取物， 规定每次至少取一个，最多取 m 个。最后取光者得胜。问是否存在先手必胜的策略。&lt;/p&gt;&#xA;&lt;p&gt;首先引入 N（先手必胜）状态和 P（先手必败）状态的概念。&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>使用 Hexo 之后原有博客怎么办？</title>
+				<link>/article/what-about-the-original-blog-after-using-hexo/</link>
+				<pubDate>Mon, 22 Feb 2021 18:57:38 +0000</pubDate>
+				<guid>/article/what-about-the-original-blog-after-using-hexo/</guid>
+				<description>&lt;h2 id=&#34;想法与思路&#34;&gt;想法与思路&lt;/h2&gt;&#xA;&lt;p&gt;在一月底二月初写了一份博客代码，然后在两天前接触了 Hexo 这个静态博客生成器，悲剧地发现还是这个简单快捷。转为 Hexo 之后原博客代码要想不荒废那不是得每更一篇文就要去博客后台提交文章？而且有的文章小毛病一大堆可能要三天两头地修改，就这繁杂的工作能把我折腾地放弃写博客。&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Vercel 使用之部署博客</title>
+				<link>/article/deployment-blog-used-by-vercel/</link>
+				<pubDate>Mon, 22 Feb 2021 00:08:23 +0000</pubDate>
+				<guid>/article/deployment-blog-used-by-vercel/</guid>
+				<description>&lt;h2 id=&#34;vercel-是什么&#34;&gt;Vercel 是什么&lt;/h2&gt;&#xA;&lt;p&gt;如果你曾听说过 ZEIT Now，是的，它是 Vercel 的前身。在去年早些时候，ZEIT Now 进行了「品牌升级」，成为了现在的 Vercel。&lt;/p&gt;&#xA;&lt;h2 id=&#34;注册与安装&#34;&gt;注册与安装&lt;/h2&gt;&#xA;&lt;p&gt;首先，在 &lt;a href=&#34;https://vercel.com&#34;&gt;Vercel 官网&lt;/a&gt;注册一个新账户。现在，注册新用户必须使用 Github、Gitlab 或者 Bitbucket 的账户进行授权，并绑定手机号。注册完成后，可以在配置页面修改自己的邮箱地址。&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>快速搭建 Hexo 个人博客并部署至 GitHub</title>
+				<link>/article/quickly-build-hexo-personal-blog-and-deploy-it-to-github/</link>
+				<pubDate>Sun, 21 Feb 2021 23:51:38 +0000</pubDate>
+				<guid>/article/quickly-build-hexo-personal-blog-and-deploy-it-to-github/</guid>
+				<description>&lt;h2 id=&#34;准备环境&#34;&gt;准备环境&lt;/h2&gt;&#xA;&lt;h3 id=&#34;安装-git&#34;&gt;安装 Git&lt;/h3&gt;&#xA;&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-shell&#34; data-lang=&#34;shell&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;sudo apt install git-core -y&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h3 id=&#34;安装-nodejs&#34;&gt;安装 Node.js&lt;/h3&gt;&#xA;&lt;p&gt;使用以下命令安装 Node.js&lt;/p&gt;&#xA;&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-shell&#34; data-lang=&#34;shell&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;wget -qO- https://raw.github.com/creationix/nvm/master/install.sh | sh&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;更新一下&lt;/p&gt;&#xA;&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-shell&#34; data-lang=&#34;shell&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;source ~/.profile&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;安装 Node.js&lt;/p&gt;&#xA;&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-shell&#34; data-lang=&#34;shell&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;nvm install stable&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h2 id=&#34;安装-hexo&#34;&gt;安装 Hexo&lt;/h2&gt;&#xA;&lt;h3 id=&#34;安装-cnpm&#34;&gt;安装 cnpm&lt;/h3&gt;&#xA;&lt;p&gt;使用以下命令安装 cnpm&lt;/p&gt;&#xA;&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-shell&#34; data-lang=&#34;shell&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;npm install -g cnpm --registry&lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt;https://registry.npm.taobao.org&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h3 id=&#34;安装-hexo-cli&#34;&gt;安装 hexo-cli&lt;/h3&gt;&#xA;&lt;h4 id=&#34;用命令创建-hexo-文件夹&#34;&gt;用命令创建 hexo 文件夹&lt;/h4&gt;&#xA;&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-shell&#34; data-lang=&#34;shell&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;mkdir hexo&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h4 id=&#34;用命令安装-hexo&#34;&gt;用命令安装 hexo&lt;/h4&gt;&#xA;&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-shell&#34; data-lang=&#34;shell&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;cnpm install -g hexo-cli&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h4 id=&#34;初始化-hexo&#34;&gt;初始化 hexo&lt;/h4&gt;&#xA;&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-shell&#34; data-lang=&#34;shell&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;cd hexo/&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;hexo init&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h4 id=&#34;测试安装成功&#34;&gt;测试安装成功&lt;/h4&gt;&#xA;&lt;p&gt;打开 hexo 服务&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>JavaScript 笔记</title>
+				<link>/article/javascript-notes/</link>
+				<pubDate>Sun, 21 Feb 2021 15:27:32 +0000</pubDate>
+				<guid>/article/javascript-notes/</guid>
+				<description>&lt;p&gt;JavaScript 负责页面中的的行为。&lt;/p&gt;&#xA;&lt;p&gt;它是一门运行在浏览器端的脚本语言。&lt;/p&gt;&#xA;&lt;h2 id=&#34;基础内容&#34;&gt;基础内容&lt;/h2&gt;&#xA;&lt;h3 id=&#34;js-的编写的位置&#34;&gt;JS 的编写的位置&lt;/h3&gt;&#xA;&lt;p&gt;1.可以编写到标签的指定属性中&lt;/p&gt;&#xA;&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-html&#34; data-lang=&#34;html&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&amp;lt;&lt;span style=&#34;color:#f92672&#34;&gt;button&lt;/span&gt; &lt;span style=&#34;color:#a6e22e&#34;&gt;onclick&lt;/span&gt;&lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt;&lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#34;alert(&amp;#39;hello&amp;#39;);&amp;#34;&lt;/span&gt;&amp;gt;我是按钮&amp;lt;/&lt;span style=&#34;color:#f92672&#34;&gt;button&lt;/span&gt;&amp;gt; &amp;lt;&lt;span style=&#34;color:#f92672&#34;&gt;a&lt;/span&gt; &lt;span style=&#34;color:#a6e22e&#34;&gt;href&lt;/span&gt;&lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt;&lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#34;javascript:alert(&amp;#39;aaa&amp;#39;);&amp;#34;&lt;/span&gt;&amp;gt;超链接&amp;lt;/&lt;span style=&#34;color:#f92672&#34;&gt;a&lt;/span&gt;&amp;gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;2.可以编写到 script 标签中&lt;/p&gt;&#xA;&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-html&#34; data-lang=&#34;html&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&amp;lt;&lt;span style=&#34;color:#f92672&#34;&gt;script&lt;/span&gt; &lt;span style=&#34;color:#a6e22e&#34;&gt;type&lt;/span&gt;&lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt;&lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#34;text/javascript&amp;#34;&lt;/span&gt;&amp;gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;  &lt;span style=&#34;color:#75715e&#34;&gt;//编写js代码&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&amp;lt;/&lt;span style=&#34;color:#f92672&#34;&gt;script&lt;/span&gt;&amp;gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;3.可以将代码编写到外部的 js 文件中，然后通过标签将其引入&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Floyd 最小环算法</title>
+				<link>/article/floyd-minimum-ring/</link>
+				<pubDate>Sat, 20 Feb 2021 16:38:46 +0000</pubDate>
+				<guid>/article/floyd-minimum-ring/</guid>
+				<description>&lt;h2 id=&#34;思路一&#34;&gt;思路一&lt;/h2&gt;&#xA;&lt;p&gt;首先，理解 Floyd 算法是按照点的编号增加的顺序更新最短路径的。&lt;/p&gt;&#xA;&lt;p&gt;因为 Floyd 算法基于动态规划思想，动态规划过程必定存在一个顺序，这里的顺序就是节点编号增加的顺序。那么如果存在这个最小环，会在这个环中的编号最大的那个点 u 更新之前发现这个环。&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Tarjan 强连通算法</title>
+				<link>/article/tarjan-strong-connectivity-algorithm/</link>
+				<pubDate>Fri, 19 Feb 2021 14:42:09 +0000</pubDate>
+				<guid>/article/tarjan-strong-connectivity-algorithm/</guid>
+				<description>&lt;h2 id=&#34;定义&#34;&gt;定义&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;1、有向图 G 中，以顶点 v 为起点的弧的数目称为 v 的出度，记做 deg+（v）；以顶点 v 为终点的弧的数目称为 v 的入度，记做 deg-（v）。&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;2、如果在有向图 G 中，有一条&amp;lt;u，v&amp;gt;有向道路，则 v 称为 u 可达的，或者说，从 u 可达 v。&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;3、如果有向图 G 的任意两个顶点都互相可达，则称图 G 是强连通图，如果有向图 G 存在两顶点 u 和 v 使得 u 不能到 v，或者 v 不能到 u，则称图 G 是强非连通图。&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;4、如果有向图 G 不是强连通图，他的子图 G2 是强连通图，点 v 属于 G2，任意包含 v 的强连通子图也是 G2 的子图，则乘 G2 是有向图 G 的极大强连通子图，也称强连通分量。&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;5、什么是强连通？强连通其实就是指图中有两点 u，v。使得能够找到有向路径从 u 到 v 并且也能够找到有向路径从 v 到 u，则称 u，v 是强连通的。&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+			</item>
+			<item>
+				<title>最短路问题</title>
+				<link>/article/shortest-path-problem/</link>
+				<pubDate>Thu, 18 Feb 2021 20:52:34 +0000</pubDate>
+				<guid>/article/shortest-path-problem/</guid>
+				<description>&lt;h2 id=&#34;弗洛伊德算法&#34;&gt;弗洛伊德算法&lt;/h2&gt;&#xA;&lt;p&gt;通过中间节点 k 来实现 i 和 j 的距离缩短，空间和时间复杂度都为 n3，一般数据在 400 以内可以使用。&lt;/p&gt;&#xA;&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-c++&#34; data-lang=&#34;c++&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;for&lt;/span&gt; (&lt;span style=&#34;color:#66d9ef&#34;&gt;int&lt;/span&gt; i &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; &lt;span style=&#34;color:#ae81ff&#34;&gt;0&lt;/span&gt;; i &lt;span style=&#34;color:#f92672&#34;&gt;&amp;lt;&lt;/span&gt; n; i&lt;span style=&#34;color:#f92672&#34;&gt;++&lt;/span&gt;)&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;  &lt;span style=&#34;color:#66d9ef&#34;&gt;for&lt;/span&gt; (&lt;span style=&#34;color:#66d9ef&#34;&gt;int&lt;/span&gt; j &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; &lt;span style=&#34;color:#ae81ff&#34;&gt;0&lt;/span&gt;; j &lt;span style=&#34;color:#f92672&#34;&gt;&amp;lt;&lt;/span&gt; n; j&lt;span style=&#34;color:#f92672&#34;&gt;++&lt;/span&gt;)&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    &lt;span style=&#34;color:#66d9ef&#34;&gt;for&lt;/span&gt; (&lt;span style=&#34;color:#66d9ef&#34;&gt;int&lt;/span&gt; k &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; &lt;span style=&#34;color:#ae81ff&#34;&gt;0&lt;/span&gt;; k &lt;span style=&#34;color:#f92672&#34;&gt;&amp;lt;&lt;/span&gt; n; k&lt;span style=&#34;color:#f92672&#34;&gt;++&lt;/span&gt;)&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;      &lt;span style=&#34;color:#66d9ef&#34;&gt;if&lt;/span&gt; (ai &lt;span style=&#34;color:#f92672&#34;&gt;&amp;lt;&lt;/span&gt; inf &lt;span style=&#34;color:#f92672&#34;&gt;&amp;amp;&amp;amp;&lt;/span&gt; ak &lt;span style=&#34;color:#f92672&#34;&gt;&amp;lt;&lt;/span&gt; inf)&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;      {&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;        &lt;span style=&#34;color:#66d9ef&#34;&gt;if&lt;/span&gt; (ai &lt;span style=&#34;color:#f92672&#34;&gt;+&lt;/span&gt; ak &lt;span style=&#34;color:#f92672&#34;&gt;&amp;lt;&lt;/span&gt; ai)&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;        {&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;          ai &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; ai &lt;span style=&#34;color:#f92672&#34;&gt;+&lt;/span&gt; ak;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;        }&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;      }&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h2 id=&#34;迪杰斯特拉算法&#34;&gt;迪杰斯特拉算法&lt;/h2&gt;&#xA;&lt;p&gt;指定一个点到其余各个顶点的最短路径，也叫“单源最短路径”。&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>MySQL 数据库</title>
+				<link>/article/mysql-database/</link>
+				<pubDate>Wed, 17 Feb 2021 13:22:57 +0000</pubDate>
+				<guid>/article/mysql-database/</guid>
+				<description>&lt;h2 id=&#34;数据库的好处&#34;&gt;数据库的好处&lt;/h2&gt;&#xA;&lt;ol&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;持久化数据到本地&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;可以实现结构化查询，方便管理&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;/ol&gt;&#xA;&lt;h2 id=&#34;数据库相关概念&#34;&gt;数据库相关概念&lt;/h2&gt;&#xA;&lt;ol&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;DB：数据库，保存一组有组织的数据的容器&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;DBMS：数据库管理系统，又称为数据库软件（产品），用于管理 DB 中的数据&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;SQL:结构化查询语言，用于和 DBMS 通信的语言&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;/ol&gt;</description>
+			</item>
+			<item>
+				<title>使用 JavaScript 实现打字机效果</title>
+				<link>/article/using-javascript-to-achieve-typewriter-effect/</link>
+				<pubDate>Wed, 17 Feb 2021 13:22:57 +0000</pubDate>
+				<guid>/article/using-javascript-to-achieve-typewriter-effect/</guid>
+				<description>&lt;p&gt;&lt;strong&gt;功能&lt;/strong&gt;：打字机效果、切换光标、设置打字时间间隔和光标闪烁时间间隔&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;拓展&lt;/strong&gt;：可以自行修改参数，实现自定义内容&lt;/p&gt;&#xA;&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-html&#34; data-lang=&#34;html&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#75715e&#34;&gt;&amp;lt;!DOCTYPE html&amp;gt;&lt;/span&gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&amp;lt;&lt;span style=&#34;color:#f92672&#34;&gt;html&lt;/span&gt; &lt;span style=&#34;color:#a6e22e&#34;&gt;lang&lt;/span&gt;&lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt;&lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#34;en&amp;#34;&lt;/span&gt;&amp;gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;  &amp;lt;&lt;span style=&#34;color:#f92672&#34;&gt;head&lt;/span&gt;&amp;gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    &amp;lt;&lt;span style=&#34;color:#f92672&#34;&gt;meta&lt;/span&gt; &lt;span style=&#34;color:#a6e22e&#34;&gt;name&lt;/span&gt;&lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt;&lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#34;viewport&amp;#34;&lt;/span&gt; &lt;span style=&#34;color:#a6e22e&#34;&gt;content&lt;/span&gt;&lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt;&lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#34;width=device-width&amp;#34;&lt;/span&gt; /&amp;gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    &amp;lt;&lt;span style=&#34;color:#f92672&#34;&gt;meta&lt;/span&gt; &lt;span style=&#34;color:#a6e22e&#34;&gt;charset&lt;/span&gt;&lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt;&lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#34;UTF-8&amp;#34;&lt;/span&gt; /&amp;gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    &amp;lt;&lt;span style=&#34;color:#f92672&#34;&gt;title&lt;/span&gt;&amp;gt;打字机&amp;lt;/&lt;span style=&#34;color:#f92672&#34;&gt;title&lt;/span&gt;&amp;gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    &amp;lt;&lt;span style=&#34;color:#f92672&#34;&gt;style&lt;/span&gt;&amp;gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;      &lt;span style=&#34;color:#f92672&#34;&gt;body&lt;/span&gt; {&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;        &lt;span style=&#34;color:#66d9ef&#34;&gt;margin&lt;/span&gt;: &lt;span style=&#34;color:#ae81ff&#34;&gt;0&lt;/span&gt;;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;        &lt;span style=&#34;color:#66d9ef&#34;&gt;padding&lt;/span&gt;: &lt;span style=&#34;color:#ae81ff&#34;&gt;0&lt;/span&gt; &lt;span style=&#34;color:#ae81ff&#34;&gt;0&lt;/span&gt; &lt;span style=&#34;color:#ae81ff&#34;&gt;50&lt;/span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;px&lt;/span&gt;;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;        &lt;span style=&#34;color:#66d9ef&#34;&gt;background&lt;/span&gt;: &lt;span style=&#34;color:#ae81ff&#34;&gt;#cddc39&lt;/span&gt;;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;        &lt;span style=&#34;color:#66d9ef&#34;&gt;font-family&lt;/span&gt;: &lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#39;STXinwei&amp;#39;&lt;/span&gt;;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;        &lt;span style=&#34;color:#66d9ef&#34;&gt;color&lt;/span&gt;: &lt;span style=&#34;color:#ae81ff&#34;&gt;#333&lt;/span&gt;;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;        &lt;span style=&#34;color:#66d9ef&#34;&gt;font-size&lt;/span&gt;: &lt;span style=&#34;color:#ae81ff&#34;&gt;16&lt;/span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;px&lt;/span&gt;;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;      }&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;      &lt;span style=&#34;color:#f92672&#34;&gt;div&lt;/span&gt;:&lt;span style=&#34;color:#a6e22e&#34;&gt;first-child&lt;/span&gt; {&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;        &lt;span style=&#34;color:#66d9ef&#34;&gt;padding&lt;/span&gt;: &lt;span style=&#34;color:#ae81ff&#34;&gt;35&lt;/span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;px&lt;/span&gt; &lt;span style=&#34;color:#ae81ff&#34;&gt;0&lt;/span&gt; &lt;span style=&#34;color:#ae81ff&#34;&gt;15&lt;/span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;px&lt;/span&gt;;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;        &lt;span style=&#34;color:#66d9ef&#34;&gt;text-align&lt;/span&gt;: &lt;span style=&#34;color:#66d9ef&#34;&gt;center&lt;/span&gt;;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;      }&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;      &lt;span style=&#34;color:#f92672&#34;&gt;button&lt;/span&gt; {&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;        &lt;span style=&#34;color:#66d9ef&#34;&gt;margin&lt;/span&gt;: &lt;span style=&#34;color:#ae81ff&#34;&gt;0&lt;/span&gt; &lt;span style=&#34;color:#ae81ff&#34;&gt;50&lt;/span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;px&lt;/span&gt;;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;        &lt;span style=&#34;color:#66d9ef&#34;&gt;width&lt;/span&gt;: &lt;span style=&#34;color:#ae81ff&#34;&gt;100&lt;/span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;px&lt;/span&gt;;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;        &lt;span style=&#34;color:#66d9ef&#34;&gt;height&lt;/span&gt;: &lt;span style=&#34;color:#ae81ff&#34;&gt;35&lt;/span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;px&lt;/span&gt;;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;        &lt;span style=&#34;color:#66d9ef&#34;&gt;border&lt;/span&gt;: &lt;span style=&#34;color:#ae81ff&#34;&gt;0&lt;/span&gt;;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;        &lt;span style=&#34;color:#66d9ef&#34;&gt;outline&lt;/span&gt;: &lt;span style=&#34;color:#ae81ff&#34;&gt;0&lt;/span&gt;;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;        &lt;span style=&#34;color:#66d9ef&#34;&gt;background&lt;/span&gt;: &lt;span style=&#34;color:#ae81ff&#34;&gt;#fff&lt;/span&gt;;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;        &lt;span style=&#34;color:#66d9ef&#34;&gt;font-weight&lt;/span&gt;: &lt;span style=&#34;color:#ae81ff&#34;&gt;800&lt;/span&gt;;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;        &lt;span style=&#34;color:#66d9ef&#34;&gt;border-radius&lt;/span&gt;: &lt;span style=&#34;color:#ae81ff&#34;&gt;5&lt;/span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;px&lt;/span&gt;;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;        &lt;span style=&#34;color:#66d9ef&#34;&gt;font-size&lt;/span&gt;: &lt;span style=&#34;color:#66d9ef&#34;&gt;inherit&lt;/span&gt;;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;        &lt;span style=&#34;color:#66d9ef&#34;&gt;font-family&lt;/span&gt;: &lt;span style=&#34;color:#66d9ef&#34;&gt;inherit&lt;/span&gt;;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;        &lt;span style=&#34;color:#66d9ef&#34;&gt;cursor&lt;/span&gt;: &lt;span style=&#34;color:#66d9ef&#34;&gt;pointer&lt;/span&gt;;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;      }&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;      #wrap {&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;        &lt;span style=&#34;color:#66d9ef&#34;&gt;margin&lt;/span&gt;: &lt;span style=&#34;color:#ae81ff&#34;&gt;0&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;auto&lt;/span&gt;;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;        &lt;span style=&#34;color:#66d9ef&#34;&gt;padding&lt;/span&gt;: &lt;span style=&#34;color:#ae81ff&#34;&gt;20&lt;/span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;px&lt;/span&gt; &lt;span style=&#34;color:#ae81ff&#34;&gt;15&lt;/span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;px&lt;/span&gt;;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;        &lt;span style=&#34;color:#66d9ef&#34;&gt;width&lt;/span&gt;: &lt;span style=&#34;color:#ae81ff&#34;&gt;800&lt;/span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;px&lt;/span&gt;;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;        &lt;span style=&#34;color:#66d9ef&#34;&gt;max-width&lt;/span&gt;: &lt;span style=&#34;color:#ae81ff&#34;&gt;85&lt;/span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;%&lt;/span&gt;;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;        &lt;span style=&#34;color:#66d9ef&#34;&gt;background&lt;/span&gt;: &lt;span style=&#34;color:#ae81ff&#34;&gt;#fff&lt;/span&gt;;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;        &lt;span style=&#34;color:#66d9ef&#34;&gt;border-radius&lt;/span&gt;: &lt;span style=&#34;color:#ae81ff&#34;&gt;10&lt;/span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;px&lt;/span&gt;;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;        &lt;span style=&#34;color:#66d9ef&#34;&gt;text-align&lt;/span&gt;: &lt;span style=&#34;color:#66d9ef&#34;&gt;justify&lt;/span&gt;;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;        &lt;span style=&#34;color:#66d9ef&#34;&gt;line-height&lt;/span&gt;: &lt;span style=&#34;color:#ae81ff&#34;&gt;1.3&lt;/span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;em&lt;/span&gt;;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;        &lt;span style=&#34;color:#66d9ef&#34;&gt;font-family&lt;/span&gt;: &lt;span style=&#34;color:#66d9ef&#34;&gt;inherit&lt;/span&gt;;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;      }&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    &amp;lt;/&lt;span style=&#34;color:#f92672&#34;&gt;style&lt;/span&gt;&amp;gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;  &amp;lt;/&lt;span style=&#34;color:#f92672&#34;&gt;head&lt;/span&gt;&amp;gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;  &amp;lt;&lt;span style=&#34;color:#f92672&#34;&gt;body&lt;/span&gt;&amp;gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    &amp;lt;&lt;span style=&#34;color:#f92672&#34;&gt;div&lt;/span&gt;&amp;gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;      &amp;lt;&lt;span style=&#34;color:#f92672&#34;&gt;button&lt;/span&gt; &lt;span style=&#34;color:#a6e22e&#34;&gt;id&lt;/span&gt;&lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt;&lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#34;start&amp;#34;&lt;/span&gt;&amp;gt;开始打字&amp;lt;/&lt;span style=&#34;color:#f92672&#34;&gt;button&lt;/span&gt;&amp;gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;      &amp;lt;&lt;span style=&#34;color:#f92672&#34;&gt;button&lt;/span&gt; &lt;span style=&#34;color:#a6e22e&#34;&gt;id&lt;/span&gt;&lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt;&lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#34;change&amp;#34;&lt;/span&gt;&amp;gt;切换光标&amp;lt;/&lt;span style=&#34;color:#f92672&#34;&gt;button&lt;/span&gt;&amp;gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    &amp;lt;/&lt;span style=&#34;color:#f92672&#34;&gt;div&lt;/span&gt;&amp;gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    &amp;lt;&lt;span style=&#34;color:#f92672&#34;&gt;pre&lt;/span&gt; &lt;span style=&#34;color:#a6e22e&#34;&gt;id&lt;/span&gt;&lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt;&lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#34;wrap&amp;#34;&lt;/span&gt;&amp;gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;//打字机&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;function Typewriter(arg){&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;//options&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;var el = arg.el;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;var cursorFlash = arg.cursorFlash;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;var wordFlash = arg.wordFlash instanceof Array? arg.wordFlash : [0,400];&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;var m = wordFlash[0];&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;var n = wordFlash[1];&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;//创建过就不要再创建了&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;if(!el.typewriter){&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;el.typewriter = true;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;}else{&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;return false;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;}&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;//初始化&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;var text = el.innerHTML;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;var len = 0;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;var text_box = document.createElement(&amp;#39;span&amp;#39;);&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;var cursor_box = document.createElement(&amp;#39;span&amp;#39;);&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;cursor_box.innerHTML = &amp;#39;|&amp;#39;;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;el.innerHTML = &amp;#39;&amp;#39;;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;el.appendChild(text_box);&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;el.appendChild(cursor_box);&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;//光标闪闪&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;setInterval(function (){&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;if(cursor_box.show){&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;cursor_box.style.opacity = 1;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;cursor_box.show = false;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;}else{&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;cursor_box.style.opacity = 0;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;cursor_box.show = true;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;}&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;},cursorFlash);&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;//添加字符&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;function addWords(){&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;if(len&lt;span style=&#34;color:#960050;background-color:#1e0010&#34;&gt;&amp;lt;&lt;/span&gt;=text.length){&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;text_box.innerHTML = text.slice(0,len);&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;len++;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;setTimeout(addWords,Math.random()*(n-m)+m);&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;}&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;}&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;//API&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;this.changeCursor = function (){&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;cursor_box.innerHTML = cursor_box.innerHTML == &amp;#39;|&amp;#39;? &amp;#39;_&amp;#39; : &amp;#39;|&amp;#39;;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;}&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;this.startWrite = function(){&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;if(!text_box.canadd){&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;text_box.canadd = true;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;addWords();&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;}&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;}&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;}&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;var wrap = document.querySelector(&amp;#39;#wrap&amp;#39;);&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;var start = document.querySelector(&amp;#39;#start&amp;#39;);&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;var change = document.querySelector(&amp;#39;#change&amp;#39;);&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;//创建打字机&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;var tw = new Typewriter({&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;el: wrap,&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;cursorFlash: 400,&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;wordFlash: [0,400]&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;});&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;//开始&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;start.onclick = tw.startWrite;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;//切换光标&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;change.onclick = tw.changeCursor;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&amp;lt;/&lt;span style=&#34;color:#f92672&#34;&gt;pre&lt;/span&gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    &amp;gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    &amp;lt;&lt;span style=&#34;color:#f92672&#34;&gt;script&lt;/span&gt;&amp;gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;      &lt;span style=&#34;color:#75715e&#34;&gt;//打字机&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;      &lt;span style=&#34;color:#66d9ef&#34;&gt;function&lt;/span&gt; &lt;span style=&#34;color:#a6e22e&#34;&gt;Typewriter&lt;/span&gt;(&lt;span style=&#34;color:#a6e22e&#34;&gt;arg&lt;/span&gt;) {&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;        &lt;span style=&#34;color:#75715e&#34;&gt;//options&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;        &lt;span style=&#34;color:#66d9ef&#34;&gt;var&lt;/span&gt; &lt;span style=&#34;color:#a6e22e&#34;&gt;el&lt;/span&gt; &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; &lt;span style=&#34;color:#a6e22e&#34;&gt;arg&lt;/span&gt;.&lt;span style=&#34;color:#a6e22e&#34;&gt;el&lt;/span&gt;;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;        &lt;span style=&#34;color:#66d9ef&#34;&gt;var&lt;/span&gt; &lt;span style=&#34;color:#a6e22e&#34;&gt;cursorFlash&lt;/span&gt; &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; &lt;span style=&#34;color:#a6e22e&#34;&gt;arg&lt;/span&gt;.&lt;span style=&#34;color:#a6e22e&#34;&gt;cursorFlash&lt;/span&gt;;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;        &lt;span style=&#34;color:#66d9ef&#34;&gt;var&lt;/span&gt; &lt;span style=&#34;color:#a6e22e&#34;&gt;wordFlash&lt;/span&gt; &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; &lt;span style=&#34;color:#a6e22e&#34;&gt;arg&lt;/span&gt;.&lt;span style=&#34;color:#a6e22e&#34;&gt;wordFlash&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;instanceof&lt;/span&gt; Array &lt;span style=&#34;color:#f92672&#34;&gt;?&lt;/span&gt; &lt;span style=&#34;color:#a6e22e&#34;&gt;arg&lt;/span&gt;.&lt;span style=&#34;color:#a6e22e&#34;&gt;wordFlash&lt;/span&gt; &lt;span style=&#34;color:#f92672&#34;&gt;:&lt;/span&gt; [&lt;span style=&#34;color:#ae81ff&#34;&gt;0&lt;/span&gt;, &lt;span style=&#34;color:#ae81ff&#34;&gt;400&lt;/span&gt;];&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;        &lt;span style=&#34;color:#66d9ef&#34;&gt;var&lt;/span&gt; &lt;span style=&#34;color:#a6e22e&#34;&gt;m&lt;/span&gt; &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; &lt;span style=&#34;color:#a6e22e&#34;&gt;wordFlash&lt;/span&gt;[&lt;span style=&#34;color:#ae81ff&#34;&gt;0&lt;/span&gt;];&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;        &lt;span style=&#34;color:#66d9ef&#34;&gt;var&lt;/span&gt; &lt;span style=&#34;color:#a6e22e&#34;&gt;n&lt;/span&gt; &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; &lt;span style=&#34;color:#a6e22e&#34;&gt;wordFlash&lt;/span&gt;[&lt;span style=&#34;color:#ae81ff&#34;&gt;1&lt;/span&gt;];&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;        &lt;span style=&#34;color:#75715e&#34;&gt;//创建过就不要再创建了&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;        &lt;span style=&#34;color:#66d9ef&#34;&gt;if&lt;/span&gt; (&lt;span style=&#34;color:#f92672&#34;&gt;!&lt;/span&gt;&lt;span style=&#34;color:#a6e22e&#34;&gt;el&lt;/span&gt;.&lt;span style=&#34;color:#a6e22e&#34;&gt;typewriter&lt;/span&gt;) {&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;          &lt;span style=&#34;color:#a6e22e&#34;&gt;el&lt;/span&gt;.&lt;span style=&#34;color:#a6e22e&#34;&gt;typewriter&lt;/span&gt; &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;true&lt;/span&gt;;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;        } &lt;span style=&#34;color:#66d9ef&#34;&gt;else&lt;/span&gt; {&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;          &lt;span style=&#34;color:#66d9ef&#34;&gt;return&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;false&lt;/span&gt;;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;        }&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;        &lt;span style=&#34;color:#75715e&#34;&gt;//初始化&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;        &lt;span style=&#34;color:#66d9ef&#34;&gt;var&lt;/span&gt; &lt;span style=&#34;color:#a6e22e&#34;&gt;text&lt;/span&gt; &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; &lt;span style=&#34;color:#a6e22e&#34;&gt;el&lt;/span&gt;.&lt;span style=&#34;color:#a6e22e&#34;&gt;innerHTML&lt;/span&gt;;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;        &lt;span style=&#34;color:#66d9ef&#34;&gt;var&lt;/span&gt; &lt;span style=&#34;color:#a6e22e&#34;&gt;len&lt;/span&gt; &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; &lt;span style=&#34;color:#ae81ff&#34;&gt;0&lt;/span&gt;;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;        &lt;span style=&#34;color:#66d9ef&#34;&gt;var&lt;/span&gt; &lt;span style=&#34;color:#a6e22e&#34;&gt;text_box&lt;/span&gt; &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; document.&lt;span style=&#34;color:#a6e22e&#34;&gt;createElement&lt;/span&gt;(&lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#39;span&amp;#39;&lt;/span&gt;);&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;        &lt;span style=&#34;color:#a6e22e&#34;&gt;text_box&lt;/span&gt;.&lt;span style=&#34;color:#a6e22e&#34;&gt;id&lt;/span&gt; &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; &lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#39;typewriter-text&amp;#39;&lt;/span&gt;;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;        &lt;span style=&#34;color:#66d9ef&#34;&gt;var&lt;/span&gt; &lt;span style=&#34;color:#a6e22e&#34;&gt;cursor_box&lt;/span&gt; &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; document.&lt;span style=&#34;color:#a6e22e&#34;&gt;createElement&lt;/span&gt;(&lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#39;span&amp;#39;&lt;/span&gt;);&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;        &lt;span style=&#34;color:#a6e22e&#34;&gt;cursor_box&lt;/span&gt;.&lt;span style=&#34;color:#a6e22e&#34;&gt;id&lt;/span&gt; &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; &lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#39;typewriter-cursor&amp;#39;&lt;/span&gt;;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;        &lt;span style=&#34;color:#a6e22e&#34;&gt;cursor_box&lt;/span&gt;.&lt;span style=&#34;color:#a6e22e&#34;&gt;innerHTML&lt;/span&gt; &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; &lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#39;|&amp;#39;&lt;/span&gt;;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;        &lt;span style=&#34;color:#a6e22e&#34;&gt;el&lt;/span&gt;.&lt;span style=&#34;color:#a6e22e&#34;&gt;innerHTML&lt;/span&gt; &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; &lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#39;&amp;#39;&lt;/span&gt;;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;        &lt;span style=&#34;color:#a6e22e&#34;&gt;el&lt;/span&gt;.&lt;span style=&#34;color:#a6e22e&#34;&gt;appendChild&lt;/span&gt;(&lt;span style=&#34;color:#a6e22e&#34;&gt;text_box&lt;/span&gt;);&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;        &lt;span style=&#34;color:#a6e22e&#34;&gt;el&lt;/span&gt;.&lt;span style=&#34;color:#a6e22e&#34;&gt;appendChild&lt;/span&gt;(&lt;span style=&#34;color:#a6e22e&#34;&gt;cursor_box&lt;/span&gt;);&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;        &lt;span style=&#34;color:#75715e&#34;&gt;//光标闪闪&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;        &lt;span style=&#34;color:#a6e22e&#34;&gt;setInterval&lt;/span&gt;(&lt;span style=&#34;color:#66d9ef&#34;&gt;function&lt;/span&gt; () {&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;          &lt;span style=&#34;color:#66d9ef&#34;&gt;if&lt;/span&gt; (&lt;span style=&#34;color:#a6e22e&#34;&gt;cursor_box&lt;/span&gt;.&lt;span style=&#34;color:#a6e22e&#34;&gt;show&lt;/span&gt;) {&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;            &lt;span style=&#34;color:#a6e22e&#34;&gt;cursor_box&lt;/span&gt;.&lt;span style=&#34;color:#a6e22e&#34;&gt;style&lt;/span&gt;.&lt;span style=&#34;color:#a6e22e&#34;&gt;opacity&lt;/span&gt; &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; &lt;span style=&#34;color:#ae81ff&#34;&gt;1&lt;/span&gt;;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;            &lt;span style=&#34;color:#a6e22e&#34;&gt;cursor_box&lt;/span&gt;.&lt;span style=&#34;color:#a6e22e&#34;&gt;show&lt;/span&gt; &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;false&lt;/span&gt;;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;          } &lt;span style=&#34;color:#66d9ef&#34;&gt;else&lt;/span&gt; {&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;            &lt;span style=&#34;color:#a6e22e&#34;&gt;cursor_box&lt;/span&gt;.&lt;span style=&#34;color:#a6e22e&#34;&gt;style&lt;/span&gt;.&lt;span style=&#34;color:#a6e22e&#34;&gt;opacity&lt;/span&gt; &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; &lt;span style=&#34;color:#ae81ff&#34;&gt;0&lt;/span&gt;;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;            &lt;span style=&#34;color:#a6e22e&#34;&gt;cursor_box&lt;/span&gt;.&lt;span style=&#34;color:#a6e22e&#34;&gt;show&lt;/span&gt; &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;true&lt;/span&gt;;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;          }&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;        }, &lt;span style=&#34;color:#a6e22e&#34;&gt;cursorFlash&lt;/span&gt;);&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;        &lt;span style=&#34;color:#75715e&#34;&gt;//添加字符&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;        &lt;span style=&#34;color:#66d9ef&#34;&gt;function&lt;/span&gt; &lt;span style=&#34;color:#a6e22e&#34;&gt;addWords&lt;/span&gt;() {&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;          &lt;span style=&#34;color:#66d9ef&#34;&gt;if&lt;/span&gt; (&lt;span style=&#34;color:#a6e22e&#34;&gt;len&lt;/span&gt; &lt;span style=&#34;color:#f92672&#34;&gt;&amp;lt;=&lt;/span&gt; &lt;span style=&#34;color:#a6e22e&#34;&gt;text&lt;/span&gt;.&lt;span style=&#34;color:#a6e22e&#34;&gt;length&lt;/span&gt;) {&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;            &lt;span style=&#34;color:#a6e22e&#34;&gt;text_box&lt;/span&gt;.&lt;span style=&#34;color:#a6e22e&#34;&gt;innerHTML&lt;/span&gt; &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; &lt;span style=&#34;color:#a6e22e&#34;&gt;text&lt;/span&gt;.&lt;span style=&#34;color:#a6e22e&#34;&gt;slice&lt;/span&gt;(&lt;span style=&#34;color:#ae81ff&#34;&gt;0&lt;/span&gt;, &lt;span style=&#34;color:#a6e22e&#34;&gt;len&lt;/span&gt;);&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;            &lt;span style=&#34;color:#a6e22e&#34;&gt;len&lt;/span&gt;&lt;span style=&#34;color:#f92672&#34;&gt;++&lt;/span&gt;;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;            &lt;span style=&#34;color:#a6e22e&#34;&gt;setTimeout&lt;/span&gt;(&lt;span style=&#34;color:#a6e22e&#34;&gt;addWords&lt;/span&gt;, Math.&lt;span style=&#34;color:#a6e22e&#34;&gt;random&lt;/span&gt;() &lt;span style=&#34;color:#f92672&#34;&gt;*&lt;/span&gt; (&lt;span style=&#34;color:#a6e22e&#34;&gt;n&lt;/span&gt; &lt;span style=&#34;color:#f92672&#34;&gt;-&lt;/span&gt; &lt;span style=&#34;color:#a6e22e&#34;&gt;m&lt;/span&gt;) &lt;span style=&#34;color:#f92672&#34;&gt;+&lt;/span&gt; &lt;span style=&#34;color:#a6e22e&#34;&gt;m&lt;/span&gt;);&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;          }&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;        }&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;        &lt;span style=&#34;color:#75715e&#34;&gt;//API&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;        &lt;span style=&#34;color:#66d9ef&#34;&gt;this&lt;/span&gt;.&lt;span style=&#34;color:#a6e22e&#34;&gt;changeCursor&lt;/span&gt; &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;function&lt;/span&gt; () {&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;          &lt;span style=&#34;color:#a6e22e&#34;&gt;cursor_box&lt;/span&gt;.&lt;span style=&#34;color:#a6e22e&#34;&gt;innerHTML&lt;/span&gt; &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; &lt;span style=&#34;color:#a6e22e&#34;&gt;cursor_box&lt;/span&gt;.&lt;span style=&#34;color:#a6e22e&#34;&gt;innerHTML&lt;/span&gt; &lt;span style=&#34;color:#f92672&#34;&gt;==&lt;/span&gt; &lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#39;|&amp;#39;&lt;/span&gt; &lt;span style=&#34;color:#f92672&#34;&gt;?&lt;/span&gt; &lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#39;_&amp;#39;&lt;/span&gt; &lt;span style=&#34;color:#f92672&#34;&gt;:&lt;/span&gt; &lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#39;|&amp;#39;&lt;/span&gt;;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;        };&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;        &lt;span style=&#34;color:#66d9ef&#34;&gt;this&lt;/span&gt;.&lt;span style=&#34;color:#a6e22e&#34;&gt;startWrite&lt;/span&gt; &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;function&lt;/span&gt; () {&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;          &lt;span style=&#34;color:#66d9ef&#34;&gt;if&lt;/span&gt; (&lt;span style=&#34;color:#f92672&#34;&gt;!&lt;/span&gt;&lt;span style=&#34;color:#a6e22e&#34;&gt;text_box&lt;/span&gt;.&lt;span style=&#34;color:#a6e22e&#34;&gt;canadd&lt;/span&gt;) {&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;            &lt;span style=&#34;color:#a6e22e&#34;&gt;text_box&lt;/span&gt;.&lt;span style=&#34;color:#a6e22e&#34;&gt;canadd&lt;/span&gt; &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;true&lt;/span&gt;;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;            &lt;span style=&#34;color:#a6e22e&#34;&gt;addWords&lt;/span&gt;();&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;          }&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;        };&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;      }&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;      &lt;span style=&#34;color:#66d9ef&#34;&gt;var&lt;/span&gt; &lt;span style=&#34;color:#a6e22e&#34;&gt;wrap&lt;/span&gt; &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; document.&lt;span style=&#34;color:#a6e22e&#34;&gt;querySelector&lt;/span&gt;(&lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#39;#wrap&amp;#39;&lt;/span&gt;);&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;      &lt;span style=&#34;color:#66d9ef&#34;&gt;var&lt;/span&gt; &lt;span style=&#34;color:#a6e22e&#34;&gt;start&lt;/span&gt; &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; document.&lt;span style=&#34;color:#a6e22e&#34;&gt;querySelector&lt;/span&gt;(&lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#39;#start&amp;#39;&lt;/span&gt;);&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;      &lt;span style=&#34;color:#66d9ef&#34;&gt;var&lt;/span&gt; &lt;span style=&#34;color:#a6e22e&#34;&gt;change&lt;/span&gt; &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; document.&lt;span style=&#34;color:#a6e22e&#34;&gt;querySelector&lt;/span&gt;(&lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#39;#change&amp;#39;&lt;/span&gt;);&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;      &lt;span style=&#34;color:#75715e&#34;&gt;//创建打字机&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;      &lt;span style=&#34;color:#66d9ef&#34;&gt;var&lt;/span&gt; &lt;span style=&#34;color:#a6e22e&#34;&gt;tw&lt;/span&gt; &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;new&lt;/span&gt; &lt;span style=&#34;color:#a6e22e&#34;&gt;Typewriter&lt;/span&gt;({&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;        &lt;span style=&#34;color:#a6e22e&#34;&gt;el&lt;/span&gt;&lt;span style=&#34;color:#f92672&#34;&gt;:&lt;/span&gt; &lt;span style=&#34;color:#a6e22e&#34;&gt;wrap&lt;/span&gt;,&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;        &lt;span style=&#34;color:#a6e22e&#34;&gt;cursorFlash&lt;/span&gt;&lt;span style=&#34;color:#f92672&#34;&gt;:&lt;/span&gt; &lt;span style=&#34;color:#ae81ff&#34;&gt;400&lt;/span&gt;,&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;        &lt;span style=&#34;color:#a6e22e&#34;&gt;wordFlash&lt;/span&gt;&lt;span style=&#34;color:#f92672&#34;&gt;:&lt;/span&gt; [&lt;span style=&#34;color:#ae81ff&#34;&gt;10&lt;/span&gt;, &lt;span style=&#34;color:#ae81ff&#34;&gt;400&lt;/span&gt;],&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;      });&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;      &lt;span style=&#34;color:#75715e&#34;&gt;//开始&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;      &lt;span style=&#34;color:#a6e22e&#34;&gt;start&lt;/span&gt;.&lt;span style=&#34;color:#a6e22e&#34;&gt;onclick&lt;/span&gt; &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; &lt;span style=&#34;color:#a6e22e&#34;&gt;tw&lt;/span&gt;.&lt;span style=&#34;color:#a6e22e&#34;&gt;startWrite&lt;/span&gt;;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;      &lt;span style=&#34;color:#75715e&#34;&gt;//切换光标&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;      &lt;span style=&#34;color:#a6e22e&#34;&gt;change&lt;/span&gt;.&lt;span style=&#34;color:#a6e22e&#34;&gt;onclick&lt;/span&gt; &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; &lt;span style=&#34;color:#a6e22e&#34;&gt;tw&lt;/span&gt;.&lt;span style=&#34;color:#a6e22e&#34;&gt;changeCursor&lt;/span&gt;;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    &amp;lt;/&lt;span style=&#34;color:#f92672&#34;&gt;script&lt;/span&gt;&amp;gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;  &amp;lt;/&lt;span style=&#34;color:#f92672&#34;&gt;body&lt;/span&gt;&amp;gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&amp;lt;/&lt;span style=&#34;color:#f92672&#34;&gt;html&lt;/span&gt;&amp;gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;</description>
+			</item>
+			<item>
+				<title>C&#43;&#43; 面向对象</title>
+				<link>/article/cpp-object-oriented/</link>
+				<pubDate>Tue, 16 Feb 2021 20:01:41 +0000</pubDate>
+				<guid>/article/cpp-object-oriented/</guid>
+				<description>&lt;h2 id=&#34;引用&#34;&gt;引用&lt;/h2&gt;&#xA;&lt;p&gt;&lt;strong&gt;引用：&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-c++&#34; data-lang=&#34;c++&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;int&lt;/span&gt; n &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; &lt;span style=&#34;color:#ae81ff&#34;&gt;4&lt;/span&gt;;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;int&lt;/span&gt; &lt;span style=&#34;color:#f92672&#34;&gt;&amp;amp;&lt;/span&gt; r &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; n; &lt;span style=&#34;color:#75715e&#34;&gt;// r引用了n,r的类型是int &amp;amp;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;某个变量的引用，等价与这个变量，相当于这个变量的别名&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;常引用：&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-c++&#34; data-lang=&#34;c++&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;int&lt;/span&gt; n&lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt;&lt;span style=&#34;color:#ae81ff&#34;&gt;4&lt;/span&gt;;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;const&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;int&lt;/span&gt; &lt;span style=&#34;color:#f92672&#34;&gt;&amp;amp;&lt;/span&gt; r &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; n; &lt;span style=&#34;color:#75715e&#34;&gt;// r的类型是const int &amp;amp;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;r &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; &lt;span style=&#34;color:#ae81ff&#34;&gt;200&lt;/span&gt;; &lt;span style=&#34;color:#75715e&#34;&gt;// 编译错误&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;n &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; &lt;span style=&#34;color:#ae81ff&#34;&gt;300&lt;/span&gt;; &lt;span style=&#34;color:#75715e&#34;&gt;// 编译正确&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;不能通过常引用去修改引用的内容&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>用 python 操作表格</title>
+				<link>/article/manipulating-tables-with-python/</link>
+				<pubDate>Fri, 12 Feb 2021 13:23:47 +0000</pubDate>
+				<guid>/article/manipulating-tables-with-python/</guid>
+				<description>&lt;h2 id=&#34;一xlrd-和-xlwt&#34;&gt;一、xlrd 和 xlwt&lt;/h2&gt;&#xA;&lt;p&gt;需要先执行 pip3 install xlrd 和 pip3 install xlwt 安装模块&lt;/p&gt;&#xA;&lt;p&gt;对于 excel 来说，整个 excel 文件称为工作簿，工作簿中的每个页称为工作表，工作表又由单元格组成。&lt;/p&gt;&#xA;&lt;p&gt;对于 xlrd 和 xlwt，行数和列数从 0 开始，单元格的行和列也从 0 开始，例如 sheet.row_values(2)表示第三行的内容，sheet.cell(1,2).value 表示第二行第三列单元格的内容。&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>jQuery 笔记</title>
+				<link>/article/jquery-notes/</link>
+				<pubDate>Wed, 10 Feb 2021 10:44:52 +0000</pubDate>
+				<guid>/article/jquery-notes/</guid>
+				<description>&lt;h2 id=&#34;jquery-简介&#34;&gt;jQuery 简介&lt;/h2&gt;&#xA;&lt;h3 id=&#34;javascript-库的概念&#34;&gt;JavaScript 库的概念&lt;/h3&gt;&#xA;&lt;p&gt;JavaScript 开发的过程中，处理浏览器的兼容很复杂而且很耗时，于是一些封装了这些操作的库应运而生。这些库还会把一些常用的代码进行封装。&lt;/p&gt;&#xA;&lt;p&gt;把一些常用到的方法写到一个单独的 js 文件，使用的时候直接去引用这 js 文件就可以了。（animate.js、common.js）&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Less 笔记</title>
+				<link>/article/less-notes/</link>
+				<pubDate>Sun, 07 Feb 2021 11:13:35 +0000</pubDate>
+				<guid>/article/less-notes/</guid>
+				<description>&lt;blockquote&gt;&#xA;&lt;p&gt;less 是一种动态样式语言，属于 css 预处理器的范畴，它扩展了 CSS 语言，&#xA;增加了变量、Mixin、函数等特性，使 CSS 更易维护和扩展&#xA;LESS 既可以在 客户端 上运行 ，也可以借助 Node.js 在服务端运行。&lt;/p&gt;&#xA;&lt;/blockquote&gt;</description>
+			</item>
+			<item>
+				<title>vue 基础入门</title>
+				<link>/article/introduction-to-vue-basics/</link>
+				<pubDate>Sat, 06 Feb 2021 12:09:14 +0000</pubDate>
+				<guid>/article/introduction-to-vue-basics/</guid>
+				<description>&lt;blockquote&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://cn.vuejs.org/&#34;&gt;官网&lt;/a&gt;&lt;/p&gt;&#xA;&lt;/blockquote&gt;&#xA;&lt;h2 id=&#34;前置知识&#34;&gt;前置知识&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;完整的学习 vue：html + css、JavaScript、css3、HTML5、第三方库、网络通信、ES6+、webpack、模块化、包管理、css 预编译器&lt;/li&gt;&#xA;&lt;li&gt;体验 vue 功能：html + css、JavaScript&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;vue &lt;strong&gt;是前端的一种开发框架，它主要解决前端开发中的核心痛点——复杂的 DOM 操作&lt;/strong&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>JavaScript 中 AJAX 的使用</title>
+				<link>/article/use-of-ajax-in-javascript/</link>
+				<pubDate>Fri, 05 Feb 2021 10:17:04 +0000</pubDate>
+				<guid>/article/use-of-ajax-in-javascript/</guid>
+				<description>&lt;blockquote&gt;&#xA;&lt;p&gt;AJAX = Asynchronous JavaScript and XML（异步的 JavaScript 和 XML）。&lt;/p&gt;&#xA;&lt;p&gt;AJAX 不是新的编程语言，而是一种使用现有标准的新方法。&lt;/p&gt;&#xA;&lt;p&gt;AJAX 最大的优点是在不重新加载整个页面的情况下，可以与服务器交换数据并更新部分网页内容。&lt;/p&gt;&#xA;&lt;p&gt;AJAX 不需要任何浏览器插件，但需要用户允许 JavaScript 在浏览器上执行。&lt;/p&gt;&#xA;&lt;/blockquote&gt;</description>
+			</item>
+			<item>
+				<title>HTML &#43; CSS</title>
+				<link>/article/html-css/</link>
+				<pubDate>Sun, 31 Jan 2021 13:18:45 +0000</pubDate>
+				<guid>/article/html-css/</guid>
+				<description>&lt;h2 id=&#34;html-基础&#34;&gt;HTML 基础&lt;/h2&gt;&#xA;&lt;h3 id=&#34;文档声明&#34;&gt;文档声明&lt;/h3&gt;&#xA;&lt;p&gt;文档声明用来告诉浏览器当前网页的版本&lt;/p&gt;&#xA;&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-html&#34; data-lang=&#34;html&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#75715e&#34;&gt;&amp;lt;!DOCTYPE html&amp;gt;&lt;/span&gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h3 id=&#34;语言声明&#34;&gt;语言声明&lt;/h3&gt;&#xA;&lt;p&gt;声明在 html 根标签中&lt;/p&gt;&#xA;&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-html&#34; data-lang=&#34;html&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&amp;lt;&lt;span style=&#34;color:#f92672&#34;&gt;html&lt;/span&gt; &lt;span style=&#34;color:#a6e22e&#34;&gt;lang&lt;/span&gt;&lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt;&lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#34;en&amp;#34;&lt;/span&gt;&amp;gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;  &amp;lt;&lt;span style=&#34;color:#f92672&#34;&gt;html&lt;/span&gt; &lt;span style=&#34;color:#a6e22e&#34;&gt;lang&lt;/span&gt;&lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt;&lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#34;zh&amp;#34;&lt;/span&gt;&amp;gt;&amp;lt;/&lt;span style=&#34;color:#f92672&#34;&gt;html&lt;/span&gt;&amp;gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&amp;lt;/&lt;span style=&#34;color:#f92672&#34;&gt;html&lt;/span&gt;&amp;gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h3 id=&#34;实体&#34;&gt;实体&lt;/h3&gt;&#xA;&lt;p&gt;html 实体用来呈现特殊字符&lt;/p&gt;&#xA;&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-html&#34; data-lang=&#34;html&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&amp;amp;nbsp; 空格 &amp;amp;gt; 大于号 &amp;amp;lt; 小于号 &amp;amp;copy; 版权符号&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h3 id=&#34;meta-标签&#34;&gt;meta 标签&lt;/h3&gt;&#xA;&lt;p&gt;meta 主要用于设置网页中的一些元数据&lt;/p&gt;</description>
+			</item>
+	</channel>
 </rss>

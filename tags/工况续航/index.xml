@@ -1,19 +1,24 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>工况续航 on Tian Jiale&#39;s Blog</title>
-    <link>/tags/%E5%B7%A5%E5%86%B5%E7%BB%AD%E8%88%AA/</link>
-    <description>Recent content in 工况续航 on Tian Jiale&#39;s Blog</description>
-    <generator>Hugo</generator>
-    <language>zh-cn</language>
-    <lastBuildDate>Sat, 22 Jun 2024 10:15:45 +0000</lastBuildDate>
-    <atom:link href="/tags/%E5%B7%A5%E5%86%B5%E7%BB%AD%E8%88%AA/index.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>汽车续航的NEDC、WLTC、CLTC工况是什么？</title>
-      <link>/article/what-are-nedc-wltc-cltc-driving-cycles-for-automobiles/</link>
-      <pubDate>Sat, 22 Jun 2024 10:15:45 +0000</pubDate>
-      <guid>/article/what-are-nedc-wltc-cltc-driving-cycles-for-automobiles/</guid>
-      <description>为什么需要测试工况？ 汽车续航是电动汽车的重要指标之一，它直接影响了电动汽车的使用体验。在实际使用中，电动汽车的续航里程受到很多因素的影响，例</description>
-    </item>
-  </channel>
+	<channel>
+		<title>工况续航 on Tian Jiale&#39;s Blog</title>
+		<link>/tags/%E5%B7%A5%E5%86%B5%E7%BB%AD%E8%88%AA/</link>
+		<description>Recent content in 工况续航 on Tian Jiale&#39;s Blog</description>
+		<generator>Hugo</generator>
+		<language>zh-cn</language>
+		
+		
+		
+		
+			<lastBuildDate>Sat, 22 Jun 2024 10:15:45 +0000</lastBuildDate>
+		
+			<atom:link href="/tags/%E5%B7%A5%E5%86%B5%E7%BB%AD%E8%88%AA/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>汽车续航的NEDC、WLTC、CLTC工况是什么？</title>
+				<link>/article/what-are-nedc-wltc-cltc-driving-cycles-for-automobiles/</link>
+				<pubDate>Sat, 22 Jun 2024 10:15:45 +0000</pubDate>
+				<guid>/article/what-are-nedc-wltc-cltc-driving-cycles-for-automobiles/</guid>
+				<description>&lt;h2 id=&#34;为什么需要测试工况&#34;&gt;为什么需要测试工况？&lt;/h2&gt;&#xA;&lt;p&gt;汽车续航是电动汽车的重要指标之一，它直接影响了电动汽车的使用体验。在实际使用中，电动汽车的续航里程受到很多因素的影响，例如驾驶习惯、环境温度、载重等。为了能够更好地评估电动汽车的续航性能，汽车制造商通常会对电动汽车的续航性能进行测试。在测试中，汽车制造商通常会使用一些标准化的工况来模拟实际使用中的驾驶情况，以便更好地评估电动汽车的续航性能。&lt;/p&gt;</description>
+			</item>
+	</channel>
 </rss>

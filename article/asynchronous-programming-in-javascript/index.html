@@ -6,42 +6,12 @@
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 <html
   class="not-ready lg:text-base"
-  style="--bg: #faf8f1"
+  style="--bg:#faf8f1"
   lang="zh-cn"
->
-  <head>
+  dir="ltr"
+><head>
   <meta charset="utf-8" />
   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
   <meta
@@ -55,57 +25,28 @@
   
   <meta name="theme-color" />
 
-  
-  
-  
-  
-  <meta name="description" content="什么是异步编程 在谈论异步编程概念之提前，先了解什么是同步编程。同步编程是指程序的执行是按着代码顺序执行的，若一段代码因任何原因而卡住（htt" />
-  <meta name="author" content="Tian Jiale" />
-  
+  <meta name="description" content="什么是异步编程
+在谈论异步编程概念之提前，先了解什么是同步编程。同步编程是指程序的执行是按着代码顺序执行的，若一段代码因任何原因而卡住（http 请求或死循环）时，程序将不再往下执行，只有等前面的事件执行完之后，后面的事件才会执行。" />
+  <meta name="author" content="Tian Jiale&#39;s Blog" /><link
+    rel="preload stylesheet"
+    as="style"
+    href="/main.min.71a71e4bb7905b20072dde1c67299e252e8781f59045167d43a7102d5da4e040.css"
+    integrity="sha256-caceS7eQWyAHLd4cZymeJS6HgfWQRRZ9Q6cQLV2k4EA="
+    crossorigin="anonymous"
+  />
 
-  
-  
-  
-  
-  
-  
-  <link rel="preload stylesheet" as="style" href="/main.min.css" />
-
-  
-  
-  
-  
   
   <link rel="preload" as="image" href="/theme.png" />
 
-  
-  
-  
-  
   <link rel="preload" as="image" href="https://static.aecra.cn/avatar.png" />
-  
-  
 
-  
-  
   <link rel="preload" as="image" href="/github.svg" />
-  
-  
 
-  
-  
   <script
     defer
     src="/highlight.min.js"
-    onload="hljs.initHighlightingOnLoad();"
-  ></script>
-  
-
-  
-  
-  
-  
-<link
+    onload="hljs.initHighlightingOnLoad()"
+  ></script><link
   rel="stylesheet"
   href="https://cdn.jsdelivr.net/npm/katex@0.16.7/dist/katex.min.css"
   integrity="sha384-3UiQGuEI4TTMaFmGIZumfRPtfKQ3trwQE2JgosJxCnGmQpL/lJdjpcHkaaFwHlcI"
@@ -122,10 +63,7 @@
   src="https://cdn.jsdelivr.net/npm/katex@0.16.7/dist/contrib/auto-render.min.js"
   integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
   crossorigin="anonymous"
-></script>
-
-
-<script>
+></script><script>
   document.addEventListener('DOMContentLoaded', () =>
     renderMathInElement(document.body, {
       
@@ -140,27 +78,22 @@
   );
 </script>
 
-  
-  
-  
 
   
-  <link rel="icon" href="/favicon.ico" />
-  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <link
+    rel="icon"
+    href="/favicon.ico"
+  />
+  <link
+    rel="apple-touch-icon"
+    href="/apple-touch-icon.png"
+  />
 
-  
-  <meta name="generator" content="Hugo 0.127.0">
-
-  
-  
-  
-  
-  
-    
+  <meta name="generator" content="Hugo 0.172.4">
       <script async src="https://www.googletagmanager.com/gtag/js?id=G-V4ML7JFB21"></script>
       <script>
         var doNotTrack = false;
-        if ( false ) {
+        if ( true ) {
           var dnt = (navigator.doNotTrack || window.doNotTrack || navigator.msDoNotTrack);
           var doNotTrack = (dnt == "1" || dnt == "yes");
         }
@@ -171,66 +104,51 @@
           gtag('config', 'G-V4ML7JFB21');
         }
       </script>
-    
-  
+	<meta itemprop="name" content="JavaScript 中的异步编程">
+	<meta itemprop="description" content="异步编程是反人类的，但不学习是不行的，本文介绍了 JavaScript 中实现异步编程的常见方式。">
+	<meta itemprop="datePublished" content="2021-03-05T20:54:11+00:00">
+	<meta itemprop="dateModified" content="2021-03-05T20:54:11+00:00">
+	<meta itemprop="wordCount" content="3943">
+	<meta itemprop="keywords" content="Javascript"><meta property="og:url" content="/article/asynchronous-programming-in-javascript/">
+	<meta property="og:site_name" content="Tian Jiale&#39;s Blog">
+	<meta property="og:title" content="JavaScript 中的异步编程">
+	<meta property="og:description" content="异步编程是反人类的，但不学习是不行的，本文介绍了 JavaScript 中实现异步编程的常见方式。">
+	<meta property="og:locale" content="zh_cn">
+	<meta property="og:type" content="article">
+		<meta property="article:section" content="post">
+		<meta property="article:published_time" content="2021-03-05T20:54:11+00:00">
+		<meta property="article:modified_time" content="2021-03-05T20:54:11+00:00">
+		<meta property="article:tag" content="Javascript">
 
+	<meta name="twitter:card" content="summary">
+	<meta name="twitter:title" content="JavaScript 中的异步编程">
+	<meta name="twitter:description" content="异步编程是反人类的，但不学习是不行的，本文介绍了 JavaScript 中实现异步编程的常见方式。">
 
-  
-  
-  <meta itemprop="name" content="JavaScript 中的异步编程">
-  <meta itemprop="description" content="异步编程是反人类的，但不学习是不行的，本文介绍了 JavaScript 中实现异步编程的常见方式。">
-  <meta itemprop="datePublished" content="2021-03-05T20:54:11+00:00">
-  <meta itemprop="dateModified" content="2021-03-05T20:54:11+00:00">
-  <meta itemprop="wordCount" content="3943">
-  <meta itemprop="keywords" content="JavaScript">
-  
-  <meta property="og:url" content="/article/asynchronous-programming-in-javascript/">
-  <meta property="og:site_name" content="Tian Jiale&#39;s Blog">
-  <meta property="og:title" content="JavaScript 中的异步编程">
-  <meta property="og:description" content="异步编程是反人类的，但不学习是不行的，本文介绍了 JavaScript 中实现异步编程的常见方式。">
-  <meta property="og:locale" content="zh_cn">
-  <meta property="og:type" content="article">
-    <meta property="article:section" content="post">
-    <meta property="article:published_time" content="2021-03-05T20:54:11+00:00">
-    <meta property="article:modified_time" content="2021-03-05T20:54:11+00:00">
-    <meta property="article:tag" content="JavaScript">
-
-  
-  
-  <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="JavaScript 中的异步编程">
-  <meta name="twitter:description" content="异步编程是反人类的，但不学习是不行的，本文介绍了 JavaScript 中实现异步编程的常见方式。">
-
-  
-  
-  
   <link rel="canonical" href="/article/asynchronous-programming-in-javascript/" />
-  
-  
 </head>
-
-  <body class="text-black duration-200 ease-out dark:text-white">
-    <header class="mx-auto flex h-[4.5rem] max-w-3xl px-8 lg:justify-center">
-  <div class="relative z-50 mr-auto flex items-center">
+<body
+    class="bg-(--bg) text-black antialiased duration-200 ease-out [-webkit-tap-highlight-color:transparent] dark:text-white"
+  ><header
+  class="mx-auto flex h-[4.5rem] max-w-(--w) px-8 whitespace-nowrap lg:justify-center"
+>
+  <div class="relative z-50 flex items-center ltr:mr-auto rtl:ml-auto">
     <a
-      class="-translate-x-[1px] -translate-y-[1px] text-2xl font-semibold"
+      class="-translate-y-[1px] text-2xl font-medium"
       href="/"
       >Tian Jiale&#39;s Blog</a
     >
     <div
-      class="btn-dark text-[0] ml-4 h-6 w-6 shrink-0 cursor-pointer [background:url(./theme.png)_left_center/_auto_theme('spacing.6')_no-repeat] [transition:_background-position_0.4s_steps(5)] dark:[background-position:right]"
+      class="btn-dark text-[0px] ltr:ml-4 rtl:mr-4 h-6 w-6 shrink-0 cursor-pointer [background:url(./theme.png)_left_center/_auto_theme('spacing.6')_no-repeat] [transition:_background-position_0.4s_steps(5)] dark:[background-position:right]"
       role="button"
       aria-label="Dark"
     ></div>
   </div>
 
   <div
-    class="btn-menu relative z-50 -mr-8 flex h-[4.5rem] w-[5rem] shrink-0 cursor-pointer flex-col items-center justify-center gap-2.5 lg:hidden"
+    class="btn-menu relative z-50 flex h-[4.5rem] w-[5rem] shrink-0 cursor-pointer flex-col items-center justify-center gap-2.5 lg:hidden ltr:-mr-8 rtl:-ml-8"
     role="button"
     aria-label="Menu"
   ></div>
-
-  
 
   <script>
     
@@ -249,7 +167,7 @@
     const metaTheme = document.querySelector('meta[name="theme-color"]');
     const lightBg = '#faf8f1'.replace(/"/g, '');
     const setDark = (isDark) => {
-      metaTheme.setAttribute('content', isDark ? '#000' : lightBg);
+      metaTheme.setAttribute('content', isDark ? "rgb(0 0 0 / 85%)" : lightBg);
       htmlClass[isDark ? 'add' : 'remove']('dark');
       localStorage.setItem('dark', isDark);
     };
@@ -276,68 +194,35 @@
   </script>
 
   <div
-    class="nav-wrapper fixed inset-x-0 top-full z-40 flex h-full select-none flex-col justify-center pb-16 duration-200 dark:bg-black lg:static lg:h-auto lg:flex-row lg:!bg-transparent lg:pb-0 lg:transition-none"
-  >
-    
-    
-    <nav class="lg:ml-12 lg:flex lg:flex-row lg:items-center lg:space-x-6">
-      
-      <a
-        class="block text-center text-2xl leading-[5rem] lg:text-base lg:font-normal"
+    class="nav-wrapper fixed inset-x-0 top-full z-40 flex h-full flex-col justify-center bg-(--bg) pb-16 duration-200 select-none lg:static lg:h-auto lg:flex-row lg:bg-transparent! lg:pb-0 lg:transition-none"
+  ><nav
+      class="lg:ml-12 lg:flex lg:flex-row lg:items-center lg:space-x-10 rtl:space-x-reverse"
+    ><a
+        class="block text-center text-xl leading-[5rem] lg:text-base lg:font-normal"
         href="/about/"
         >关 于</a
-      >
-      
-      <a
-        class="block text-center text-2xl leading-[5rem] lg:text-base lg:font-normal"
+      ><a
+        class="block text-center text-xl leading-[5rem] lg:text-base lg:font-normal"
         href="/link/"
         >友 链</a
-      >
-      
-    </nav>
-    
-
-    
-    <nav
-      class="mt-12 flex justify-center space-x-10 dark:invert lg:ml-12 lg:mt-0 lg:items-center lg:space-x-6"
+      ></nav><nav
+      class="mt-12 flex justify-center space-x-10 lg:mt-0 lg:items-center ltr:lg:ml-14 rtl:space-x-reverse rtl:lg:mr-14 dark:invert"
     >
-      
       <a
-        class="h-8 w-8 text-[0] [background:var(--url)_center_center/cover_no-repeat] lg:h-6 lg:w-6"
+        class="h-7 w-7 text-[0px] [background:var(--url)_center_center/cover_no-repeat] lg:h-6 lg:w-6"
         style="--url: url(./github.svg)"
         href="https://github.com/aecra"
         target="_blank"
         rel="me"
-      >
-        github
-      </a>
-      
+      >github</a>
     </nav>
-    
   </div>
 </header>
-
-
-    <main
-      class="prose prose-neutral relative mx-auto min-h-[calc(100%-9rem)] max-w-3xl px-8 pb-16 pt-12 dark:prose-invert"
-    >
-      
-
-<article>
-  <header class="mb-16">
-    <h1 class="!my-0 pb-2.5">JavaScript 中的异步编程</h1>
-
-    
-    <div class="text-sm antialiased opacity-60">
-      
-      <time>Mar 5, 2021</time>
-      
-      
-      
-      
-    </div>
-    
-  </header>
+<main
+      class="prose prose-neutral dark:prose-invert relative mx-auto min-h-[calc(100vh-9rem)] max-w-(--w) px-8 pt-14 pb-16"
+    ><article>
+  <header class="mb-14">
+    <h1 class="my-0! pb-2.5">JavaScript 中的异步编程</h1><div class="text-xs antialiased opacity-60"><time>Mar 5, 2021</time></div></header>
 
   <section><h2 id="什么是异步编程">什么是异步编程</h2>
 <p>在谈论异步编程概念之提前，先了解什么是同步编程。同步编程是指程序的执行是按着代码顺序执行的，若一段代码因任何原因而卡住（http 请求或死循环）时，程序将不再往下执行，只有等前面的事件执行完之后，后面的事件才会执行。</p>
@@ -379,7 +264,7 @@
 <p>摘自：<a href="https://www.cnblogs.com/gg-qq/p/11125652.html">浏览器的多线程</a></p>
 <h3 id="事件循环">事件循环</h3>
 <p>如图：</p>
-<p><img alt="698814-20180906145003189-254912994" src="https://static.aecra.cn/markdown/202103/456bf58311bc1595f5e6a9598b0281fa.jpg"></p>
+<p><img src="https://static.aecra.cn/markdown/202103/456bf58311bc1595f5e6a9598b0281fa.jpg" alt="698814-20180906145003189-254912994"></p>
 <p>事件循环是指 JavaScript 引擎线程在工作时不断从任务队列（Event Queue）中获取任务并执行的过程。</p>
 <p>宏任务主要包含：script( 整体代码)、setTimeout、setInterval、I/O、UI 交互事件、setImmediate(Node.js 环境)。</p>
 <p>微任务主要包含：Promise、MutaionObserver、process.nextTick(Node.js 环境)。</p>
@@ -390,17 +275,17 @@
 <h2 id="实现异步编程">实现异步编程</h2>
 <h3 id="回调函数callback">回调函数（callback）</h3>
 <p>JavaScript 语言对异步编程的实现，就是回调函数。所谓回调函数，就是把任务的第二段单独写在一个函数里面，等到重新执行这个任务的时候，就直接调用这个函数。回调函数的英语名字<code>callback</code>，直译过来就是&quot;重新调用&quot;。以下代码就是一个回调函数的例子：</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#a6e22e">ajax</span>(<span style="color:#a6e22e">url</span>, () =&gt; {
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#a6e22e">ajax</span>(<span style="color:#a6e22e">url</span>, () =&gt; {
 </span></span><span style="display:flex;"><span>  <span style="color:#75715e">// 处理逻辑
-</span></span></span><span style="display:flex;"><span><span style="color:#75715e"></span>});
+</span></span></span><span style="display:flex;"><span>});
 </span></span></code></pre></div><p>但是回调函数有一个致命的弱点，如果出现多重嵌套，代码不是纵向发展，而是横向发展，很快就会乱成一团，无法管理。因为多个异步操作形成了强耦合，只要有一个操作需要修改，它的上层回调函数和下层回调函数，可能都要跟着修改。即产生&quot;回调函数地狱&quot;（callback hell）。例如多个请求存在依赖性，就会有如下代码：</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#a6e22e">ajax</span>(<span style="color:#a6e22e">url</span>, () =&gt; {
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#a6e22e">ajax</span>(<span style="color:#a6e22e">url</span>, () =&gt; {
 </span></span><span style="display:flex;"><span>  <span style="color:#75715e">// 处理逻辑
-</span></span></span><span style="display:flex;"><span><span style="color:#75715e"></span>  <span style="color:#a6e22e">ajax</span>(<span style="color:#a6e22e">url1</span>, () =&gt; {
+</span></span></span><span style="display:flex;"><span>  <span style="color:#a6e22e">ajax</span>(<span style="color:#a6e22e">url1</span>, () =&gt; {
 </span></span><span style="display:flex;"><span>    <span style="color:#75715e">// 处理逻辑
-</span></span></span><span style="display:flex;"><span><span style="color:#75715e"></span>    <span style="color:#a6e22e">ajax</span>(<span style="color:#a6e22e">url2</span>, () =&gt; {
+</span></span></span><span style="display:flex;"><span>    <span style="color:#a6e22e">ajax</span>(<span style="color:#a6e22e">url2</span>, () =&gt; {
 </span></span><span style="display:flex;"><span>      <span style="color:#75715e">// 处理逻辑
-</span></span></span><span style="display:flex;"><span><span style="color:#75715e"></span>    });
+</span></span></span><span style="display:flex;"><span>    });
 </span></span><span style="display:flex;"><span>  });
 </span></span><span style="display:flex;"><span>});
 </span></span></code></pre></div><p>回调函数的优点是简单、容易理解和实现，缺点是不利于代码的阅读和维护，各个部分之间高度耦合，使得程序结构混乱、流程难以追踪（尤其是多个回调函数嵌套的情况），而且每个任务只能指定一个回调函数。此外它不能使用 try catch 捕获错误，不能直接 return。</p>
@@ -408,12 +293,12 @@
 <h3 id="事件监听">事件监听</h3>
 <p>采用事件驱动模式。任务的执行不取决于代码的顺序，而取决于某个事件是否发生。</p>
 <p>还是以 f1 和 f2 为例。首先，为 f1 绑定一个事件（这里采用的 jQuery 的<a href="http://api.jquery.com/on/">写法</a>）。</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#a6e22e">f1</span>.<span style="color:#a6e22e">on</span>(<span style="color:#e6db74">&#39;done&#39;</span>, <span style="color:#a6e22e">f2</span>);
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#a6e22e">f1</span>.<span style="color:#a6e22e">on</span>(<span style="color:#e6db74">&#39;done&#39;</span>, <span style="color:#a6e22e">f2</span>);
 </span></span></code></pre></div><p>上面这行代码的意思是，当 f1 发生 done 事件，就执行 f2。然后，对 f1 进行改写：</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#66d9ef">function</span> <span style="color:#a6e22e">f1</span>() {
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#66d9ef">function</span> <span style="color:#a6e22e">f1</span>() {
 </span></span><span style="display:flex;"><span>  <span style="color:#a6e22e">setTimeout</span>(<span style="color:#66d9ef">function</span> () {
 </span></span><span style="display:flex;"><span>    <span style="color:#75715e">// f1的任务代码
-</span></span></span><span style="display:flex;"><span><span style="color:#75715e"></span>    <span style="color:#a6e22e">f1</span>.<span style="color:#a6e22e">trigger</span>(<span style="color:#e6db74">&#39;done&#39;</span>);
+</span></span></span><span style="display:flex;"><span>    <span style="color:#a6e22e">f1</span>.<span style="color:#a6e22e">trigger</span>(<span style="color:#e6db74">&#39;done&#39;</span>);
 </span></span><span style="display:flex;"><span>  }, <span style="color:#ae81ff">1000</span>);
 </span></span><span style="display:flex;"><span>}
 </span></span></code></pre></div><p>f1.trigger(&lsquo;done&rsquo;)表示，执行完成后，立即触发 done 事件，从而开始执行 f2。</p>
@@ -424,22 +309,22 @@
 <p>我们假定，存在一个&quot;信号中心&quot;，某个任务执行完成，就向信号中心&quot;发布&quot;（publish）一个信号，其他任务可以向信号中心&quot;订阅&quot;（subscribe）这个信号，从而知道什么时候自己可以开始执行。这就叫做<a href="http://en.wikipedia.org/wiki/Publish-subscribe_pattern">&ldquo;发布/订阅模式&rdquo;</a>（publish-subscribe pattern），又称<a href="http://en.wikipedia.org/wiki/Observer_pattern">&ldquo;观察者模式&rdquo;</a>（observer pattern）。</p>
 <p>这个模式有多种<a href="http://msdn.microsoft.com/en-us/magazine/hh201955.aspx">实现</a>，下面采用的是 Ben Alman 的<a href="https://gist.github.com/661855">Tiny Pub/Sub</a>，这是 jQuery 的一个插件。</p>
 <p>首先，f2 向&quot;信号中心&quot;jQuery 订阅&quot;done&quot;信号。</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#a6e22e">jQuery</span>.<span style="color:#a6e22e">subscribe</span>(<span style="color:#e6db74">&#39;done&#39;</span>, <span style="color:#a6e22e">f2</span>);
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#a6e22e">jQuery</span>.<span style="color:#a6e22e">subscribe</span>(<span style="color:#e6db74">&#39;done&#39;</span>, <span style="color:#a6e22e">f2</span>);
 </span></span></code></pre></div><p>然后，f1 进行如下改写：</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#66d9ef">function</span> <span style="color:#a6e22e">f1</span>() {
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#66d9ef">function</span> <span style="color:#a6e22e">f1</span>() {
 </span></span><span style="display:flex;"><span>  <span style="color:#a6e22e">setTimeout</span>(<span style="color:#66d9ef">function</span> () {
 </span></span><span style="display:flex;"><span>    <span style="color:#75715e">// f1的任务代码
-</span></span></span><span style="display:flex;"><span><span style="color:#75715e"></span>    <span style="color:#a6e22e">jQuery</span>.<span style="color:#a6e22e">publish</span>(<span style="color:#e6db74">&#39;done&#39;</span>);
+</span></span></span><span style="display:flex;"><span>    <span style="color:#a6e22e">jQuery</span>.<span style="color:#a6e22e">publish</span>(<span style="color:#e6db74">&#39;done&#39;</span>);
 </span></span><span style="display:flex;"><span>  }, <span style="color:#ae81ff">1000</span>);
 </span></span><span style="display:flex;"><span>}
 </span></span></code></pre></div><p>jQuery.publish(&ldquo;done&rdquo;)的意思是，f1 执行完成后，向&quot;信号中心&quot;jQuery 发布&quot;done&quot;信号，从而引发 f2 的执行。</p>
 <p>此外，f2 完成执行后，也可以取消订阅（unsubscribe）。</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#a6e22e">jQuery</span>.<span style="color:#a6e22e">unsubscribe</span>(<span style="color:#e6db74">&#39;done&#39;</span>, <span style="color:#a6e22e">f2</span>);
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#a6e22e">jQuery</span>.<span style="color:#a6e22e">unsubscribe</span>(<span style="color:#e6db74">&#39;done&#39;</span>, <span style="color:#a6e22e">f2</span>);
 </span></span></code></pre></div><p>这种方法的性质与&quot;事件监听&quot;类似，但是明显优于后者。因为我们可以通过查看&quot;消息中心&quot;，了解存在多少信号、每个信号有多少订阅者，从而监控程序的运行。</p>
 <p>摘自：<a href="http://www.ruanyifeng.com/blog/2012/12/asynchronous%EF%BC%BFjavascript.html">Javascript 异步编程的 4 种方法</a></p>
 <h3 id="promise">Promise</h3>
 <p>Promise 对象就是为了解决回调地狱而提出的。它不是新的语法功能，而是一种新的写法，允许将回调函数的嵌套，改成链式调用。采用 Promise，连续执行多个读取文件内容的异步任务，写法如下。</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#66d9ef">var</span> <span style="color:#a6e22e">readFile</span> <span style="color:#f92672">=</span> <span style="color:#a6e22e">require</span>(<span style="color:#e6db74">&#39;fs-readfile-promise&#39;</span>);
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#66d9ef">var</span> <span style="color:#a6e22e">readFile</span> <span style="color:#f92672">=</span> <span style="color:#a6e22e">require</span>(<span style="color:#e6db74">&#39;fs-readfile-promise&#39;</span>);
 </span></span><span style="display:flex;"><span>
 </span></span><span style="display:flex;"><span><span style="color:#a6e22e">readFile</span>(<span style="color:#a6e22e">fileA</span>)
 </span></span><span style="display:flex;"><span>  .<span style="color:#a6e22e">then</span>(<span style="color:#66d9ef">function</span> (<span style="color:#a6e22e">data</span>) {
@@ -470,7 +355,7 @@
 <p><code>async</code>函数对 Generator 函数的改进，体现在以下四点。</p>
 <p>（1）内置执行器。</p>
 <p>Generator 函数的执行必须靠执行器，所以才有了<code>co</code>模块，而<code>async</code>函数自带执行器。也就是说，<code>async</code>函数的执行，与普通函数一模一样，只要一行。</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#a6e22e">asyncReadFile</span>();
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#a6e22e">asyncReadFile</span>();
 </span></span></code></pre></div><p>上面的代码调用了<code>asyncReadFile</code>函数，然后它就会自动执行，输出最后结果。这完全不像 Generator 函数，需要调用<code>next</code>方法，或者用<code>co</code>模块，才能真正执行，得到最后结果。</p>
 <p>（2）更好的语义。</p>
 <p><code>async</code>和<code>await</code>，比起星号和<code>yield</code>，语义更清楚了。<code>async</code>表示函数里有异步操作，<code>await</code>表示紧跟在后面的表达式需要等待结果。</p>
@@ -482,75 +367,33 @@
 <p>摘自：<a href="https://es6.ruanyifeng.com/#docs/async">async 函数</a></p>
 </section>
 
-  
-  
-  <footer class="mt-12 flex flex-wrap">
-     
-    <a
-      class="mb-1.5 mr-1.5 rounded-lg bg-black/[3%] px-5 py-1.5 no-underline dark:bg-white/[8%]"
+  <footer class="mt-12 flex flex-wrap"><a
+      class="mb-1.5 rounded-lg bg-black/[3%] px-5 py-1 no-underline hover:bg-black/[6%] ltr:mr-1.5 rtl:ml-1.5 dark:bg-white/[8%] dark:hover:bg-white/[12%]"
       href="/tags/javascript"
       >javascript</a
-    >
-    
-  </footer>
-  
-
-  
-  
-  
-  
-  <nav class="mt-24 flex rounded-lg bg-black/[3%] text-lg dark:bg-white/[8%]">
-    
-    <a
-      class="flex w-1/2 items-center rounded-l-md p-6 pr-3 font-semibold no-underline hover:bg-black/[2%] dark:hover:bg-white/[3%]"
-      href="/article/extended-euclidean-theorem/"
-      ><span class="mr-1.5">←</span><span>拓展欧几里得定理</span></a
-    >
-    
-    
-    <a
-      class="ml-auto flex w-1/2 items-center justify-end rounded-r-md p-6 pl-3 font-semibold no-underline hover:bg-black/[2%] dark:hover:bg-white/[3%]"
+    ></footer><nav
+    class="mt-24 flex overflow-hidden rounded-xl bg-black/[3%] text-lg leading-[1.2]! *:flex *:w-1/2 *:items-center *:p-5 *:font-medium *:no-underline dark:bg-white/[8%] [&>*:hover]:bg-black/[2%] dark:[&>*:hover]:bg-white/[3%]"
+  ><a class="ltr:pr-3 rtl:pl-3" href="/article/extended-euclidean-theorem/"
+      ><span class="ltr:mr-1.5 rtl:ml-1.5">←</span><span>拓展欧几里得定理</span></a
+    ><a
+      class="justify-end pl-3 ltr:ml-auto rtl:mr-auto"
       href="/article/fast-power-and-fast-power-modulus/"
-      ><span>快速幂和快速幂取模</span><span class="ml-1.5">→</span></a
-    >
-    
-  </nav>
-  
-  
-
-  
-  
-
-  
-  
-
-  
-
-
-  
-</article>
-
-
-    </main>
-
-    <footer
-  class="opaco mx-auto flex h-[4.5rem] max-w-3xl items-center px-8 text-[0.9em] opacity-60"
+      ><span>快速幂和快速幂取模</span><span class="ltr:ml-1.5 rtl:mr-1.5">→</span></a
+    ></nav></article></main><footer
+  class="mx-auto flex h-[4.5rem] max-w-(--w) items-center px-8 text-xs tracking-wider uppercase opacity-60"
 >
-  <div class="mr-auto">
-    &copy; 2024
-    <a class="link" href="/">Tian Jiale&#39;s Blog</a>
-  </div>
+  <div class="mr-auto">&copy;2026
+    <a class="link" href="/">Tian Jiale&#39;s Blog</a></div>
   <a class="link mx-6" href="https://gohugo.io/" rel="noopener" target="_blank"
-    >Powered by Hugo️️</a
+    >powered by hugo️️</a
   >️
   <a
     class="link"
     href="https://github.com/nanxiaobei/hugo-paper"
     rel="noopener"
     target="_blank"
-    >✎ Paper</a
+    >hugo-paper</a
   >
 </footer>
-
-  </body>
+</body>
 </html>

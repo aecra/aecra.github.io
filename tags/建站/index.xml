@@ -1,26 +1,31 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>建站 on Tian Jiale&#39;s Blog</title>
-    <link>/tags/%E5%BB%BA%E7%AB%99/</link>
-    <description>Recent content in 建站 on Tian Jiale&#39;s Blog</description>
-    <generator>Hugo</generator>
-    <language>zh-cn</language>
-    <lastBuildDate>Mon, 22 Feb 2021 18:57:38 +0000</lastBuildDate>
-    <atom:link href="/tags/%E5%BB%BA%E7%AB%99/index.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>使用 Hexo 之后原有博客怎么办？</title>
-      <link>/article/what-about-the-original-blog-after-using-hexo/</link>
-      <pubDate>Mon, 22 Feb 2021 18:57:38 +0000</pubDate>
-      <guid>/article/what-about-the-original-blog-after-using-hexo/</guid>
-      <description>想法与思路 在一月底二月初写了一份博客代码，然后在两天前接触了 Hexo 这个静态博客生成器，悲剧地发现还是这个简单快捷。转为 Hexo 之后原博客代码要想不荒废</description>
-    </item>
-    <item>
-      <title>Vercel 使用之部署博客</title>
-      <link>/article/deployment-blog-used-by-vercel/</link>
-      <pubDate>Mon, 22 Feb 2021 00:08:23 +0000</pubDate>
-      <guid>/article/deployment-blog-used-by-vercel/</guid>
-      <description>Vercel 是什么 如果你曾听说过 ZEIT Now，是的，它是 Vercel 的前身。在去年早些时候，ZEIT Now 进行了「品牌升级」，成为了现在的 Vercel。 注册与安装 首先，</description>
-    </item>
-  </channel>
+	<channel>
+		<title>建站 on Tian Jiale&#39;s Blog</title>
+		<link>/tags/%E5%BB%BA%E7%AB%99/</link>
+		<description>Recent content in 建站 on Tian Jiale&#39;s Blog</description>
+		<generator>Hugo</generator>
+		<language>zh-cn</language>
+		
+		
+		
+		
+			<lastBuildDate>Mon, 22 Feb 2021 18:57:38 +0000</lastBuildDate>
+		
+			<atom:link href="/tags/%E5%BB%BA%E7%AB%99/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>使用 Hexo 之后原有博客怎么办？</title>
+				<link>/article/what-about-the-original-blog-after-using-hexo/</link>
+				<pubDate>Mon, 22 Feb 2021 18:57:38 +0000</pubDate>
+				<guid>/article/what-about-the-original-blog-after-using-hexo/</guid>
+				<description>&lt;h2 id=&#34;想法与思路&#34;&gt;想法与思路&lt;/h2&gt;&#xA;&lt;p&gt;在一月底二月初写了一份博客代码，然后在两天前接触了 Hexo 这个静态博客生成器，悲剧地发现还是这个简单快捷。转为 Hexo 之后原博客代码要想不荒废那不是得每更一篇文就要去博客后台提交文章？而且有的文章小毛病一大堆可能要三天两头地修改，就这繁杂的工作能把我折腾地放弃写博客。&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Vercel 使用之部署博客</title>
+				<link>/article/deployment-blog-used-by-vercel/</link>
+				<pubDate>Mon, 22 Feb 2021 00:08:23 +0000</pubDate>
+				<guid>/article/deployment-blog-used-by-vercel/</guid>
+				<description>&lt;h2 id=&#34;vercel-是什么&#34;&gt;Vercel 是什么&lt;/h2&gt;&#xA;&lt;p&gt;如果你曾听说过 ZEIT Now，是的，它是 Vercel 的前身。在去年早些时候，ZEIT Now 进行了「品牌升级」，成为了现在的 Vercel。&lt;/p&gt;&#xA;&lt;h2 id=&#34;注册与安装&#34;&gt;注册与安装&lt;/h2&gt;&#xA;&lt;p&gt;首先，在 &lt;a href=&#34;https://vercel.com&#34;&gt;Vercel 官网&lt;/a&gt;注册一个新账户。现在，注册新用户必须使用 Github、Gitlab 或者 Bitbucket 的账户进行授权，并绑定手机号。注册完成后，可以在配置页面修改自己的邮箱地址。&lt;/p&gt;</description>
+			</item>
+	</channel>
 </rss>

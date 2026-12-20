@@ -1,26 +1,31 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>Pages on Tian Jiale&#39;s Blog</title>
-    <link>/page/</link>
-    <description>Recent content in Pages on Tian Jiale&#39;s Blog</description>
-    <generator>Hugo</generator>
-    <language>zh-cn</language>
-    <lastBuildDate>Tue, 12 Dec 2023 18:24:34 +0000</lastBuildDate>
-    <atom:link href="/page/index.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>关 于</title>
-      <link>/about/</link>
-      <pubDate>Mon, 13 Sep 2021 18:24:34 +0000</pubDate>
-      <guid>/about/</guid>
-      <description>你好，我是一位喜欢瞎搞的工程师。尽管在大学时期渴望投身软件开发领域，但遇上了中国的互联网行业寒冬，我目前身份是一名电动汽车高压系统工程师。尽</description>
-    </item>
-    <item>
-      <title>友 链</title>
-      <link>/link/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>/link/</guid>
-      <description>Hasdsd&amp;rsquo;s blog：https://hasdsd.cn/ 通过发邮件 (Tian-Jiale@outlook.com) 可以申请添加友链哦！</description>
-    </item>
-  </channel>
+	<channel>
+		<title>Pages on Tian Jiale&#39;s Blog</title>
+		<link>/page/</link>
+		<description>Recent content in Pages on Tian Jiale&#39;s Blog</description>
+		<generator>Hugo</generator>
+		<language>zh-cn</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 12 Dec 2023 18:24:34 +0000</lastBuildDate>
+		
+			<atom:link href="/page/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>关 于</title>
+				<link>/about/</link>
+				<pubDate>Mon, 13 Sep 2021 18:24:34 +0000</pubDate>
+				<guid>/about/</guid>
+				<description>&lt;p&gt;你好，我是一位喜欢瞎搞的工程师。尽管在大学时期渴望投身软件开发领域，但遇上了中国的互联网行业寒冬，我目前身份是一名电动汽车高压系统工程师。尽管在大学时学习了丰富的互联网技术，包括HTML/CSS/JS三件套、Vue前端框架，以及Python和Golang等后端语言、数据结构与算法、数据库等，这里就不报菜名了(:，但由于工作的原因，我的技术水平可能会逐渐退步。不过，目前我兼职开发一些Python和前端的小玩意，希望能够保持技能水平):。&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>友 链</title>
+				<link>/link/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>/link/</guid>
+				<description>&lt;p&gt;Hasdsd&amp;rsquo;s blog：&lt;a href=&#34;https://hasdsd.cn/&#34;&gt;https://hasdsd.cn/&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;通过发邮件 (&lt;a href=&#34;mailto:Tian-Jiale@outlook.com&#34;&gt;Tian-Jiale@outlook.com&lt;/a&gt;) 可以申请添加友链哦！&lt;/p&gt;</description>
+			</item>
+	</channel>
 </rss>

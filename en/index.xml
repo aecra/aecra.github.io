@@ -1,68 +1,73 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>Tian Jiale&#39;s Blog</title>
-    <link>/en/</link>
-    <description>Recent content on Tian Jiale&#39;s Blog</description>
-    <generator>Hugo</generator>
-    <language>en</language>
-    <lastBuildDate>Fri, 03 Feb 2023 16:52:08 +0000</lastBuildDate>
-    <atom:link href="/en/index.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>Brief Instructions for Using GDB</title>
-      <link>/en/article/brief-instructions-for-using-gdb/</link>
-      <pubDate>Mon, 31 Oct 2022 20:27:48 +0000</pubDate>
-      <guid>/en/article/brief-instructions-for-using-gdb/</guid>
-      <description>What is GDB？ GDB is the GNU Project debugger that allows you to see what&amp;rsquo;s going on &amp;ldquo;inside&amp;rdquo; another program while it&amp;rsquo;s executing &amp;ndash; or what another program was doing when it crashed.&#xA;There are four main things GDB can do (plus other things to support them) to help you catch errors on the fly:&#xA;Start the program, specifying anything that might affect its behavior. Causes your program to stop on specified conditions.</description>
-    </item>
-    <item>
-      <title>Podman build container residual problem when the build process is forced to terminate</title>
-      <link>/en/article/podman-build-container-residual-problem-when-the-build-process-is-forced-to-terminate/</link>
-      <pubDate>Tue, 16 Aug 2022 10:43:50 +0000</pubDate>
-      <guid>/en/article/podman-build-container-residual-problem-when-the-build-process-is-forced-to-terminate/</guid>
-      <description>Description First of all, if you use Ctrl + C to force termination during the build of Podman, the containers in the build will be left in Podman, which will not only take up space but also affect the deletion of useless images.&#xA;There were forced interruptions on many previous builds, so my problem was more serious before I discovered it, otherwise one or two images that could not be deleted would not have attracted attention.</description>
-    </item>
-    <item>
-      <title>Build a gateway by kong.</title>
-      <link>/en/article/build-a-gateway-by-kong/</link>
-      <pubDate>Fri, 20 May 2022 19:31:35 +0000</pubDate>
-      <guid>/en/article/build-a-gateway-by-kong/</guid>
-      <description>Why should we build our own gateway？ First of all, to clarify the purpose of the gateway, I use the gateway completely to unifiedly manage the various background interfaces. Before building my own gateway my background interfaces are very scattered, some are deployed on the HTTP event trigger of the cloud function, some are deployed on the Web cloud function of the cloud function, some are on the API gateway of Tencent cloud, some are on the nginx proxy.</description>
-    </item>
-    <item>
-      <title>VMware development virtual machine starts and shuts down with the system.</title>
-      <link>/en/article/vmware-development-virtual-machine-starts-and-shuts-down-with-the-system/</link>
-      <pubDate>Sun, 13 Feb 2022 20:19:13 +0000</pubDate>
-      <guid>/en/article/vmware-development-virtual-machine-starts-and-shuts-down-with-the-system/</guid>
-      <description>Reasons for Vmware Virtual Machine Development Windows development is sometimes so unsatisfactory, especially when the services developed need to run in Linux, and there are always some inexplicable problems if you develop in Windows, so it is necessary to develop in Linux. There are several options for using Linux development environment in Windows, such as WSL2, Hyper-V, VitualBox and Vmware. WSL2 is so tied to Windows that many configurations cannot</description>
-    </item>
-    <item>
-      <title>How to mount host folder in VMware 20.04 on Windows.</title>
-      <link>/en/article/how-to-mount-host-folder-in-vmware-20.04-on-windows/</link>
-      <pubDate>Sat, 22 Jan 2022 15:25:34 +0000</pubDate>
-      <guid>/en/article/how-to-mount-host-folder-in-vmware-20.04-on-windows/</guid>
-      <description>This time I want to use ubuntu20.04 on VMware as my workspace. But I don’t want to move and backup my files frequently. So I need to find a way to mount my host files to virtual machine.&#xA;First I need to install VMware-tools to my virtual machine. With some reasons, I can’t install it autoly( The button is grey). So use the next bash command to install it.&#xA;sudo apt install open-vm-tools-desktop Then close the virtual machine.</description>
-    </item>
-    <item>
-      <title>Nginx getting started guide.</title>
-      <link>/en/article/nginx-getting-started-guide/</link>
-      <pubDate>Sat, 03 Jul 2021 08:50:45 +0000</pubDate>
-      <guid>/en/article/nginx-getting-started-guide/</guid>
-      <description>Introduction Nginx is a lightweight HTTP server that uses an event-driven, asynchronous, non-blocking processing framework, which gives it excellent IO performance and is often used for server-side reverse proxying and load balancing.&#xA;Quick Start Install nginx&#xA;sudo apt-get install nginx Uninstall nginx&#xA;sudo apt-get uninstall nginx Start nginx&#xA;nginx Stop nginx&#xA;nginx -s stop Hot restart nginx&#xA;nginx -s reload install in CentOS Install compilation tools and library files yum -y install make zlib zlib-devel gcc-c++ libtool openssl openssl-devel Install Download PCRE PCRE is used to enable Nginx to support Rewrite.</description>
-    </item>
-    <item>
-      <title>Docker tutorial</title>
-      <link>/en/article/docker-tutorial/</link>
-      <pubDate>Tue, 20 Apr 2021 10:35:12 +0000</pubDate>
-      <guid>/en/article/docker-tutorial/</guid>
-      <description>Getting Started The command you just ran Congratulations! You have started the container for this tutorial! Let&amp;rsquo;s first explain the command that you just ran. In case you forgot, here&amp;rsquo;s the command:&#xA;docker run -d -p 80:80 docker/getting-started You&amp;rsquo;ll notice a few flags being used. Here&amp;rsquo;s some more info on them:&#xA;-d - run the container in detached mode (in the background) -p 80:80 - map port 80 of the host to port 80 in the container docker/getting-started - the image to use You can combine single character flags to shorten the full command.</description>
-    </item>
-    <item>
-      <title>Why shouldn&#39;t I use mysql_* functions in PHP?</title>
-      <link>/en/article/why-should-not-i-use-mysql-functions-in-php/</link>
-      <pubDate>Sun, 14 Feb 2021 14:26:56 +0000</pubDate>
-      <guid>/en/article/why-should-not-i-use-mysql-functions-in-php/</guid>
-      <description>PHP offers three different APIs to connect to MySQL. These are the mysql(removed as of PHP 7), mysqli, and PDO extensions.&#xA;The mysql_ functions used to be very popular, but their use is not encouraged anymore. The documentation team is discussing the database security situation, and educating users to move away from the commonly used ext/mysql extension is part of this (check php.internals: deprecating ext/mysql).&#xA;And the later PHP developer team has taken the decision to generate E_DEPRECATED errors when users connect to MySQL, whether through mysql_connect(), mysql_pconnect() or the implicit connection functionality built into ext/mysql.</description>
-    </item>
-  </channel>
+	<channel>
+		<title>Tian Jiale&#39;s Blog</title>
+		<link>/en/</link>
+		<description>Recent content on Tian Jiale&#39;s Blog</description>
+		<generator>Hugo</generator>
+		<language>en</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 03 Feb 2023 16:52:08 +0000</lastBuildDate>
+		
+			<atom:link href="/en/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Brief Instructions for Using GDB</title>
+				<link>/en/article/brief-instructions-for-using-gdb/</link>
+				<pubDate>Mon, 31 Oct 2022 20:27:48 +0000</pubDate>
+				<guid>/en/article/brief-instructions-for-using-gdb/</guid>
+				<description>&lt;h2 id=&#34;what-is-gdb&#34;&gt;What is GDB？&lt;/h2&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://www.sourceware.org/gdb/&#34;&gt;GDB&lt;/a&gt; is the GNU Project debugger that allows you to see what&amp;rsquo;s going on &amp;ldquo;inside&amp;rdquo; another program while it&amp;rsquo;s executing &amp;ndash; or what another program was doing when it crashed.&lt;/p&gt;&#xA;&lt;p&gt;There are four main things GDB can do (plus other things to support them) to help you catch errors on the fly:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Start the program, specifying anything that might affect its behavior.&lt;/li&gt;&#xA;&lt;li&gt;Causes your program to stop on specified conditions.&lt;/li&gt;&#xA;&lt;li&gt;Check what happens when the program stops.&lt;/li&gt;&#xA;&lt;li&gt;Change things in a program so you can try to correct the effects of one bug and move on to another bug.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;These programs may be executed on the same machine as GDB (native), on another machine (remote), or on an emulator. GDB runs on most popular UNIX and Microsoft Windows variants, as well as Mac OS X.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Podman build container residual problem when the build process is forced to terminate</title>
+				<link>/en/article/podman-build-container-residual-problem-when-the-build-process-is-forced-to-terminate/</link>
+				<pubDate>Tue, 16 Aug 2022 10:43:50 +0000</pubDate>
+				<guid>/en/article/podman-build-container-residual-problem-when-the-build-process-is-forced-to-terminate/</guid>
+				<description>&lt;h2 id=&#34;description&#34;&gt;Description&lt;/h2&gt;&#xA;&lt;p&gt;First of all, if you use &lt;code&gt;Ctrl + C&lt;/code&gt; to force termination during the build of &lt;code&gt;Podman&lt;/code&gt;, the containers in the build will be left in &lt;code&gt;Podman&lt;/code&gt;, which will not only take up space but also affect the deletion of useless images.&lt;/p&gt;&#xA;&lt;p&gt;There were forced interruptions on many previous builds, so my problem was more serious before I discovered it, otherwise one or two images that could not be deleted would not have attracted attention.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Build a gateway by kong.</title>
+				<link>/en/article/build-a-gateway-by-kong/</link>
+				<pubDate>Fri, 20 May 2022 19:31:35 +0000</pubDate>
+				<guid>/en/article/build-a-gateway-by-kong/</guid>
+				<description>&lt;h2 id=&#34;why-should-we-build-our-own-gateway&#34;&gt;Why should we build our own gateway？&lt;/h2&gt;&#xA;&lt;p&gt;First of all, to clarify the purpose of the gateway, I use the gateway completely to unifiedly manage the various background interfaces. Before building my own gateway my background interfaces are very scattered, some are deployed on the &lt;code&gt;HTTP&lt;/code&gt; event trigger of the cloud function, some are deployed on the &lt;code&gt;Web&lt;/code&gt; cloud function of the cloud function, some are on the &lt;code&gt;API&lt;/code&gt; gateway of Tencent cloud, some are on the &lt;code&gt;nginx&lt;/code&gt; proxy. This time I build my own gateway mainly to organize the interfaces provided, and at the same time clean up unnecessary configuration(mainly nginx).&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>VMware development virtual machine starts and shuts down with the system.</title>
+				<link>/en/article/vmware-development-virtual-machine-starts-and-shuts-down-with-the-system/</link>
+				<pubDate>Sun, 13 Feb 2022 20:19:13 +0000</pubDate>
+				<guid>/en/article/vmware-development-virtual-machine-starts-and-shuts-down-with-the-system/</guid>
+				<description>&lt;h2 id=&#34;reasons-for-vmware-virtual-machine-development&#34;&gt;Reasons for Vmware Virtual Machine Development&lt;/h2&gt;&#xA;&lt;p&gt;Windows development is sometimes so unsatisfactory, especially when the services developed need to run in Linux, and there are always some inexplicable problems if you develop in Windows, so it is necessary to develop in Linux.&lt;/p&gt;&#xA;&lt;p&gt;There are several options for using Linux development environment in Windows, such as WSL2, Hyper-V, VitualBox and Vmware. WSL2 is so tied to Windows that many configurations cannot be done as you wish. Hyper-V is more flexible, but it takes a long time to start up and shut down, and its performance is not very good. The more prominent problem is that I still don&amp;rsquo;t know how the network topology is, which causes a lot of problems for practical use. VirtualBox has not been used, but because of its open source and free reasons may switch to this in the future. Vmware is the best independent, the configuration and storage of virtual machines are saved in the form of separate files, which is convenient for migration and backup, and its network configuration is more flexible, so it is the first choice for Linux development.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>How to mount host folder in VMware 20.04 on Windows.</title>
+				<link>/en/article/how-to-mount-host-folder-in-vmware-20.04-on-windows/</link>
+				<pubDate>Sat, 22 Jan 2022 15:25:34 +0000</pubDate>
+				<guid>/en/article/how-to-mount-host-folder-in-vmware-20.04-on-windows/</guid>
+				<description>&lt;p&gt;This time I want to use ubuntu20.04 on VMware as my workspace. But I don’t want to move and backup my files frequently. So I need to find a way to mount my host files to virtual machine.&lt;/p&gt;&#xA;&lt;p&gt;First I need to install &lt;code&gt;VMware-tools&lt;/code&gt; to my virtual machine. With some reasons, I can’t install it autoly( The button is grey). So use the next bash command to install it.&lt;/p&gt;&#xA;&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-bash&#34; data-lang=&#34;bash&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;sudo apt install open-vm-tools-desktop&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;Then close the virtual machine. Select &lt;strong&gt;VM&amp;gt;Settings.&lt;/strong&gt; On the &lt;strong&gt;Options&lt;/strong&gt; tab, select &lt;strong&gt;Shared Folders&lt;/strong&gt;. Select a folder sharing option. Click &lt;strong&gt;Add&lt;/strong&gt; to add a shared folder. I add a folder named workspace.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Nginx getting started guide.</title>
+				<link>/en/article/nginx-getting-started-guide/</link>
+				<pubDate>Sat, 03 Jul 2021 08:50:45 +0000</pubDate>
+				<guid>/en/article/nginx-getting-started-guide/</guid>
+				<description>&lt;h2 id=&#34;introduction&#34;&gt;Introduction&lt;/h2&gt;&#xA;&lt;p&gt;Nginx is a lightweight HTTP server that uses an event-driven, asynchronous, non-blocking processing framework, which gives it excellent IO performance and is often used for server-side &lt;strong&gt;reverse proxying&lt;/strong&gt; and &lt;strong&gt;load balancing&lt;/strong&gt;.&lt;/p&gt;&#xA;&lt;h2 id=&#34;quick-start&#34;&gt;Quick Start&lt;/h2&gt;&#xA;&lt;p&gt;Install nginx&lt;/p&gt;&#xA;&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-bash&#34; data-lang=&#34;bash&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;sudo apt-get install nginx&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;Uninstall nginx&lt;/p&gt;&#xA;&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-bash&#34; data-lang=&#34;bash&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;sudo apt-get uninstall nginx&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;Start nginx&lt;/p&gt;&#xA;&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-bash&#34; data-lang=&#34;bash&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;nginx&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;Stop nginx&lt;/p&gt;&#xA;&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-bash&#34; data-lang=&#34;bash&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;nginx -s stop&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;Hot restart nginx&lt;/p&gt;&#xA;&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-bash&#34; data-lang=&#34;bash&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;nginx -s reload&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h2 id=&#34;install-in-centos&#34;&gt;install in CentOS&lt;/h2&gt;&#xA;&lt;h3 id=&#34;install-compilation-tools-and-library-files&#34;&gt;Install compilation tools and library files&lt;/h3&gt;&#xA;&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-shell&#34; data-lang=&#34;shell&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;yum -y install make zlib zlib-devel gcc-c++ libtool  openssl openssl-devel&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h3 id=&#34;install-download-pcre&#34;&gt;&lt;del&gt;Install&lt;/del&gt; Download PCRE&lt;/h3&gt;&#xA;&lt;p&gt;PCRE is used to enable Nginx to support Rewrite.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Docker tutorial</title>
+				<link>/en/article/docker-tutorial/</link>
+				<pubDate>Tue, 20 Apr 2021 10:35:12 +0000</pubDate>
+				<guid>/en/article/docker-tutorial/</guid>
+				<description>&lt;h2 id=&#34;getting-started&#34;&gt;Getting Started&lt;/h2&gt;&#xA;&lt;h3 id=&#34;the-command-you-just-ran&#34;&gt;The command you just ran&lt;/h3&gt;&#xA;&lt;p&gt;Congratulations! You have started the container for this tutorial! Let&amp;rsquo;s first explain the command that you just ran. In case you forgot, here&amp;rsquo;s the command:&lt;/p&gt;&#xA;&lt;pre tabindex=&#34;0&#34;&gt;&lt;code class=&#34;language-cli&#34; data-lang=&#34;cli&#34;&gt;docker run -d -p 80:80 docker/getting-started&#xA;&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;You&amp;rsquo;ll notice a few flags being used. Here&amp;rsquo;s some more info on them:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;code&gt;-d&lt;/code&gt; - run the container in detached mode (in the background)&lt;/li&gt;&#xA;&lt;li&gt;&lt;code&gt;-p 80:80&lt;/code&gt; - map port 80 of the host to port 80 in the container&lt;/li&gt;&#xA;&lt;li&gt;&lt;code&gt;docker/getting-started&lt;/code&gt; - the image to use&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;blockquote&gt;&#xA;&lt;p&gt;You can combine single character flags to shorten the full command. As an example, the command above could be written as:&#xA;&lt;code&gt;docker run -dp 80:80 docker/getting-started&lt;/code&gt;&lt;/p&gt;&#xA;&lt;/blockquote&gt;</description>
+			</item>
+			<item>
+				<title>Why shouldn&#39;t I use mysql_* functions in PHP?</title>
+				<link>/en/article/why-should-not-i-use-mysql-functions-in-php/</link>
+				<pubDate>Sun, 14 Feb 2021 14:26:56 +0000</pubDate>
+				<guid>/en/article/why-should-not-i-use-mysql-functions-in-php/</guid>
+				<description>&lt;p&gt;PHP offers three different APIs to connect to MySQL. These are the &lt;a href=&#34;http://in1.php.net/manual/en/book.mysql.php&#34;&gt;mysql&lt;/a&gt;(removed as of PHP 7), &lt;a href=&#34;http://uk.php.net/manual/en/book.mysqli.php&#34;&gt;mysqli&lt;/a&gt;, and &lt;a href=&#34;http://php.net/manual/en/book.pdo.php&#34;&gt;PDO&lt;/a&gt; extensions.&lt;/p&gt;&#xA;&lt;p&gt;The &lt;strong&gt;mysql_&lt;/strong&gt; functions used to be very popular, but their use is not encouraged anymore. The documentation team is discussing the database security situation, and educating users to move away from the commonly used ext/mysql extension is part of this (check &lt;em&gt;&lt;a href=&#34;http://news.php.net/php.internals/53799&#34;&gt;php.internals: deprecating ext/mysql&lt;/a&gt;&lt;/em&gt;).&lt;/p&gt;&#xA;&lt;p&gt;And the later PHP developer team has taken the decision to generate &lt;a href=&#34;https://github.com/php/php-src/commit/b7091aaf0137d97cf4aa4a402ec50b3946d369c0&#34;&gt;&lt;strong&gt;E_DEPRECATED&lt;/strong&gt;&lt;/a&gt; errors when users connect to MySQL, whether through &lt;strong&gt;mysql_connect()&lt;/strong&gt;, &lt;strong&gt;mysql_pconnect()&lt;/strong&gt; or the implicit connection functionality built into &lt;strong&gt;ext/mysql&lt;/strong&gt;.&lt;/p&gt;</description>
+			</item>
+	</channel>
 </rss>
